@@ -1,0 +1,5378 @@
+{
+ "seen": {
+  "Legora::c82e03ef-1fc5-4616-b894-cca39c6ade93": "2026-10-20",
+  "Legora::23b5b5bd-b67d-4178-9270-27019eeac472": "2026-10-20",
+  "Anthropic::5426627008": "2026-10-20",
+  "Anthropic::5390960008": "2026-10-20",
+  "OpenAI::4cfc6b6b-dd8f-4101-897d-3217e45db1e4": "2026-10-20",
+  "OpenAI::a244270d-9308-4124-82d5-9c0b91eae1f2": "2026-10-20",
+  "Meta::26024270537191968": "2026-10-20",
+  "Anthropic::5456939008": "2026-10-23",
+  "NVIDIA::/job/US-CA-Santa-Clara/Director--AI-for-Productivity_JR2009808-1": "2026-10-24",
+  "NVIDIA::/job/US-CA-Santa-Clara/New-Product-Enablement-Business-System-Analyst_JR2016350": "2026-10-24",
+  "NVIDIA::/job/US-CA-Santa-Clara/OEM-Field-Enablement-Manager--HPE-and-HPI_JR2027634": "2026-10-24",
+  "NVIDIA::/job/US-CA-Santa-Clara/Senior-Program-Manager--Logistics-and-Fulfillment-Technology-Enablement_JR2021872": "2026-10-24",
+  "Notion::414aea17-4326-4e95-84e6-09f87cb79468": "2026-10-26",
+  "Perplexity::27dd2e43-e2b0-48e8-a339-b2842b4c3298": "2026-10-31",
+  "OpenAI::5ceff3dd-3503-4ea0-9ade-eeb36b29f14e": "2026-11-04",
+  "Notion::a356be47-4b45-41c8-9fc9-9e3754d337bc": "2026-11-05",
+  "Cohere::653e8ebb-bed4-4dae-b4bf-e936d6422a72": "2026-11-07",
+  "Anthropic::5461190008": "2026-11-07",
+  "Fireworks AI::3dda23cb-2093-42d4-80ce-ece08ddd7fc8": "2026-11-10",
+  "Notion::e4b7c4d5-9c71-4f82-bf32-0af60e1f2a9f": "2026-11-11",
+  "Anthropic::5458159008": "2026-11-12",
+  "Mistral::af48996e-79a0-420a-9619-414a18b9113c": "2026-11-14",
+  "OpenAI::6dc6b517-c0e3-453d-924a-ffe13e36d28b": "2026-11-17",
+  "OpenAI::13e09206-133e-464a-a8d4-d306c203be03": "2026-11-19",
+  "Meta::4577901059128121": "2026-11-19",
+  "Meta::1482830713947771": "2026-11-19",
+  "OpenAI::44a25d94-eea2-45e0-945c-386a6f6753ec": "2026-11-19",
+  "NVIDIA::/job/US-CA-Santa-Clara/Technical-Program-Manager--OEM-Enablement_JR2028754": "2026-10-28",
+  "Meta::2338811200195385": "2026-11-26",
+  "Notion::6652bc71-72fc-4ad0-80d2-b3391ea98072": "2026-12-01",
+  "OpenAI::4341f6dd-925a-43da-8c19-5195ef8b990c": "2026-12-02",
+  "n8n::85792d42-b352-4b43-bf54-0945206c319f": "2026-12-02",
+  "Sarvam::6522625f-51c7-420d-91da-e894348db7d9": "2026-12-03",
+  "SpaceX (SpaceXSI)::8946270002": "2026-12-03",
+  "OpenAI::8842f4d5-dabb-4b15-a339-36ab13a6db11": "2026-10-20",
+  "Harvey::963c030b-8f61-4fd9-bb4c-f3f45a4ed594": "2026-12-05",
+  "Mistral::321b7fea-9434-43e9-a88f-c5dc6297efa8": "2026-12-05",
+  "Harvey::ec3d3b54-226c-450f-ac0a-842126d91309": "2026-12-07",
+  "OpenAI::0db002fa-9475-4222-9741-b4186914e370": "2026-12-07",
+  "Meta::2029673357682776": "2026-12-08",
+  "OpenAI::1790fe9e-2ac3-45df-894e-f731d243395f": "2026-12-09",
+  "Mistral::4f611f09-fea5-485f-827f-1bb1f3ef3e24": "2026-12-10",
+  "OpenAI::db1aa8c9-0d5a-4584-9b14-29532c5d39d1": "2026-12-11",
+  "Cognition::04026ff0-52bb-4ab2-a9e3-d3b24a599235": "2026-12-12",
+  "Cognition::566e435c-e4a5-4da5-a0a5-75cf4935489d": "2026-12-12",
+  "Cognition::3733361a-50eb-4766-aa75-ed3ee7f46a21": "2026-12-12",
+  "OpenAI::42adb9a6-d2c0-4cf6-b493-44adf04cbf73": "2026-12-12",
+  "OpenAI::4dc968e0-933f-4081-a84f-c7597e92ad48": "2026-12-15",
+  "Anthropic::5511483008": "2026-12-16",
+  "OpenAI::a4453a40-6853-4361-a7c0-99accafae797": "2026-12-16",
+  "Meta::1568866285073773": "2026-12-17",
+  "Meta::1711716557400510": "2026-11-25",
+  "n8n::2e1ac6e2-90f7-4cb7-84b1-676465e76c79": "2026-12-18",
+  "Meta::1618444803369050": "2026-12-22",
+  "n8n::b220e418-7989-456b-a900-01bb9655992d": "2026-12-23",
+  "OpenAI::86b35d0d-8475-4a51-8feb-f07c18251f12": "2026-12-24"
+ },
+ "open": {
+  "Sarvam::6522625f-51c7-420d-91da-e894348db7d9": {
+   "key": "Sarvam::6522625f-51c7-420d-91da-e894348db7d9",
+   "company": "Sarvam",
+   "title": "Partner Enablement Lead",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/6522625f-51c7-420d-91da-e894348db7d9",
+   "first_seen": "2026-12-03"
+  },
+  "Cohere::653e8ebb-bed4-4dae-b4bf-e936d6422a72": {
+   "key": "Cohere::653e8ebb-bed4-4dae-b4bf-e936d6422a72",
+   "company": "Cohere",
+   "title": "Revenue Enablement Manager - APAC",
+   "location": "APAC",
+   "url": "https://jobs.ashbyhq.com/cohere/653e8ebb-bed4-4dae-b4bf-e936d6422a72",
+   "first_seen": "2026-11-07"
+  },
+  "Fireworks AI::3dda23cb-2093-42d4-80ce-ece08ddd7fc8": {
+   "key": "Fireworks AI::3dda23cb-2093-42d4-80ce-ece08ddd7fc8",
+   "company": "Fireworks AI",
+   "title": "Product Enablement Lead",
+   "location": "San Mateo",
+   "url": "https://jobs.ashbyhq.com/fireworks/3dda23cb-2093-42d4-80ce-ece08ddd7fc8",
+   "first_seen": "2026-11-10"
+  },
+  "Perplexity::27dd2e43-e2b0-48e8-a339-b2842b4c3298": {
+   "key": "Perplexity::27dd2e43-e2b0-48e8-a339-b2842b4c3298",
+   "company": "Perplexity",
+   "title": "Sales Enablement Operations Manager",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/Perplexity/27dd2e43-e2b0-48e8-a339-b2842b4c3298",
+   "first_seen": "2026-10-31"
+  },
+  "Legora::c82e03ef-1fc5-4616-b894-cca39c6ade93": {
+   "key": "Legora::c82e03ef-1fc5-4616-b894-cca39c6ade93",
+   "company": "Legora",
+   "title": "Field Enablement Manager - BDR & SMB",
+   "location": "Stockholm HQ",
+   "url": "https://jobs.ashbyhq.com/legora/c82e03ef-1fc5-4616-b894-cca39c6ade93",
+   "first_seen": "2026-10-20"
+  },
+  "Legora::23b5b5bd-b67d-4178-9270-27019eeac472": {
+   "key": "Legora::23b5b5bd-b67d-4178-9270-27019eeac472",
+   "company": "Legora",
+   "title": "Field Enablement Manager - Sales",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/legora/23b5b5bd-b67d-4178-9270-27019eeac472",
+   "first_seen": "2026-10-20"
+  },
+  "Notion::414aea17-4326-4e95-84e6-09f87cb79468": {
+   "key": "Notion::414aea17-4326-4e95-84e6-09f87cb79468",
+   "company": "Notion",
+   "title": "Enablement Program Manager, Japan and Korea",
+   "location": "Tokyo, Japan ",
+   "url": "https://jobs.ashbyhq.com/notion/414aea17-4326-4e95-84e6-09f87cb79468",
+   "first_seen": "2026-10-26"
+  },
+  "Notion::a356be47-4b45-41c8-9fc9-9e3754d337bc": {
+   "key": "Notion::a356be47-4b45-41c8-9fc9-9e3754d337bc",
+   "company": "Notion",
+   "title": "Onboarding Enablement Manager, APAC",
+   "location": "Tokyo, Japan ",
+   "url": "https://jobs.ashbyhq.com/notion/a356be47-4b45-41c8-9fc9-9e3754d337bc",
+   "first_seen": "2026-11-05"
+  },
+  "Notion::e4b7c4d5-9c71-4f82-bf32-0af60e1f2a9f": {
+   "key": "Notion::e4b7c4d5-9c71-4f82-bf32-0af60e1f2a9f",
+   "company": "Notion",
+   "title": "Revenue Enablement Program Manager, AMER",
+   "location": "San Francisco, California",
+   "url": "https://jobs.ashbyhq.com/notion/e4b7c4d5-9c71-4f82-bf32-0af60e1f2a9f",
+   "first_seen": "2026-11-11"
+  },
+  "Notion::6652bc71-72fc-4ad0-80d2-b3391ea98072": {
+   "key": "Notion::6652bc71-72fc-4ad0-80d2-b3391ea98072",
+   "company": "Notion",
+   "title": "Field Experience & Workflows Enablement Manager",
+   "location": "San Francisco, California",
+   "url": "https://jobs.ashbyhq.com/notion/6652bc71-72fc-4ad0-80d2-b3391ea98072",
+   "first_seen": "2026-12-01"
+  },
+  "Mistral::af48996e-79a0-420a-9619-414a18b9113c": {
+   "key": "Mistral::af48996e-79a0-420a-9619-414a18b9113c",
+   "company": "Mistral",
+   "title": "Product Support & Enablement Lead",
+   "location": "Paris",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/af48996e-79a0-420a-9619-414a18b9113c",
+   "first_seen": "2026-11-14"
+  },
+  "Mistral::321b7fea-9434-43e9-a88f-c5dc6297efa8": {
+   "key": "Mistral::321b7fea-9434-43e9-a88f-c5dc6297efa8",
+   "company": "Mistral",
+   "title": "Partner Technical Enablement",
+   "location": "Paris",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/321b7fea-9434-43e9-a88f-c5dc6297efa8",
+   "first_seen": "2026-12-05"
+  },
+  "Mistral::4f611f09-fea5-485f-827f-1bb1f3ef3e24": {
+   "key": "Mistral::4f611f09-fea5-485f-827f-1bb1f3ef3e24",
+   "company": "Mistral",
+   "title": "Director, Global Sales Enablement Programs",
+   "location": "Paris",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/4f611f09-fea5-485f-827f-1bb1f3ef3e24",
+   "first_seen": "2026-12-10"
+  },
+  "Cognition::04026ff0-52bb-4ab2-a9e3-d3b24a599235": {
+   "key": "Cognition::04026ff0-52bb-4ab2-a9e3-d3b24a599235",
+   "company": "Cognition",
+   "title": "GTM Enablement Program Manager (EMEA)",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/cognition/04026ff0-52bb-4ab2-a9e3-d3b24a599235",
+   "first_seen": "2026-12-12"
+  },
+  "Cognition::566e435c-e4a5-4da5-a0a5-75cf4935489d": {
+   "key": "Cognition::566e435c-e4a5-4da5-a0a5-75cf4935489d",
+   "company": "Cognition",
+   "title": "GTM Enablement Program Manager (APAC)",
+   "location": "Singapore",
+   "url": "https://jobs.ashbyhq.com/cognition/566e435c-e4a5-4da5-a0a5-75cf4935489d",
+   "first_seen": "2026-12-12"
+  },
+  "Cognition::3733361a-50eb-4766-aa75-ed3ee7f46a21": {
+   "key": "Cognition::3733361a-50eb-4766-aa75-ed3ee7f46a21",
+   "company": "Cognition",
+   "title": "Technical Enablement Leader",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/cognition/3733361a-50eb-4766-aa75-ed3ee7f46a21",
+   "first_seen": "2026-12-12"
+  },
+  "Harvey::963c030b-8f61-4fd9-bb4c-f3f45a4ed594": {
+   "key": "Harvey::963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
+   "company": "Harvey",
+   "title": "GTM Product Enablement Manager",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/harvey/963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
+   "first_seen": "2026-12-05"
+  },
+  "Harvey::ec3d3b54-226c-450f-ac0a-842126d91309": {
+   "key": "Harvey::ec3d3b54-226c-450f-ac0a-842126d91309",
+   "company": "Harvey",
+   "title": "GTM Product Enablement Manager",
+   "location": "New York",
+   "url": "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91309",
+   "first_seen": "2026-12-07"
+  },
+  "n8n::b220e418-7989-456b-a900-01bb9655992d": {
+   "key": "n8n::b220e418-7989-456b-a900-01bb9655992d",
+   "company": "n8n",
+   "title": "Talent Operations & Enablement Partner",
+   "location": "Germany",
+   "url": "https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d",
+   "first_seen": "2026-12-23"
+  },
+  "n8n::85792d42-b352-4b43-bf54-0945206c319f": {
+   "key": "n8n::85792d42-b352-4b43-bf54-0945206c319f",
+   "company": "n8n",
+   "title": "Customer Success Programs & Enablement Manager",
+   "location": "United Kingdom",
+   "url": "https://jobs.ashbyhq.com/n8n/85792d42-b352-4b43-bf54-0945206c319f",
+   "first_seen": "2026-12-02"
+  },
+  "n8n::2e1ac6e2-90f7-4cb7-84b1-676465e76c79": {
+   "key": "n8n::2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
+   "company": "n8n",
+   "title": "Partner Enablement Manager (Remote EMEA)",
+   "location": "United Kingdom",
+   "url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
+   "first_seen": "2026-12-18"
+  },
+  "Anthropic::5426627008": {
+   "key": "Anthropic::5426627008",
+   "company": "Anthropic",
+   "title": "APAC GTM Enablement Lead",
+   "location": "Sydney, Australia",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426627008",
+   "first_seen": "2026-10-20"
+  },
+  "Anthropic::5461190008": {
+   "key": "Anthropic::5461190008",
+   "company": "Anthropic",
+   "title": "Head of Enablement Experience & Innovation",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5461190008",
+   "first_seen": "2026-11-07"
+  },
+  "Anthropic::5456939008": {
+   "key": "Anthropic::5456939008",
+   "company": "Anthropic",
+   "title": "Partner Enablement Lead, Beneficial Deployments",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456939008",
+   "first_seen": "2026-10-23"
+  },
+  "Anthropic::5458159008": {
+   "key": "Anthropic::5458159008",
+   "company": "Anthropic",
+   "title": "Partnerships Enablement Specialist, Japan",
+   "location": "Tokyo, Japan",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458159008",
+   "first_seen": "2026-11-12"
+  },
+  "Anthropic::5390960008": {
+   "key": "Anthropic::5390960008",
+   "company": "Anthropic",
+   "title": "Sales Manager Enablement Lead",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390960008",
+   "first_seen": "2026-10-20"
+  },
+  "Anthropic::5511483008": {
+   "key": "Anthropic::5511483008",
+   "company": "Anthropic",
+   "title": "Scaled Enablement Program Manager",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008",
+   "first_seen": "2026-12-16"
+  },
+  "OpenAI::4cfc6b6b-dd8f-4101-897d-3217e45db1e4": {
+   "key": "OpenAI::4cfc6b6b-dd8f-4101-897d-3217e45db1e4",
+   "company": "OpenAI",
+   "title": "Enablement Lead, Government",
+   "location": "Washington, DC",
+   "url": "https://jobs.ashbyhq.com/openai/4cfc6b6b-dd8f-4101-897d-3217e45db1e4",
+   "first_seen": "2026-10-20"
+  },
+  "OpenAI::a244270d-9308-4124-82d5-9c0b91eae1f2": {
+   "key": "OpenAI::a244270d-9308-4124-82d5-9c0b91eae1f2",
+   "company": "OpenAI",
+   "title": "Cyber Enablement Lead, Gov",
+   "location": "Washington, DC",
+   "url": "https://jobs.ashbyhq.com/openai/a244270d-9308-4124-82d5-9c0b91eae1f2",
+   "first_seen": "2026-10-20"
+  },
+  "OpenAI::0db002fa-9475-4222-9741-b4186914e370": {
+   "key": "OpenAI::0db002fa-9475-4222-9741-b4186914e370",
+   "company": "OpenAI",
+   "title": "Enablement Lead - Tokyo",
+   "location": "Tokyo, Japan",
+   "url": "https://jobs.ashbyhq.com/openai/0db002fa-9475-4222-9741-b4186914e370",
+   "first_seen": "2026-12-07"
+  },
+  "OpenAI::8842f4d5-dabb-4b15-a339-36ab13a6db11": {
+   "key": "OpenAI::8842f4d5-dabb-4b15-a339-36ab13a6db11",
+   "company": "OpenAI",
+   "title": "Enablement Lead",
+   "location": "Seoul, South Korea",
+   "url": "https://jobs.ashbyhq.com/openai/8842f4d5-dabb-4b15-a339-36ab13a6db11",
+   "first_seen": "2026-10-20"
+  },
+  "OpenAI::1790fe9e-2ac3-45df-894e-f731d243395f": {
+   "key": "OpenAI::1790fe9e-2ac3-45df-894e-f731d243395f",
+   "company": "OpenAI",
+   "title": "Enablement Lead",
+   "location": "New York City",
+   "url": "https://jobs.ashbyhq.com/openai/1790fe9e-2ac3-45df-894e-f731d243395f",
+   "first_seen": "2026-12-09"
+  },
+  "OpenAI::5ceff3dd-3503-4ea0-9ade-eeb36b29f14e": {
+   "key": "OpenAI::5ceff3dd-3503-4ea0-9ade-eeb36b29f14e",
+   "company": "OpenAI",
+   "title": "Data Scientist, Analytics Enablement",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/5ceff3dd-3503-4ea0-9ade-eeb36b29f14e",
+   "first_seen": "2026-11-04"
+  },
+  "OpenAI::4341f6dd-925a-43da-8c19-5195ef8b990c": {
+   "key": "OpenAI::4341f6dd-925a-43da-8c19-5195ef8b990c",
+   "company": "OpenAI",
+   "title": "Head of Enablement Leads, AMER",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/4341f6dd-925a-43da-8c19-5195ef8b990c",
+   "first_seen": "2026-12-02"
+  },
+  "OpenAI::44a25d94-eea2-45e0-945c-386a6f6753ec": {
+   "key": "OpenAI::44a25d94-eea2-45e0-945c-386a6f6753ec",
+   "company": "OpenAI",
+   "title": "Enablement Lead, Government",
+   "location": "London, UK",
+   "url": "https://jobs.ashbyhq.com/openai/44a25d94-eea2-45e0-945c-386a6f6753ec",
+   "first_seen": "2026-11-19"
+  },
+  "OpenAI::6dc6b517-c0e3-453d-924a-ffe13e36d28b": {
+   "key": "OpenAI::6dc6b517-c0e3-453d-924a-ffe13e36d28b",
+   "company": "OpenAI",
+   "title": "Sales Enablement Lead",
+   "location": "Singapore",
+   "url": "https://jobs.ashbyhq.com/openai/6dc6b517-c0e3-453d-924a-ffe13e36d28b",
+   "first_seen": "2026-11-17"
+  },
+  "OpenAI::13e09206-133e-464a-a8d4-d306c203be03": {
+   "key": "OpenAI::13e09206-133e-464a-a8d4-d306c203be03",
+   "company": "OpenAI",
+   "title": "Enablement Lead - EDU",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/13e09206-133e-464a-a8d4-d306c203be03",
+   "first_seen": "2026-11-19"
+  },
+  "OpenAI::42adb9a6-d2c0-4cf6-b493-44adf04cbf73": {
+   "key": "OpenAI::42adb9a6-d2c0-4cf6-b493-44adf04cbf73",
+   "company": "OpenAI",
+   "title": "Manager, Government Enablement",
+   "location": "Washington, DC",
+   "url": "https://jobs.ashbyhq.com/openai/42adb9a6-d2c0-4cf6-b493-44adf04cbf73",
+   "first_seen": "2026-12-12"
+  },
+  "OpenAI::db1aa8c9-0d5a-4584-9b14-29532c5d39d1": {
+   "key": "OpenAI::db1aa8c9-0d5a-4584-9b14-29532c5d39d1",
+   "company": "OpenAI",
+   "title": "Strategic Enablement Lead",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/db1aa8c9-0d5a-4584-9b14-29532c5d39d1",
+   "first_seen": "2026-12-11"
+  },
+  "OpenAI::a4453a40-6853-4361-a7c0-99accafae797": {
+   "key": "OpenAI::a4453a40-6853-4361-a7c0-99accafae797",
+   "company": "OpenAI",
+   "title": "Technical Sales Enablement Lead, Applied AI Architecture EMEA",
+   "location": "London, UK",
+   "url": "https://jobs.ashbyhq.com/openai/a4453a40-6853-4361-a7c0-99accafae797",
+   "first_seen": "2026-12-16"
+  },
+  "OpenAI::4dc968e0-933f-4081-a84f-c7597e92ad48": {
+   "key": "OpenAI::4dc968e0-933f-4081-a84f-c7597e92ad48",
+   "company": "OpenAI",
+   "title": "Technical Enablement Lead, AI Deployment, EMEA",
+   "location": "London, UK",
+   "url": "https://jobs.ashbyhq.com/openai/4dc968e0-933f-4081-a84f-c7597e92ad48",
+   "first_seen": "2026-12-15"
+  },
+  "OpenAI::86b35d0d-8475-4a51-8feb-f07c18251f12": {
+   "key": "OpenAI::86b35d0d-8475-4a51-8feb-f07c18251f12",
+   "company": "OpenAI",
+   "title": "Sales Enablement, EMEA",
+   "location": "Dublin, Ireland",
+   "url": "https://jobs.ashbyhq.com/openai/86b35d0d-8475-4a51-8feb-f07c18251f12",
+   "first_seen": "2026-12-24"
+  },
+  "SpaceX (SpaceXSI)::8946270002": {
+   "key": "SpaceX (SpaceXSI)::8946270002",
+   "company": "SpaceX (SpaceXSI)",
+   "title": "Director, Global Growth Marketing & Sales Enablement",
+   "location": "New York City, NY",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946270002?gh_jid=8946270002",
+   "first_seen": "2026-12-03"
+  },
+  "Meta::1618444803369050": {
+   "key": "Meta::1618444803369050",
+   "company": "Meta",
+   "title": "Integrity Expert Enablement Specialist",
+   "location": "Austin, TX",
+   "url": "https://www.metacareers.com/profile/job_details/1618444803369050/",
+   "first_seen": "2026-12-22"
+  },
+  "Meta::1711716557400510": {
+   "key": "Meta::1711716557400510",
+   "company": "Meta",
+   "title": "Integrity Expert Enablement Specialist",
+   "location": "Dublin, Ireland; London, UK",
+   "url": "https://www.metacareers.com/profile/job_details/1711716557400510/",
+   "first_seen": "2026-11-25"
+  },
+  "Meta::1568866285073773": {
+   "key": "Meta::1568866285073773",
+   "company": "Meta",
+   "title": "Enablement Operations Lead, SBG Vendor Operations",
+   "location": "Austin, TX; Menlo Park, CA; Seattle, WA; New York, NY; San Francisco, CA",
+   "url": "https://www.metacareers.com/profile/job_details/1568866285073773/",
+   "first_seen": "2026-12-17"
+  },
+  "Meta::2029673357682776": {
+   "key": "Meta::2029673357682776",
+   "company": "Meta",
+   "title": "Treasury Manager, Banking Operating Model and Enablement",
+   "location": "Menlo Park, CA",
+   "url": "https://www.metacareers.com/profile/job_details/2029673357682776/",
+   "first_seen": "2026-12-08"
+  },
+  "Meta::2338811200195385": {
+   "key": "Meta::2338811200195385",
+   "company": "Meta",
+   "title": "Enterprise Training & Enablement Lead, AI",
+   "location": "New York, NY",
+   "url": "https://www.metacareers.com/profile/job_details/2338811200195385/",
+   "first_seen": "2026-11-26"
+  },
+  "Meta::1482830713947771": {
+   "key": "Meta::1482830713947771",
+   "company": "Meta",
+   "title": "Finance Manager, AI Enablement",
+   "location": "Menlo Park, CA; San Francisco, CA",
+   "url": "https://www.metacareers.com/profile/job_details/1482830713947771/",
+   "first_seen": "2026-11-19"
+  },
+  "Meta::4577901059128121": {
+   "key": "Meta::4577901059128121",
+   "company": "Meta",
+   "title": "Finance Associate, AI Enablement",
+   "location": "Menlo Park, CA; San Francisco, CA",
+   "url": "https://www.metacareers.com/profile/job_details/4577901059128121/",
+   "first_seen": "2026-11-19"
+  },
+  "Meta::26024270537191968": {
+   "key": "Meta::26024270537191968",
+   "company": "Meta",
+   "title": "Partner Enablement Manager | Meta Reality Labs DACH",
+   "location": "Munich, Germany",
+   "url": "https://www.metacareers.com/profile/job_details/26024270537191968/",
+   "first_seen": "2026-10-20"
+  },
+  "NVIDIA::/job/US-CA-Santa-Clara/Director--AI-for-Productivity_JR2009808-1": {
+   "key": "NVIDIA::/job/US-CA-Santa-Clara/Director--AI-for-Productivity_JR2009808-1",
+   "company": "NVIDIA",
+   "title": "Director, AI Enablement",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--AI-for-Productivity_JR2009808-1",
+   "first_seen": "2026-10-24"
+  },
+  "NVIDIA::/job/US-CA-Santa-Clara/New-Product-Enablement-Business-System-Analyst_JR2016350": {
+   "key": "NVIDIA::/job/US-CA-Santa-Clara/New-Product-Enablement-Business-System-Analyst_JR2016350",
+   "company": "NVIDIA",
+   "title": "New Product Enablement Business System Analyst",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/New-Product-Enablement-Business-System-Analyst_JR2016350",
+   "first_seen": "2026-10-24"
+  },
+  "NVIDIA::/job/US-CA-Santa-Clara/Technical-Program-Manager--OEM-Enablement_JR2028754": {
+   "key": "NVIDIA::/job/US-CA-Santa-Clara/Technical-Program-Manager--OEM-Enablement_JR2028754",
+   "company": "NVIDIA",
+   "title": "Senior Technical Program Manager, OEM Enablement",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Manager--OEM-Enablement_JR2028754",
+   "first_seen": "2026-10-28"
+  },
+  "NVIDIA::/job/US-CA-Santa-Clara/OEM-Field-Enablement-Manager--HPE-and-HPI_JR2027634": {
+   "key": "NVIDIA::/job/US-CA-Santa-Clara/OEM-Field-Enablement-Manager--HPE-and-HPI_JR2027634",
+   "company": "NVIDIA",
+   "title": "OEM Field Enablement Manager, HPE and HPI",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/OEM-Field-Enablement-Manager--HPE-and-HPI_JR2027634",
+   "first_seen": "2026-10-24"
+  },
+  "NVIDIA::/job/US-CA-Santa-Clara/Senior-Program-Manager--Logistics-and-Fulfillment-Technology-Enablement_JR2021872": {
+   "key": "NVIDIA::/job/US-CA-Santa-Clara/Senior-Program-Manager--Logistics-and-Fulfillment-Technology-Enablement_JR2021872",
+   "company": "NVIDIA",
+   "title": "Senior Program Manager, Logistics and Fulfillment Technology Enablement",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Program-Manager--Logistics-and-Fulfillment-Technology-Enablement_JR2021872",
+   "first_seen": "2026-10-24"
+  }
+ },
+ "closed": {
+  "Sarvam::fcd803a8-6ffb-48fa-99f9-d7f43e6572ee": {
+   "key": "Sarvam::fcd803a8-6ffb-48fa-99f9-d7f43e6572ee",
+   "company": "Sarvam",
+   "title": "Technical Partner Enablement Manager",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/fcd803a8-6ffb-48fa-99f9-d7f43e6572ee",
+   "first_seen": "2026-10-20",
+   "closed": "2026-11-24"
+  },
+  "n8n::b45f4511-fae8-4ea1-ae88-f17d26f13acb": {
+   "key": "n8n::b45f4511-fae8-4ea1-ae88-f17d26f13acb",
+   "company": "n8n",
+   "title": "Sales Enablement Manager (Remote)",
+   "location": "Germany",
+   "url": "https://jobs.ashbyhq.com/n8n/b45f4511-fae8-4ea1-ae88-f17d26f13acb",
+   "first_seen": "2026-10-24",
+   "closed": "2026-11-24"
+  },
+  "n8n::fe60fa54-837e-4b52-b64a-a2e8a3f36bf1": {
+   "key": "n8n::fe60fa54-837e-4b52-b64a-a2e8a3f36bf1",
+   "company": "n8n",
+   "title": "Sales Enablement Manager (US East Coast)",
+   "location": "New York, United States",
+   "url": "https://jobs.ashbyhq.com/n8n/fe60fa54-837e-4b52-b64a-a2e8a3f36bf1",
+   "first_seen": "2026-10-24",
+   "closed": "2026-11-24"
+  },
+  "Glean::4696203005": {
+   "key": "Glean::4696203005",
+   "company": "Glean",
+   "title": "Product Enablement Lead",
+   "location": "Mountain View, CA; San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4696203005",
+   "first_seen": "2026-10-20",
+   "closed": "2026-11-25"
+  },
+  "Glean::4718548005": {
+   "key": "Glean::4718548005",
+   "company": "Glean",
+   "title": "Product Enablement Lead",
+   "location": "Nashville, TN",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4718548005",
+   "first_seen": "2026-10-20",
+   "closed": "2026-11-25"
+  },
+  "Glean::4718549005": {
+   "key": "Glean::4718549005",
+   "company": "Glean",
+   "title": "Product Enablement Lead",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4718549005",
+   "first_seen": "2026-10-20",
+   "closed": "2026-11-25"
+  },
+  "ElevenLabs::14c7802d-8e72-46b0-833c-3f0835363e48": {
+   "key": "ElevenLabs::14c7802d-8e72-46b0-833c-3f0835363e48",
+   "company": "ElevenLabs",
+   "title": "GTM Enablement - Sales Execution & North America Lead",
+   "location": "Remote",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/14c7802d-8e72-46b0-833c-3f0835363e48",
+   "first_seen": "2026-10-20",
+   "closed": "2026-11-26"
+  },
+  "ElevenLabs::7a235499-7cee-48f5-9fe4-3f4764b91865": {
+   "key": "ElevenLabs::7a235499-7cee-48f5-9fe4-3f4764b91865",
+   "company": "ElevenLabs",
+   "title": "GTM Enablement - Product",
+   "location": "Remote",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/7a235499-7cee-48f5-9fe4-3f4764b91865",
+   "first_seen": "2026-10-20",
+   "closed": "2026-11-26"
+  },
+  "ElevenLabs::820e5023-c637-4b36-91a9-f732f235998e": {
+   "key": "ElevenLabs::820e5023-c637-4b36-91a9-f732f235998e",
+   "company": "ElevenLabs",
+   "title": "GTM Enablement - Partner Program",
+   "location": "Remote",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/820e5023-c637-4b36-91a9-f732f235998e",
+   "first_seen": "2026-10-24",
+   "closed": "2026-11-26"
+  },
+  "NVIDIA::/job/US-CA-Santa-Clara/Cloud-Sales-Enablement-Manager_JR2020098": {
+   "key": "NVIDIA::/job/US-CA-Santa-Clara/Cloud-Sales-Enablement-Manager_JR2020098",
+   "company": "NVIDIA",
+   "title": "Cloud Sales Enablement Manager",
+   "location": "Santa Clara, CA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cloud-Sales-Enablement-Manager_JR2020098",
+   "first_seen": "2026-10-24",
+   "closed": "2026-11-27"
+  },
+  "n8n::fea09cae-58f1-4f3e-b4a0-daba6e7e5002": {
+   "key": "n8n::fea09cae-58f1-4f3e-b4a0-daba6e7e5002",
+   "company": "n8n",
+   "title": "Internal AI Enablement Lead",
+   "location": "Germany",
+   "url": "https://jobs.ashbyhq.com/n8n/fea09cae-58f1-4f3e-b4a0-daba6e7e5002",
+   "first_seen": "2026-10-24",
+   "closed": "2026-11-28"
+  },
+  "OpenAI::e0536ab8-fec4-47e2-a9e6-89f43e6b377b": {
+   "key": "OpenAI::e0536ab8-fec4-47e2-a9e6-89f43e6b377b",
+   "company": "OpenAI",
+   "title": "Enablement Lead, Knowledge Work",
+   "location": "Sydney, Australia",
+   "url": "https://jobs.ashbyhq.com/openai/e0536ab8-fec4-47e2-a9e6-89f43e6b377b",
+   "first_seen": "2026-10-20",
+   "closed": "2026-11-30"
+  },
+  "Harvey::4855ba0b-f458-4067-8586-201b8b502cdd": {
+   "key": "Harvey::4855ba0b-f458-4067-8586-201b8b502cdd",
+   "company": "Harvey",
+   "title": "Manager, CX Knowledge & Enablement",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/harvey/4855ba0b-f458-4067-8586-201b8b502cdd",
+   "first_seen": "2026-10-20",
+   "closed": "2026-12-08"
+  },
+  "Legora::8366a3af-2094-45d2-b3fe-fdcdf5dfb8a5": {
+   "key": "Legora::8366a3af-2094-45d2-b3fe-fdcdf5dfb8a5",
+   "company": "Legora",
+   "title": "AI Enablement Lead",
+   "location": "New York City",
+   "url": "https://jobs.ashbyhq.com/legora/8366a3af-2094-45d2-b3fe-fdcdf5dfb8a5",
+   "first_seen": "2026-10-31",
+   "closed": "2026-12-09"
+  },
+  "Sierra::18ee1234-4fd4-4e2e-8ccb-79448676978f": {
+   "key": "Sierra::18ee1234-4fd4-4e2e-8ccb-79448676978f",
+   "company": "Sierra",
+   "title": "Onboarding Lead, Sales Enablement",
+   "location": "San Francisco, CA",
+   "url": "https://jobs.ashbyhq.com/Sierra/18ee1234-4fd4-4e2e-8ccb-79448676978f",
+   "first_seen": "2026-10-23",
+   "closed": "2026-12-10"
+  },
+  "Legora::e1eeeeb6-c2b5-48fa-8638-b06dcdcbf569": {
+   "key": "Legora::e1eeeeb6-c2b5-48fa-8638-b06dcdcbf569",
+   "company": "Legora",
+   "title": "Field Enablement Manager - Customer Success",
+   "location": "Stockholm HQ",
+   "url": "https://jobs.ashbyhq.com/legora/e1eeeeb6-c2b5-48fa-8638-b06dcdcbf569",
+   "first_seen": "2026-10-20",
+   "closed": "2026-12-11"
+  },
+  "Harvey::4e960819-a08a-4d3e-821d-5bea9fb2f9fc": {
+   "key": "Harvey::4e960819-a08a-4d3e-821d-5bea9fb2f9fc",
+   "company": "Harvey",
+   "title": "GTM Enablement Manager, APAC",
+   "location": "Sydney",
+   "url": "https://jobs.ashbyhq.com/harvey/4e960819-a08a-4d3e-821d-5bea9fb2f9fc",
+   "first_seen": "2026-11-12",
+   "closed": "2026-12-14"
+  },
+  "Harvey::6c31b819-c3aa-470b-85ec-3b4c399d2a2f": {
+   "key": "Harvey::6c31b819-c3aa-470b-85ec-3b4c399d2a2f",
+   "company": "Harvey",
+   "title": "GTM Enablement Manager, APAC",
+   "location": "Singapore",
+   "url": "https://jobs.ashbyhq.com/harvey/6c31b819-c3aa-470b-85ec-3b4c399d2a2f",
+   "first_seen": "2026-11-12",
+   "closed": "2026-12-14"
+  },
+  "Sierra::fc4f328a-f09d-4861-9b3b-8884a7599ff3": {
+   "key": "Sierra::fc4f328a-f09d-4861-9b3b-8884a7599ff3",
+   "company": "Sierra",
+   "title": "Sales Enablement Lead",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/Sierra/fc4f328a-f09d-4861-9b3b-8884a7599ff3",
+   "first_seen": "2026-10-30",
+   "closed": "2026-12-15"
+  },
+  "OpenAI::c97a63f4-bfa3-4e7d-801e-036fa82e3c9a": {
+   "key": "OpenAI::c97a63f4-bfa3-4e7d-801e-036fa82e3c9a",
+   "company": "OpenAI",
+   "title": "Manager, Technical Revenue Enablement(B2B Enterprise)",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a",
+   "first_seen": "2026-12-09",
+   "closed": "2026-12-17"
+  },
+  "Meta::1820207972607262": {
+   "key": "Meta::1820207972607262",
+   "company": "Meta",
+   "title": "Enablement Operations Lead, Vendor Operations",
+   "location": "Austin, TX; Menlo Park, CA; Seattle, WA; New York, NY; San Francisco, CA",
+   "url": "https://www.metacareers.com/profile/job_details/1820207972607262/",
+   "first_seen": "2026-12-16",
+   "closed": "2026-12-18"
+  },
+  "Anthropic::5504262008": {
+   "key": "Anthropic::5504262008",
+   "company": "Anthropic",
+   "title": "Partner Enablement Manager GSI",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504262008",
+   "first_seen": "2026-12-08",
+   "closed": "2026-12-19"
+  },
+  "Meta::1048340428177328": {
+   "key": "Meta::1048340428177328",
+   "company": "Meta",
+   "title": "Technology Enablement Program Manager",
+   "location": "Menlo Park, CA",
+   "url": "https://www.metacareers.com/profile/job_details/1048340428177328/",
+   "first_seen": "2026-10-22",
+   "closed": "2026-12-19"
+  },
+  "ElevenLabs::24710bb7-62de-48d4-82c5-748c0d8aade2": {
+   "key": "ElevenLabs::24710bb7-62de-48d4-82c5-748c0d8aade2",
+   "company": "ElevenLabs",
+   "title": "GTM Enablement - Onboarding & Operations",
+   "location": "Remote",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/24710bb7-62de-48d4-82c5-748c0d8aade2",
+   "first_seen": "2026-10-24",
+   "closed": "2026-12-19"
+  },
+  "Notion::98bb09a8-2fdf-4c12-84dd-8568553159d8": {
+   "key": "Notion::98bb09a8-2fdf-4c12-84dd-8568553159d8",
+   "company": "Notion",
+   "title": "Head of Onboarding & Enablement Programs",
+   "location": "San Francisco, California",
+   "url": "https://jobs.ashbyhq.com/notion/98bb09a8-2fdf-4c12-84dd-8568553159d8",
+   "first_seen": "2026-10-20",
+   "closed": "2026-12-20"
+  },
+  "Anthropic::5462987008": {
+   "key": "Anthropic::5462987008",
+   "company": "Anthropic",
+   "title": "Lead, Talent Development & Enablement",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462987008",
+   "first_seen": "2026-12-15",
+   "closed": "2026-12-22"
+  },
+  "OpenAI::651b99ff-75d5-4a4b-b58a-335dca20f5e0": {
+   "key": "OpenAI::651b99ff-75d5-4a4b-b58a-335dca20f5e0",
+   "company": "OpenAI",
+   "title": "Manager, Strategic Enablement Leads",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/651b99ff-75d5-4a4b-b58a-335dca20f5e0",
+   "first_seen": "2026-12-11",
+   "closed": "2026-12-22"
+  },
+  "OpenAI::3ba1a42d-bad4-4809-979e-c7eb772f5998": {
+   "key": "OpenAI::3ba1a42d-bad4-4809-979e-c7eb772f5998",
+   "company": "OpenAI",
+   "title": "Head of GTM Enablement, APJ",
+   "location": "Singapore",
+   "url": "https://jobs.ashbyhq.com/openai/3ba1a42d-bad4-4809-979e-c7eb772f5998",
+   "first_seen": "2026-12-11",
+   "closed": "2026-12-23"
+  }
+ },
+ "meta_titles": {
+  "1277398403727586": "Software Engineer, Infrastructure",
+  "4043567932553615": "Software Engineer - Product (Technical Leadership)",
+  "1063449896341082": "ASIC Engineer, Design Verification",
+  "1639248364381190": "Network Engineer, Deployment & Support",
+  "704019139159184": "Software Engineer (Leadership) - Infrastructure",
+  "1047956890981577": "AI Specialist (Technical Leadership) - Product and Applied Research",
+  "9657291271065759": "Software Engineer, Product",
+  "1780259309366631": "Software Engineering, Machine Learning",
+  "2486789151677735": "Software Engineer, Infrastructure",
+  "998357492128826": "Software Engineer, Machine Learning",
+  "1420853345578936": "Product Manager",
+  "34138980215746375": "Product Manager, Central Products",
+  "1084428050580464": "Product Designer",
+  "1283364266159062": "Data Engineer, Product Analytics",
+  "1690022942358388": "Critical Facility Engineer",
+  "1203016587809246": "Software Engineer, iOS",
+  "1238249364564427": "Product Manager",
+  "435020605866341": "Data Scientist, Product Analytics",
+  "875077395010020": "Data Engineer, Analytics (Technical Leadership)",
+  "4455569504707135": "Research Scientist Intern, On-Device AI Model Optimization (PhD)",
+  "1665891037811282": "Software Engineer, Machine Learning RecSys",
+  "1584033410435097": "Research Scientist Intern, Smart Glasses in Wearables AI (PhD)",
+  "1854901739028477": "Network Engineer, Foundation & Support (Edge/Backbone Infrastructure Design)",
+  "1013029088279316": "Data Engineering Leader, Analytics ",
+  "4647361298838627": "Data Engineer, Analytics (Ranking, AI)",
+  "1626919348826835": "Data Center Production Operations Engineer",
+  "2697455420705628": "Product Manager, Growth Platforms",
+  "2045779119402472": "QA Engineering Lead",
+  "720234290553790": "Product Manager",
+  "1940312740718917": "Research Scientist Intern, Robotics - Meta Superintelligence Labs (PhD)",
+  "1770870020490643": "Executive Administrative Partner",
+  "3713685685437806": "Data Engineer, Product Analytics",
+  "1828905044780700": "Finance Associate, x-RL Finance",
+  "1481937976921461": "Electrical Subject Matter Expert",
+  "1085427191009477": "Hardware Engineer",
+  "2035912784006651": "Controls Subject Matter Expert",
+  "1949737129012337": "Construction Manager, Lease - Data Center Construction",
+  "1031032768371242": "Production Engineer",
+  "2309543522914406": "Signal Integrity / Power Integrity Engineer ",
+  "300760325782735": "Product Manager (Leadership)",
+  "2119062762001462": "Software Engineer Leadership, Machine Learning RecSys",
+  "691715269835265": "Product Manager, Machine Learning",
+  "961472602841468": "Product Manager",
+  "1010234865172301": "ASIC Engineer, Design",
+  "1368940075402433": "Optical Engineer, Test Automation and Optics NPI",
+  "1075389717795087": "Software Engineer (Technical Leadership) - Machine Learning",
+  "1061795906099278": "Software Engineer - iOS (Technical Leadership)",
+  "1288834486094873": "Lead Building Engineer",
+  "1187958502273564": "Software Engineer (Technical Leadership)",
+  "1721414708926696": "Software Engineer, Specialist (Embedded Systems)",
+  "4723409617931131": "Research Scientist Intern, Multimodal LLM and Speech-to-Speech Translation (PhD)",
+  "2105411693413958": "Research Scientist Intern, Robotics Hardware (PhD)",
+  "1070147800777577": "Data Scientist, Product Analytics",
+  "438521235471941": "Data Engineer, Product Analytics",
+  "1594361795310835": "Product Growth Analyst",
+  "1641406750475279": "Critical Facility Engineer",
+  "613354727793690": "Data Scientist, Analytics (Technical Leadership)",
+  "3489873754638185": "Data Science Director",
+  "903804022277159": "Product Manager, Central Product",
+  "816501496761265": "Product Management, Director",
+  "24894480136873895": "Product Manager",
+  "7868993783158276": "Production Engineering",
+  "1677343409989364": "Member of Product Staff",
+  "1842634287090273": "Product Manager, Infrastructure Capacity Planning",
+  "1795363151729651": "Software Engineer, Systems ML - Compilers / Kernels",
+  "1144181248272927": "Data Scientist, Product Analytics",
+  "1851348099357899": "Optical Engineering AI and Data Analytics Intern",
+  "1501113458299192": "Enterprise Technical Sales Specialist, Indonesia",
+  "2374330646419740": "Enterprise Technical Sales Specialist, APAC",
+  "1752750375978024": "Enterprise Technical Sales Manager, EMEA",
+  "1512065736047495": "Production Engineer",
+  "1111723361506997": "Softgoods Product Design Engineering Intern ",
+  "1544779060820466": "Community Engagement Manager",
+  "1075693681619982": "Creative Strategist, META Creative Shop LATAM",
+  "1363180574984325": "Software Engineer - Machine Learning (Technical Leadership)",
+  "1645503493182815": "Software Engineer, Machine Learning RecSys",
+  "3414246448833665": "Software Engineer, Systems ML",
+  "1397212694826926": "Product Designer",
+  "1229945984832289": "Product Designer",
+  "959228449078140": "Production Engineer",
+  "906391792398202": "Enterprise Technical Sales Specialist, EMEA",
+  "1479762266903375": "Product Designer, Instagram Private Sharing",
+  "4263630903853943": "Security Engineer, Applied AI",
+  "1524373675727629": "Software Engineer, Machine Learning",
+  "2282367178830920": "Software Engineer (Technical Leadership)",
+  "1466388538850943": "Software Engineer, Systems ML",
+  "4454815524774630": "Lead Building Engineer",
+  "3179330068927252": "Client Solutions Manager",
+  "1346637694687934": "Software Engineer, Systems ML",
+  "4173593806295761": "AI Research Scientist, Robotics",
+  "2176819739360965": "Production Engineering",
+  "855251524209676": "Executive Administrative Partner",
+  "1179229367490102": "Product Manager (Leadership)",
+  "1017755164517174": "Estimating Manager, MEP - Data Center",
+  "2270377726700595": "Enterprise Technical Sales Specialist, Singapore",
+  "1659928415915116": "Product Manager, WhatsApp - Brazil ",
+  "1446008381918730": "Product Manager, WhatsApp - India",
+  "5101897033369980": "Product Marketing Manager",
+  "2247983762446649": "ASIC Engineer, Foundry and IP",
+  "2216851339098979": "Corporate Accounting Manager",
+  "1296230207698571": "Technical Program Manager",
+  "1476493301035580": "Research Scientist, Machine Learning & Signal Processing [Technical Leadership]",
+  "1406063418333628": "HRBP, Ads Ranking AI Relevance",
+  "1566155018177167": "Product Designer, Human Interface",
+  "1641729270190677": "Product Marketing Manager",
+  "4452108591767075": "Product Designer \u2014 WhatsApp Brazil",
+  "2018699405745973": "Site Logistics Operations Specialist",
+  "1522213942607714": "Site Logistics Operations Lead",
+  "1598333112322426": "Product Designer \u2014 WhatsApp India",
+  "2211974449401350": "Research Scientist Intern, Audio, Machine Learning and Computer Vision (PhD)",
+  "1061970113523061": "Production Systems Engineer, Edge",
+  "1435494154152569": "Critical Facility Engineer",
+  "1404071541713403": "Production Systems Engineer, Edge",
+  "831663409504316": "Leased Facility Engineer",
+  "1546217040431552": "Security Engineer Investigator, Integrity Investigations, Intelligence, and Events",
+  "1863890048102334": "Environmental Analyst",
+  "28245852058411164": "Network Production Engineer (University Grad)",
+  "761097313681765": "Supply Planner, Reality Labs",
+  "1494123969078009": "Critical Operations Manager",
+  "1420264290310565": "WhatsApp - Software Engineer - Android",
+  "981723587621513": "WhatsApp - Software Engineer (Technical Leadership) - Android",
+  "612870871828801": "Software Engineer, Product",
+  "1033184163096349": "Network Engineer, Deployment & Support",
+  "744914351191839": "Critical Facility Engineer",
+  "2185283202380208": "Data Center Technician, Intern",
+  "1585631866900502": "Security Engineer, Investigations - i3E",
+  "1369229648397146": "ASIC Engineer, Design Verification",
+  "1414134214191432": "AI Research Scientist, FAIR Security, Privacy, and Reliability",
+  "1209811547971478": "Client Solutions Manager",
+  "1678529896662208": "Preconstruction Manager, New Regions and Expansions",
+  "1050177734644029": "Research Scientist Intern, Muse RL and Agents Team (PhD)",
+  "1143672684856388": "Network Engineer, Operations & Support",
+  "1403870205235329": "Software Engineering Director, AI for Incident Response",
+  "1615767092855621": "US Immigration Program Manager",
+  "2988199118196184": "Research Scientist Intern, VLM and Omni Model Post-Training (PhD)",
+  "2067000203934229": "Research Scientist Intern, Egocentric Vision-Language Models (PhD)",
+  "1139865145249047": "Research Scientist Intern, Multimodal Generative AI and Robotics (PhD)",
+  "1405498381042864": "Software Engineer - Infrastructure (Technical Leadership)",
+  "1839680137188723": "Research Scientist Intern, 3D World Modeling, Robotics and Generative AI (PhD)",
+  "2237519230439134": "Research Scientist Intern, Audio, Numerical Acoustics (PhD)",
+  "1674394627579563": "Research Scientist Intern, Spatial Audio Capture and Reproduction (PhD)",
+  "1106176811795569": "Software Engineer (Technical Leadership)",
+  "2927767784288515": "Manager, SOX Compliance",
+  "1624891432439039": "Quality & Reliability Engineering Intern",
+  "1383588067176943": "Security Engineer - Applied AI",
+  "1394915781774041": "Software Engineer, Android",
+  "980930315066694": "Communications Manager, AI Products",
+  "1307734557921429": "Area Schedule Lead, Mega Campus",
+  "1078872338374844": "Design Producer",
+  "2787411734955554": "Electrical Subject Matter Expert, Data Center Operations",
+  "2326448434856529": "Privacy Security Engineer, Privacy & Data Protection - Applied AI",
+  "953255894453403": "ASIC Engineer, Design for Test",
+  "1053404071098338": "ASIC Engineer, Design",
+  "2193201618154538": "Product Manager (Leadership)",
+  "1665646581625034": "Software Engineer - Reinforcement Learning Infrastructure, MSL (Technical Leadership)",
+  "1741405140270153": "Hardware Engineer, AI Accelerator Module Design",
+  "2374839409720164": "Research Scientist Intern, Wireless Research (PhD)",
+  "4539253743016608": "Data Center Capacity Engineer",
+  "2068897733740737": "Lab Engineer, Hardware Infrastructure",
+  "2781256275574469": "Mechanical Subject Matter Expert, Data Center Operations",
+  "935421859289673": "Mechanical Subject Matter Expert",
+  "2083510102283247": "Product Manager, Supply Chain Planning",
+  "28521165324173186": "Data Foundations and Infrastructure Manager",
+  "1445318067460987": "Software Engineer, Machine Learning",
+  "1107154275003262": "Regulatory Readiness Program Manager",
+  "1482104636877829": "Network Engineer, Foundation & Support",
+  "4484682335124635": "Security Engineer, Applied AI",
+  "4639028663082379": "Data Scientist, Meta Superintelligence Labs (Safety)",
+  "1128496099859192": "Materials Engineer Intern- Surface Finishing, Coating (PhD)",
+  "1017560617426882": "ASIC Engineer, Infrastructure Specialist",
+  "1763344164969127": "Structural Design Engineer - FEA (Intern)",
+  "2271558583687956": "Optical Engineering Intern - Camera, Depth & Cover Window Optics",
+  "1538803054712332": "Network Engineer - Optical Deployment (Route Build)",
+  "1107571295091375": "Network Engineer, Optical Deployment",
+  "1123459746795309": "ASIC Engineer Intern, Design Verification",
+  "848491638323385": "Designer",
+  "2273509843425444": "Thermal/Mechanical Engineer, NPI Technical Readiness ",
+  "699608119727078": "Software Engineer - Android (Technical Leadership)",
+  "2330934470984938": "Localization Program Manager",
+  "2709819839377555": "AI Research Scientist - MSL FAIR Foundations",
+  "1779272886591909": "Production Systems Engineer, Fleet AI Systems",
+  "4669809629922768": "Security Engineer - Applied AI",
+  "38498660649779880": "Network Production Engineer, Design",
+  "938746892241216": "Network Engineer, Foundation & Support",
+  "28059780470387858": "Electrical Engineer, Data Center - Design Engineering and Construction - Ops Eng",
+  "1062032900196411": "Research Scientist Intern, AI & System Co-Design (PhD)",
+  "1866761794487684": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
+  "1054006261009917": "Materials Regulatory Compliance (MRC) Intern",
+  "1990053158370397": "Automation Reliability & Sustaining Operations Engineer",
+  "1114862541082678": "Security Engineering Manager, Security Operations & Incident Response",
+  "1395155118889560": "Automated Warehouse Operations Engineer",
+  "2755821418213781": "ASIC Design Verification Engineer, DFT",
+  "4514957118745955": "Lead Counsel, Regulatory",
+  "1670149234051960": "Software Developer, GO Systems",
+  "4596319193960098": "ASIC Engineer, Performance Architecture and Modeling (University Grad)",
+  "1401559394843193": "Workday Integration Engineer",
+  "1062583486402341": "Research Scientist, AI & Systems Co-Design (PhD)",
+  "916838077403328": "ASIC Engineer, Performance Architecture and Modeling",
+  "1086151640855627": "Data Scientist, Meta Superintelligence Labs (Safety)",
+  "1846133356754334": "Contract Manager, Program & Portfolio Services",
+  "1685872255913876": "Data Center Production Operations Engineer",
+  "1048284581217404": "Data Scientist (Technical Leadership)",
+  "2432994397235709": "Technical Domain Manager",
+  "882415754757202": "AI Research Engineer",
+  "1407517847676303": "Data Scientist, Analytics (Technical Leadership)  ",
+  "28481093051507524": "Network Production Engineer (University Grad)",
+  "1508340500461438": "ASIC Engineer, Performance Architecture and Modeling",
+  "1442324251147141": "Partner Marketing Manager",
+  "1533953038154910": "Regional Quality Manager - Megasite",
+  "1095542206195257": "Data Center Infrastructure Management (DCIM) Engineer",
+  "1952991802037374": "Software Engineering Intern",
+  "1774440550364950": "AI Research Assistant (PhD)",
+  "893690770143024": "Solutions Architect, Business Agents",
+  "2342974003201767": "Software Engineer, Databases",
+  "4575460362780542": "Consumer Product Marketing Manager",
+  "1144873634774403": "Campus Construction Manager",
+  "1413600470222789": "Gigawatt Site Project Director, Data Centers",
+  "1793454285057119": "Data Engineer, Meta Superintelligence Labs ",
+  "1765096791303185": "Software Engineer (Technical Leadership)",
+  "1444040850982414": "Software Engineer (Technical Leadership)",
+  "2072264953651886": "Manager, Channel Strategy",
+  "1197871019082672": "Product Designer, Human Interface",
+  "2007380919925141": "Product Manager, Enterprise Solutions (Forward Deployed)",
+  "1713216779808487": "Critical Facility Engineer",
+  "1610304617506347": "ASIC Engineer, Design Verification",
+  "2560531364428830": "Facility Project Manager",
+  "687249053364137": "Technical Program Manager",
+  "1348476210222778": "Executive Administrative Partner",
+  "1755410732408318": "Data Scientist, Product",
+  "4374182922893050": "Data Scientist, Product",
+  "2050456652268351": "Technical Solutions Consultant",
+  "957354176761521": "Software Engineer, Multimedia & Multimodal AI",
+  "1379555217714628": "Connectivity Integration Lead",
+  "2411086396300206": "Software Engineer, GenAI Frameworks - MTIA",
+  "1064895849707262": "Research Scientist - AI Safety Red Teaming",
+  "1373603594867455": "Data Engineer Intern, Product Analytics (Summer 2027)",
+  "2124888874749534": "AI Data Center Development Manager",
+  "1757499218621634": "Business Support Engineer",
+  "1715110433259303": "Business Support Engineer - AdTech",
+  "2126277451575466": "Strategic Planning and Operations Lead, SMBG Global",
+  "919118150955812": "Integrity Science Engineer",
+  "902109179409028": "Privacy and Data Policy Manager ",
+  "2091533434973305": "Enterprise Technical Sales Specialist, APAC",
+  "2978982495789572": "Director of Public Policy, Greater China Region",
+  "2074478733432625": "ASIC Engineer, Design",
+  "1061685746738012": "ASIC Engineer, Design",
+  "1564387271657413": "Infrastructure Engineer, Automation and Tooling, Fullstack (Robotics)",
+  "2004683610187237": "Signal Integrity Engineer, Infrastructure Hardware",
+  "1455804789817348": "Director, Product Management - WhatsApp Brazil",
+  "1045686578504912": "Director, Product Management - WhatsApp India",
+  "1096213456288397": "ASIC Engineer Intern, Architecture",
+  "27754665087526682": "UX Researcher, Quantitative",
+  "1101176992279473": "Network Hardware Engineer, Infrastructure",
+  "1653726129532121": "Product Manager, Central Integrity",
+  "1622517359518694": "Infrastructure Accounting Manager",
+  "1092820423611310": "Community Engagement Manager",
+  "1416898639859504": "Cloud Production Platform Engineer",
+  "1035937879490629": "Production Systems Engineer, Sustaining",
+  "1115171328100974": "Data Science Director",
+  "1110356658031232": "AI Policy Manager, Legislation",
+  "3492253594282417": "Rack Build Planning Operations Manager",
+  "1298625432375018": "Software Engineer (Technical Leadership)",
+  "1064265249654997": "Associate General Counsel, Civil Litigation",
+  "1678014973457946": "Forward Deployed Engineer, Enterprise AI [LATAM]",
+  "1580908939884453": "Software Engineer, Systems ML -  Compilers / Kernels",
+  "5486943914865119": "Security Engineer",
+  "1010937694678906": "Electrical Subject Matter Expert",
+  "1421379753477566": "Community Engagement Manager",
+  "1823768988630973": "Production Systems Engineer, NPI Storage",
+  "2162477688015728": "Production Systems Engineer, NPI Compute",
+  "2419224192216550": "Software Engineer, HW/SW Co-Design",
+  "1442149171184618": "Software Engineer, AI Kernels & Performance Optimization \u2014 MTIA Software",
+  "2623937954716288": "Foundation Labs Engineer, Production Systems",
+  "1423772663152432": "Executive Support Technician",
+  "2082780019279407": "Software Engineer, Systems",
+  "929757023499411": "Data Scientist Intern, Product Analytics (PhD) (Summer 2027)",
+  "1467085388659048": "Security Detection Engineer, Insider Trust",
+  "3627905054044796": "Product Risk Program Manager",
+  "2947322545617694": "AI Research Scientist, Physical AI",
+  "1380052417665663": "Ads ML Developer Experience Tech Lead",
+  "1108081798559974": "Software Engineering Manager",
+  "1633096478817942": "Data Scientist Intern, Product Analytics (Summer 2027)",
+  "1380974339703907": "AI Research Scientist, CoreML - Monetization AI",
+  "812085245170536": "Network Operations Engineer",
+  "1625901405731213": "Brand Partnerships Lead",
+  "967592342369492": "Hardware Engineer, AI Accelerator Power Design",
+  "733224206480023": "Construction Manager | Gestionnaire de construction",
+  "2634351267000810": "Hardware Engineer, Power (DC/DC)",
+  "1405758674776749": "Hardware Engineer, AI Accelerator Module Validation",
+  "1811714969850096": "Director, Product Management - Agents and Intelligence",
+  "1612676913871919": "Silicon Validation Engineer, Infrastructure",
+  "933751172631170": "Software Engineer (Technical Leadership)",
+  "1754853365771854": "ASIC Engineer, Architecture Kernel Development",
+  "2030143354344439": "DPU RAS and Debug Architect, Infrastructure Silicon",
+  "1418925379595142": "Manager, Energy Analytics",
+  "949958114340533": "UX Researcher, Quantitative",
+  "769709699353828": "Network Engineer, Deployment & Support",
+  "1086884784057067": "ASIC Validation Engineer, Power Validation & Characterization",
+  "4322884088022032": "Infrastructure Engineer, Automation & Tooling",
+  "1616812923224613": "ASIC Validation Engineer, Network Validation & Characterization",
+  "1531341668630704": "Research Scientist \u2013 Central Applied Science",
+  "1038226098734847": "ASIC Engineer, Design Verification",
+  "1050656780699848": "Data Engineer, Technical Leadership (Ranking, AI)",
+  "1469752631642156": "DPU IO Architect, Infrastructure Silicon ",
+  "966396852519991": "DPU Networking Architect, Infrastructure Silicon",
+  "4384466011807153": "DPU Power Architect, Infrastructure Silicon ",
+  "1883085086000017": "DPU Performance Architect, Infrastructure Silicon",
+  "1619290696213069": "Machine Learning Engineer (Technical Leadership)",
+  "2561197087738216": "Research Scientist, Systems ML - HW/SW Co-Design",
+  "2642803532856407": "Product Manager (Leadership) - Risk",
+  "1442662441082363": "People Service Delivery Manager",
+  "2097712830820463": "Energy Analyst, Data Center Portfolio ",
+  "2464918144030553": "Product Manager, Infrastructure Capacity",
+  "28391927437139576": "Program Development Manager, Data Center Design and Construction",
+  "1053305197675966": "Technical Lead Engineer \u2014 Power Validation & Characterization",
+  "1559003698884457": "Technical Lead Engineer \u2014 Network Validation & Characterization",
+  "1654480162903792": "Contract Manufacturing Manager \u2014 Strategic Sourcing / Contract Manufacturing",
+  "1578890533342456": "Reliability Engineer, Robotics",
+  "838149832659606": "Pre/Post Silicon Validation Engineer",
+  "1403071628129596": "Program Manager, Executive Development",
+  "1773947077277080": "Hardware Engineer",
+  "1777714903507624": "Security Delivery Manager",
+  "1116279877825234": "Software Engineer, PAR Regulatory Readiness ",
+  "3221791248029792": "Software Engineer, Network Infrastructure",
+  "2245120489365403": "Component Quality Engineer, Optics",
+  "1865758441490305": "AI Research Scientist, CoreML - Monetization",
+  "4606561916156440": "Privacy Engineer, Implementation Review",
+  "1097633679812207": "Application Security Engineer, Privacy",
+  "1653585749638236": "Producer",
+  "1636221097847538": "Manager, Infrastructure Security and Compliance",
+  "934454852653183": "Associate General Counsel, Infrastructure & Telecom",
+  "1364785362399933": "Product Quality Engineer, Advanced Manufacturing",
+  "1393717199006353": "Privacy Engineer, Red Team",
+  "2092291905494339": "Mechanical Engineer, Infrastructure",
+  "1260164620521180": "Director, Executive Development",
+  "1931026907586265": "Enterprise Technical Sales Specialist, LATAM",
+  "1475372737760099": "Quality Program Manager, Data Center Design and Construction",
+  "1083634127930537": "Research Engineer, Privacy Evals - Meta Superintelligence Labs",
+  "1746789856394159": "Software Engineer - Host Networking",
+  "1557308069050870": "Technical Program Manager, Network Infrastructure: Backbone & Capacity Delivery",
+  "1423247596452637": "Executive Administrative Partner",
+  "1283568050445825": "Product Quality Engineer, MTIA",
+  "2153803492149585": "Product Designer, Human Interface",
+  "1391461065951901": "Technical Program Manager, ASIC",
+  "1611664887040314": "Business Solutions Engineer - Logistics",
+  "1736158034450556": "Facility Project Manager",
+  "889661774097050": "Program Manager, Regional Regulatory Readiness",
+  "1154738753397824": "Software Engineer, AI Specialist - Monetization (Technical Leadership)",
+  "3578241972328416": "Network Engineer, OSP Operations & Support",
+  "1796500981494634": "Software Engineer, Product (Technical Leadership)",
+  "4681548652164642": "Software Engineer (Technical Leadership)",
+  "1600283378263128": "ASIC Implementation Engineer, Static Verification",
+  "2152805521966105": "Product Security Engineer - Team Lead",
+  "1561436628974579": "Scaled Business Growth",
+  "2353582282118556": "Product Quality Engineer, Hardware Infrastructure",
+  "1064155186370895": "Data Center Campus Facility Manager",
+  "960129209791256": "ASIC Engineer, Power",
+  "942688768742784": "Area Construction Manager, Data Center",
+  "1278346834421210": "Network Engineer, Foundation & Support",
+  "2471900343171573": "Product Designer, Meta",
+  "2010995136240732": "Research Scientist, Multi-Modal Understanding & Synthesis",
+  "1054311670943904": "Program Manager, Security Risk Program",
+  "1676541020697010": "Global Solutions Partner",
+  "1881878742790429": "Data Scientist, Infrastructure Finance",
+  "1096046982813396": "Signal Integrity Engineer, Infrastructure Hardware",
+  "1070865265322507": "Mechanical Engineer, Data Center Operations Engineering",
+  "2480130759129688": "Production Systems Engineer",
+  "1407878191449887": "Research Engineer, Safety Evaluation",
+  "1390888449604521": "AI/HPC Network Performance Engineer",
+  "1961448117855201": "Network Production Engineer, DC Frontier",
+  "1382338574054675": "Energy Portfolio Manager, Pre-Operational Assets",
+  "897982373175803": "Director, Technical Program Management, Developer Infrastructure",
+  "1385120943705766": "Production Systems Engineer, AI Systems",
+  "1703761087566475": "Infrastructure Capacity Product Manager (Leadership)",
+  "1099237849230868": "Monetization & Business Economics Manager",
+  "1063946209792967": "Data Scientist, Product Analytics",
+  "968590792368057": "Area Project Controls Lead, Mega Campus",
+  "1705253033983509": "Postdoctoral Researcher (PhD) - FAIR - Core Learning",
+  "1023297133814750": "Network Production Engineer",
+  "2034285740545591": "ASIC Engineer, Performance Architecture and Modeling",
+  "1434849621914402": "Machine Learning Engineer, Experimentation",
+  "26504700389186009": "Area Schedule Lead, Mega Campus | Responsable de la planification r\u00e9gionale, m\u00e9ga-campus",
+  "1565004731662609": "Network Engineer, Foundation and Support (Edge/Backbone Infrastructure Design)",
+  "1318845793029610": "Scaled Business Growth",
+  "1391589155890491": "HR Business Partner, People@",
+  "1675040284335608": "Engineering Manager, ML Compilers (Triton / Kernel DSLs) ",
+  "1738451364026306": "Partner Engineering GenAI - US",
+  "1562502325557783": "Strategic Planning and Operations Lead, APAC Sales",
+  "950350708105091": "Technical Program Manager, Capacity Planning and Delivery",
+  "1704822071642848": "Research Scientist, Multi-Modal Human Understanding",
+  "25066716436359390": "Research Scientist, Demography and Survey Sciences",
+  "1117494364144809": "Performance & Capacity Engineer",
+  "1543033930899022": "Security Engineer",
+  "2145980249595711": "Regional Quality Manager - Megasite | Responsable r\u00e9gional de la qualit\u00e9 - Megasite",
+  "1022178240788536": "Site Logistics Operations Specialist ",
+  "1558754689628941": "Product Manager, Enterprise AI",
+  "1014133444993510": "Finance Manager, Infrastructure",
+  "1055258313794341": "Executive Administrative Partner",
+  "1951195652505011": "Product Manager, Agent Enablement",
+  "2549001132281569": "NPI Operations Program Manager",
+  "1982667469079015": "Compensation Business Partner ",
+  "1655658162184700": "Software Engineer, Recommendation Systems",
+  "921348677281196": "Logistics Operations Manager, Site Services",
+  "1615382236689607": "Communications Director, Enterprise Business",
+  "1785662459469947": "ASIC Engineer, Implementation",
+  "1044745675213474": "Network Development Manager, APAC",
+  "1358136816412021": "Network Engineer, Foundation & Support",
+  "1112309651311277": "Data Engineer, Meta Superintelligence Labs (Mobile Client)",
+  "939416365875204": "Data Platform & Governance Manager",
+  "2073946013166100": "Software Engineer - Technical Leadership",
+  "946712221314676": "Executive Administrative Partner",
+  "2503995206787248": "Product Marketing Manager, Growth & Market Expansion",
+  "1773516363840036": "Corporate Development Associate",
+  "28014079301609056": "Area Project Controls Manager, Data Center Construction",
+  "844038592087318": "Data Center Electrical Engineer",
+  "913805691774438": "Compiler Engineer, Graph Compiler Performance Optimization",
+  "1091979063350479": "Developer Marketing Manager",
+  "1552795169327162": "Software Development Engineer in Test",
+  "1102464902292466": "Software Engineer, LLVM Compiler",
+  "1405975361470175": "QA Engineering Lead, Product Quality Assurance",
+  "28471939065778915": "Technical Sourcing Manager, Network Systems ",
+  "1674758030272242": "Creative Director, International Marketing",
+  "1562541372542422": "Leased Facility Engineer",
+  "28164394276510854": "NPI Operations Program Manager",
+  "1065276992935295": "Network Development Manager, Network Investments",
+  "724650760083360": "Electrical Subject Matter Expert",
+  "1074900628348135": "Hardware Research Engineer, Meta Robotics Studio",
+  "1429008335773176": "VP Robotics ",
+  "2502850056895620": "Senior Project Controls & Risk Strategist, Data Center Development",
+  "1620747463058317": "Technical Program Manager, ASIC",
+  "1094260393089204": "Logistics Operations Manager",
+  "1743817316836705": "Network Engineer, Deployment & Support",
+  "1692628531801921": "Production Systems Engineer, AI Systems",
+  "2245964885941213": "Data Center Strategy & Planning Manager",
+  "1343564164433660": "Software Engineer, Data Infrastructure (Technical Leadership) ",
+  "3680225632143182": "Infrastructure Materials Manager",
+  "1781398486203764": "Software Engineer, Systems ML - Frameworks / Compilers / DL-Kernels | Ing\u00e9nieur logiciel sp\u00e9cialis\u00e9 en apprentissage automatique des syst\u00e8mes \u2013 cadres/compilateurs/noyaux d'apprentissage profond",
+  "1647308343713350": "Network Engineer, Operations & Support (Subsea)",
+  "1023800746932113": "Product Configuration Analyst",
+  "1063563173314893": "Software Engineer, ML (Technical Leadership)",
+  "1657933385282251": "Industrial Designer",
+  "819572631178199": "Enterprise Technical Sales Specialist, Indonesia",
+  "3638157606325591": "Mechanical Design Engineer: Robotics Hardware Engineering, Surfacing",
+  "1362992841919800": "Machine Learning Engineer (Technical Leadership)",
+  "1027492196490833": "Mechanical Engineer, Data Center Design Engineering",
+  "1716951046247425": "IP Network Design Engineer, Long-Term Design & Delivery",
+  "1611860677320474": "AI Research Manager - Meta Superintelligence Labs",
+  "925028560620591": "Copywriter, CX",
+  "1618611489618646": "Compiler Engineer, MTIA Software (Technical Leadership)",
+  "1016147127616653": "Research Scientist, Demography and Survey Sciences",
+  "979367111616403": "Research Scientist, Demography and Survey Sciences",
+  "1710406003571071": "Technical Program Manager, Central Products",
+  "1328138949105236": "Enterprise Technical Sales Specialist, Japan",
+  "1432172068743527": "Network Engineer, Backbone Operations",
+  "1043087054976326": "Research Scientist, FAIR Core Learning and Reasoning",
+  "2326569784778917": "Machine Learning SoC Architect",
+  "938733315911187": "Enterprise Technical Sales Manager",
+  "1980766752569637": "Product Design Prototyper, Human Interface",
+  "2269281750552752": "Creative Director, Human Interface",
+  "1012096054809383": "Area Schedule Lead, Leased Data Centers",
+  "1409968454314471": "Postdoctoral Researcher (PhD) - FAIR - Core Learning",
+  "1023092976990066": "ASIC Engineer, Power",
+  "915768267709333": "CMF Developer",
+  "869377912876339": "Global Head of Marketing, Instagram-Creators-Threads",
+  "1525571325609177": "Senior Data Architect - Supply Chain",
+  "1001245402541256": "Account Manager, Italy",
+  "1281177703893886": "Network Engineer, Foundation & Support (DC Design)",
+  "1053192694324641": "Site Loss Control Specialist - Construction Safety",
+  "1276926793901855": "Construction Manager - Data Center Design, Engineering, & Construction",
+  "2161686134610956": "Director, Technical Program Management (Ranking AI)",
+  "2711793419173868": "Research Scientist, AI Research (PhD)",
+  "2133495827507055": "Industrial Designer",
+  "26024270537191968": {
+   "t": "Partner Enablement Manager | Meta Reality Labs DACH",
+   "l": "Munich, Germany"
+  },
+  "1510576574212840": {
+   "t": "Research Scientist Intern, PhD \u2014 Meta Superintelligence Labs",
+   "l": "Menlo Park, CA"
+  },
+  "1760886881800470": {
+   "t": "Motion Designer, CX",
+   "l": "Los Angeles, CA; Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1123745393434437": {
+   "t": "Software Engineer, Embedded BSP/Kernel (Robotics OS)",
+   "l": "Redmond, WA; Burlingame, CA"
+  },
+  "1163260232775705": {
+   "t": "Product Management, Director",
+   "l": "Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1074436122076930": {
+   "t": "Software Engineer, LLVM Compiler - MTIA",
+   "l": "Menlo Park, CA"
+  },
+  "944630651655421": {
+   "t": "Visiting Researcher, Meta Superintelligence Labs ",
+   "l": "Menlo Park, CA"
+  },
+  "1436615821934863": {
+   "t": "Research Scientist Intern, AI-Driven Neural Interfaces (PhD)",
+   "l": "Menlo Park, CA; Burlingame, CA; New York, NY"
+  },
+  "1823307875501968": {
+   "t": "Software Engineer, SystemML - AI Networking",
+   "l": "Menlo Park, CA"
+  },
+  "1401543682021600": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Menlo Park, CA"
+  },
+  "848358355026771": {
+   "t": "Research Scientist Intern, Robotics Foundation Models Post-Training (PhD)",
+   "l": "Zurich, Switzerland"
+  },
+  "1458974916132836": {
+   "t": "Associate General Counsel, AI Product",
+   "l": "Menlo Park, CA"
+  },
+  "1061455070273842": {
+   "t": "Engineering Manager, Machine Learning",
+   "l": "Menlo Park, CA"
+  },
+  "2140440153223142": {
+   "t": "Senior Brand Designer, Meta Ads",
+   "l": "Menlo Park, CA"
+  },
+  "994737396214791": {
+   "t": "Research Intern - Self-Improving Agentic Systems and AI Research Agents",
+   "l": "London, UK"
+  },
+  "1079627324896327": {
+   "t": "Enterprise Security Engineer, Intern (Summer 2027)",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1677981003713152": {
+   "t": "Detection & Response Security Engineer, Intern (Summer 2027)",
+   "l": "New York, NY"
+  },
+  "1359570553913180": {
+   "t": "Security Engineer Posture Management, Intern (Summer 2027)",
+   "l": "New York, NY"
+  },
+  "2389925061779623": {
+   "t": "Research Scientist - Meta Recommendation Systems (PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "1142627778717858": {
+   "t": "Product Marketing Lead, Social and AI, Facebook",
+   "l": "Los Angeles, CA; Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1653640846108359": {
+   "t": "Security Engineer, Trust & Safety - Applied AI",
+   "l": "Menlo Park, CA; Washington, DC; New York, NY"
+  },
+  "1606573550460175": {
+   "t": "ASIC Engineer, Formal Verification",
+   "l": ""
+  },
+  "2088285795129882": {
+   "t": "Privacy Security Engineer, Privacy & Data Protection - Applied AI",
+   "l": "Menlo Park, CA"
+  },
+  "1470255745050402": {
+   "t": "Privacy Security Engineer, Privacy & Data Protection - Applied AI",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA; Washington, DC; New York, NY"
+  },
+  "4538695409740903": {
+   "t": "Technical Sourcing Manager, DC Power Infrastructure",
+   "l": "Menlo Park, CA; Seattle, WA"
+  },
+  "1389772523328596": {
+   "t": "ASIC Engineer, Infrastructure Silicon Validation",
+   "l": "Sunnyvale, CA"
+  },
+  "1792578481861391": {
+   "t": "Lease Connectivity Engineer, Data Center Infrastructure",
+   "l": "Remote, US"
+  },
+  "2660908554412579": {
+   "t": "Software Engineer, Systems ML",
+   "l": "Menlo Park, CA"
+  },
+  "1849835952851802": {
+   "t": "Software Engineer, Systems ML - Frameworks / Compilers / Kernels | Ing\u00e9nieur logiciel, Syst\u00e8mes ML, cadres/Compilateurs/Noyaux",
+   "l": "Toronto, Canada"
+  },
+  "2288012098648243": {
+   "t": "Research Scientist Intern, Audio, Machine Learning and Computer Vision (PhD)",
+   "l": "Cambridge, UK"
+  },
+  "2281070982817094": {
+   "t": "Research Scientist Intern \u2013 Robotics, World Models & Embodied AI (PhD)",
+   "l": "London, UK"
+  },
+  "1048049836887307": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "London, UK"
+  },
+  "1504698378149747": {
+   "t": "Software Engineering Manager, Ads Systems",
+   "l": "London, UK"
+  },
+  "1600320521294242": {
+   "t": "Senior Staff Machine Learning Engineer",
+   "l": "Tel Aviv, Israel; London, UK"
+  },
+  "2889145938130511": {
+   "t": "Privacy Security Engineer, Privacy & Data Protection - Applied AI",
+   "l": "London, UK"
+  },
+  "2316600655751692": {
+   "t": "Machine Learning Engineer",
+   "l": "Tel Aviv, Israel; London, UK"
+  },
+  "1040647122321443": {
+   "t": "ASIC Package Engineer",
+   "l": "Sunnyvale, CA; Austin, TX"
+  },
+  "932919123033502": {
+   "t": "Research Scientist Intern, Video Recommendations (PhD)",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "1781271223164569": {
+   "t": "Global Brand Experiences Lead, Creative Technologist",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1693085435712784": {
+   "t": "Global Supply Chain Operations Manager",
+   "l": "Menlo Park, CA; Fremont, CA"
+  },
+  "1886039392386822": {
+   "t": "Research Scientist Intern, FAIR - Multimodal Foundations (PhD)",
+   "l": "Paris, France"
+  },
+  "1620771789592841": {
+   "t": "Connectivity Engineer - Data Center Design, Engineering, & Construction",
+   "l": "Rosemount, MN"
+  },
+  "1104320825918317": {
+   "t": "Software Engineer - Central Growth",
+   "l": "Menlo Park, CA"
+  },
+  "1109011065312550": {
+   "t": "Director Software Engineering - Central Security",
+   "l": "Menlo Park, CA; New York, NY; Remote, US"
+  },
+  "964675182893333": {
+   "t": "Facility Project Manager",
+   "l": "El Paso, TX"
+  },
+  "2322095718604366": {
+   "t": "Director of Engineering, Business Messaging Optimization",
+   "l": "Menlo Park, CA"
+  },
+  "1443090567764073": {
+   "t": "Technical Domain Manager - Audio Visual",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA; Fremont, CA"
+  },
+  "29044546168568671": {
+   "t": "Research Scientist Intern, Feed Recommendations (PhD)",
+   "l": "Bellevue, WA"
+  },
+  "1262422456956937": {
+   "t": "Engineering Manager, OS Frameworks",
+   "l": "Burlingame, CA"
+  },
+  "1136354555738164": {
+   "t": "Research Scientist Intern, MSL Agents (PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "1081255008061721": {
+   "t": "Research Scientist Intern, FAIR - Physical Engineering AI (PhD)",
+   "l": "Seattle, WA; New York, NY"
+  },
+  "2322361288548512": {
+   "t": "Research Scientist Intern, FAIR - Multimodal Foundations (PhD)",
+   "l": "Bellevue, WA; Menlo Park, CA; Boston, MA; New York, NY; San Francisco, CA"
+  },
+  "2356892281747003": {
+   "t": "Research Scientist Intern, AI Alignment",
+   "l": "Menlo Park, CA; Seattle, WA; Boston, MA; New York, NY; San Francisco, CA"
+  },
+  "1839912343809045": {
+   "t": "Network Engineer, Foundation & Support (Edge/Backbone Infrastructure Design)",
+   "l": "London, UK"
+  },
+  "1582569213186235": {
+   "t": "Research Scientist Intern, Central Applied Science (PhD)",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "2325219948229698": {
+   "t": "Physical Design & Signoff CAD Engineer",
+   "l": "Taipei, Taiwan"
+  },
+  "971022345526176": {
+   "t": "Reality Labs Revenue Operations Lead",
+   "l": "Austin, TX"
+  },
+  "2194093991203321": {
+   "t": "Software Engineering Manager, AI Kernels & Performance Optimization \u2014 MTIA Software",
+   "l": "Bellevue, WA; Menlo Park, CA; New York, NY"
+  },
+  "1023154190171838": {
+   "t": "Research Scientist Intern, Meta Recommendation Systems - Core ML (PhD)",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA"
+  },
+  "1416549056773684": {
+   "t": "Research Scientist Intern, Meta Recommendation Systems (PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "1648122343381284": {
+   "t": "Research Scientist Intern, AI Core Machine Learning (PhD)",
+   "l": "Sunnyvale, CA; Bellevue, WA; Seattle, WA"
+  },
+  "2138780437002628": {
+   "t": "Distinguished Software Engineer, Recommendation Systems (AI/ML)",
+   "l": "Menlo Park, CA"
+  },
+  "1742095083544437": {
+   "t": "Business Development Manager, AI Partnerships",
+   "l": "Menlo Park, CA; Seattle, WA"
+  },
+  "1391862506035254": {
+   "t": "Messaging Policy Manager",
+   "l": "Menlo Park, CA; Washington, DC; New York, NY; San Francisco, CA"
+  },
+  "2161583831378405": {
+   "t": "Director, Board Liaison",
+   "l": "Menlo Park, CA"
+  },
+  "1617184846179840": {
+   "t": "Software Engineer - XF APAC Products",
+   "l": "Singapore"
+  },
+  "1095563319757160": {
+   "t": "Failure Analysis Engineer",
+   "l": "Fremont, CA"
+  },
+  "1106356978473637": {
+   "t": "Silicon Packaging Engineer",
+   "l": "Sunnyvale, CA; Austin, TX"
+  },
+  "2171476533578976": {
+   "t": "Research Scientist Intern, Search (PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "1817278782937025": {
+   "t": "Applied Research Scientist",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA; Burlingame, CA; New York, NY"
+  },
+  "1805880680562213": {
+   "t": "Energy Accounting Manager",
+   "l": "Austin, TX"
+  },
+  "1065192952780304": {
+   "t": "Infrastructure Accounting Manager",
+   "l": "Austin, TX; Menlo Park, CA"
+  },
+  "3265378000517806": {
+   "t": "Research Scientist Intern, Generative Recommendation Systems (PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "1583033776429868": {
+   "t": "Director, Business Development & Strategic Alliances",
+   "l": "Menlo Park, CA"
+  },
+  "1471718241508516": {
+   "t": "Research Scientist Intern, Robotics",
+   "l": "Burlingame, CA"
+  },
+  "1367959535215289": {
+   "t": "Systems Analyst, Access and Compromise Integrity",
+   "l": "New York, NY"
+  },
+  "1847850842915059": {
+   "t": "Product Analyst, Global Product Quality",
+   "l": "Menlo Park, CA; Seattle, WA"
+  },
+  "1987641745525671": {
+   "t": "ASIC Verification Engineer, Networking",
+   "l": "Sunnyvale, CA"
+  },
+  "1823027662342331": {
+   "t": "ASIC Engineer Intern, Physical Design",
+   "l": "Bangalore, India"
+  },
+  "1751935042548465": {
+   "t": "Research Scientist Intern, User Modeling and Reinforcement Learning (PhD)",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "1691709792593561": {
+   "t": "Research Scientist Intern, Ads Recommendations (PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "1426965155339653": {
+   "t": "Product Manager",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1829813064725578": {
+   "t": "Consumer Product Marketing Lead, Video",
+   "l": "Los Angeles, CA; Menlo Park, CA; Seattle, WA; New York, NY; San Francisco, CA"
+  },
+  "1722686882157341": {
+   "t": "Software Engineer, Infrastructure (Technical Leadership) - Central Security",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1174205791946130": {
+   "t": "Network Fiber Delivery Manager [Americas]",
+   "l": "Menlo Park, CA"
+  },
+  "1119533327598761": {
+   "t": "Network Development Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1007889151685275": {
+   "t": "Network Strategy & Data Analytics Lead",
+   "l": "New York, NY"
+  },
+  "1590981789387161": {
+   "t": "Director, Product Design",
+   "l": "San Francisco, CA"
+  },
+  "2368433610564528": {
+   "t": "Research Scientist Intern - Neural Representations Compression",
+   "l": "Redmond, WA"
+  },
+  "1789380188995838": {
+   "t": "Research Scientist Intern, Computer Vision - Video Intelligence (PhD)",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "1625515955324134": {
+   "t": "Research Scientist Intern, Ranking & Recommendations (PhD)",
+   "l": "Bellevue, WA; Menlo Park, CA; New York, NY"
+  },
+  "29358420983776961": {
+   "t": "Research Scientist Intern, FAIR - Video Generation Self-Improvement (PhD)",
+   "l": "Menlo Park, CA; Seattle, WA"
+  },
+  "3727662564049855": {
+   "t": "Research Scientist, Computer Vision (PhD)",
+   "l": "Burlingame, CA"
+  },
+  "1567168005156007": {
+   "t": "Research Scientist Intern, AI Research - Speech & Audio (PhD)",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1811645993254851": {
+   "t": "Research Scientist Intern, AI Research - Speech & Audio (PhD)",
+   "l": "London, UK"
+  },
+  "1507641867358116": {
+   "t": "Account Manager, Small and Medium Business Group (SMBG)",
+   "l": "Austin, TX; Chicago, IL"
+  },
+  "1439637241488486": {
+   "t": "ASIC Engineer, Physical Design CAD",
+   "l": "Bangalore, India"
+  },
+  "1412172437306781": {
+   "t": "Research Scientist",
+   "l": "London, UK"
+  },
+  "1461053675924234": {
+   "t": "Software Development Engineer in Test",
+   "l": "Menlo Park, CA; Seattle, WA"
+  },
+  "3661368204023469": {
+   "t": "Software Engineer, Infastructure - Central Integrity",
+   "l": "Menlo Park, CA"
+  },
+  "1400453972255145": {
+   "t": "Project Manager, Organic Content Integrity Operations - Speech Problems",
+   "l": "Washington, DC"
+  },
+  "1872280647276301": {
+   "t": "Network Development Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1656954472496223": {
+   "t": "Research Scientist Intern, Multimodal Learning for Robotics (PhD)",
+   "l": "Burlingame, CA"
+  },
+  "3272811716246648": {
+   "t": "Corporate Development Deal Lead",
+   "l": "Menlo Park, CA"
+  },
+  "28780356001614726": {
+   "t": "Audit and Compliance Manager",
+   "l": "Austin, TX"
+  },
+  "2223162934916610": {
+   "t": "Program Manager, Hardware Vendor Management",
+   "l": "Menlo Park, CA"
+  },
+  "2092854164702280": {
+   "t": "Program Manager Software and 3P AI",
+   "l": "Menlo Park, CA"
+  },
+  "1505899738040251": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Menlo Park, CA"
+  },
+  "2398415237313595": {
+   "t": "Marketing Manager, Wearables (APAC)",
+   "l": "Singapore"
+  },
+  "1143849258615388": {
+   "t": "Product Manager, Enterprise Solutions",
+   "l": "Bangalore, India"
+  },
+  "743426334702725": {
+   "t": "Software Engineer (Leadership) - Infrastructure",
+   "l": "Remote, UK; London, UK"
+  },
+  "1821743802191103": {
+   "t": "Product Marketing Manager, AI Growth Enterprise Products",
+   "l": "Singapore"
+  },
+  "1127102149763705": {
+   "t": "Research Scientist Intern, Generative AI (PhD)",
+   "l": "Singapore"
+  },
+  "1713161050367751": {
+   "t": "Research Scientist Intern, Agent for Recommendation (PhD)",
+   "l": "Singapore"
+  },
+  "27256481520713890": {
+   "t": "Research Scientist, World Modelling | Chercheur scientifique, mod\u00e9lisation du monde",
+   "l": "Montreal, Canada"
+  },
+  "1847186939636437": {
+   "t": "Research Scientist Intern, AI Core Machine Learning (PhD)",
+   "l": "London, UK"
+  },
+  "2310355666487379": {
+   "t": "Applied AI Architect, Meta Enterprise Platform (London)",
+   "l": "London, UK"
+  },
+  "3010192069330658": {
+   "t": "Solutions Architect - (12 Month Contract)",
+   "l": "Dublin, Ireland"
+  },
+  "969100159096154": {
+   "t": "Research Scientist Intern, AI Core Machine Learning (PhD)",
+   "l": "Paris, France"
+  },
+  "1179617661387917": {
+   "t": "Account Executive, Model AI API",
+   "l": "Austin, TX; New York, NY; San Francisco, CA"
+  },
+  "3759843327504708": {
+   "t": "Hardware Systems Architect, AI Hardware Products",
+   "l": "Menlo Park, CA"
+  },
+  "935521119427537": {
+   "t": "Finance Associate, Reality Labs",
+   "l": "Burlingame, CA"
+  },
+  "1121828427300243": {
+   "t": "Applied AI Architect, Meta Enterprise Platform",
+   "l": "Austin, TX; New York, NY; San Francisco, CA"
+  },
+  "2609404716185600": {
+   "t": "Research Engineer - AI Safety Systems and Guardrails",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "2082008865811696": {
+   "t": "Research Scientist Intern, Muse RL and Agents Team (PhD)",
+   "l": "Zurich, Switzerland; London, UK"
+  },
+  "4599557040258021": {
+   "t": "Program Manager. International Payments Testing",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "29581947484724918": {
+   "t": "Data Scientist, Product Analytics",
+   "l": "Tel Aviv, Israel"
+  },
+  "1358944629494375": {
+   "t": "Research Scientist Intern, Photorealistic Telepresence (PhD)",
+   "l": "Pittsburgh, PA; Redmond, WA"
+  },
+  "1553890293163197": {
+   "t": "Research Scientist Intern, Video RecSys (PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "1126899676481179": {
+   "t": "Research Scientist Intern, Computer Vision - Video Intelligence (PhD)",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "29305125179104964": {
+   "t": "Technical Program Manager, Infrastructure Data Centers | Gestionnaire de programme technique, centres de donn\u00e9es d'infrastructure",
+   "l": "Remote, Canada"
+  },
+  "1845015506680516": {
+   "t": "Network Engineer, Foundation & Support (Edge and Network Services Product Lifecycle Support)",
+   "l": "Denver, CO; Reston, VA; Menlo Park, CA"
+  },
+  "957720287051540": {
+   "t": "Research Scientist Intern, Photorealistic Telepresence (PhD)",
+   "l": "Burlingame, CA"
+  },
+  "4646669022284767": {
+   "t": "Technical Program Manager, Expert Engagement and Voice of Customer (AI)",
+   "l": "Menlo Park, CA"
+  },
+  "1094628856764257": {
+   "t": "Automation Program Manager, Legal and Compliance Operations",
+   "l": "Sunnyvale, CA; Austin, TX; Menlo Park, CA; New York, NY"
+  },
+  "1602407174411266": {
+   "t": "Security Engineering Manager, Anti-Scraping",
+   "l": "Menlo Park, CA"
+  },
+  "4779539398942214": {
+   "t": "US Immigration Program Manager (Strategy & Operations)",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1551507749512061": {
+   "t": "Software Engineer, Systems",
+   "l": "Tel Aviv, Israel; London, UK"
+  },
+  "2543470749484713": {
+   "t": "Applied AI Architect, Meta Enterprise Platform (India)",
+   "l": "Gurgaon, India"
+  },
+  "1056369097009090": {
+   "t": "Machine Learning Engineer",
+   "l": "Tel Aviv, Israel"
+  },
+  "1411303244365622": {
+   "t": "Software Engineer, Product",
+   "l": "Tel Aviv, Israel"
+  },
+  "1438523398456873": {
+   "t": "Technical Solutions Consultant, Meta Business Agent",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "1400500856481807": {
+   "t": "Investigations Analyst - Threats",
+   "l": "Sydney, Australia; Singapore"
+  },
+  "2922422108141088": {
+   "t": "AI Research Scientist, Visual Coding - MSL FAIR",
+   "l": "Menlo Park, CA"
+  },
+  "1761926741754475": {
+   "t": "Software Engineer, Product Engineering",
+   "l": "Tel Aviv, Israel"
+  },
+  "942076052079965": {
+   "t": "Client Solutions Manager, e-Commerce Marketplaces",
+   "l": "Singapore"
+  },
+  "899348339326560": {
+   "t": "AI Research Scientist - MSL",
+   "l": "Menlo Park, CA"
+  },
+  "1903232531024141": {
+   "t": "Research Scientist Intern PhD, PAR Safety Evals and Red Teaming",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1872420890835857": {
+   "t": "Research Scientist Intern, Robotic Control Policy (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1650197326550719": {
+   "t": "Business Engineer",
+   "l": "Seoul, South Korea"
+  },
+  "1377431597800315": {
+   "t": "Systems Engineer, Data Systems",
+   "l": "Pittsburgh, PA; Redmond, WA"
+  },
+  "1609995150178094": {
+   "t": "Global Security Head of Retail",
+   "l": "Menlo Park, CA"
+  },
+  "2067240330602365": {
+   "t": "Security Strategist",
+   "l": "Bellevue, WA; Menlo Park, CA; New York, NY"
+  },
+  "1667165678411134": {
+   "t": "Software Engineer - Network Switching",
+   "l": "Menlo Park, CA"
+  },
+  "1886852912490515": {
+   "t": "Research Scientist Intern, Human Sensing for Wearables, AR and VR (PhD)",
+   "l": "Zurich, Switzerland"
+  },
+  "1090859523835250": {
+   "t": "Community Lead-Muse",
+   "l": "Los Angeles, CA; Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "2302997017210194": {
+   "t": "Research Scientist Intern, Computer Vision - Video Intelligence (PhD)",
+   "l": "Singapore"
+  },
+  "4579367992208460": {
+   "t": "Research Scientist Intern, Generative Recommendation (PhD)",
+   "l": "Singapore"
+  },
+  "1445092670383137": {
+   "t": "Regulatory Non-Financial Reporting Manager",
+   "l": "Los Angeles, CA; Austin, TX; Atlanta, GA; Menlo Park, CA; Seattle, WA; Burlingame, CA; Washington, DC; New York, NY; San Francisco, CA; Chicago, IL"
+  },
+  "1885704782791100": {
+   "t": "Product Content Engineer - Content Strategist",
+   "l": "Singapore"
+  },
+  "1093572366619918": {
+   "t": "Content Engineer",
+   "l": "Singapore"
+  },
+  "1123118747349983": {
+   "t": "Product Communications Manager, WhatsApp",
+   "l": "Los Angeles, CA; Menlo Park, CA; Washington, DC; New York, NY; San Francisco, CA"
+  },
+  "931788632758193": {
+   "t": "Consumer Product Marketing Manager, Cross-Meta Ecosystem",
+   "l": "New York, NY; San Francisco, CA"
+  },
+  "1410855758779120": {
+   "t": "Software Engineer, Machine Learning - Central Integrity",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "1838454487574865": {
+   "t": "Research Scientist Intern, Ads Quality (PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "1632974211940516": {
+   "t": "Technical Program Manager, FAIR (AI Research) ",
+   "l": "Menlo Park, CA"
+  },
+  "2293091124595363": {
+   "t": "Application Manager, Planning",
+   "l": "Menlo Park, CA"
+  },
+  "1125383989877928": {
+   "t": "Research Scientist Intern, FM Quality ML (PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "4502174973433397": {
+   "t": "Data Scientist, Product Analytics",
+   "l": "London, UK"
+  },
+  "2157719081820509": {
+   "t": "Architect: Building, Site & Sustainability Engineering Team",
+   "l": "Menlo Park, CA"
+  },
+  "1165781989214784": {
+   "t": "Research Scientist Intern -GenAI, VLM, FlowMatching, Spatial Understanding (PhD)",
+   "l": "Zurich, Switzerland"
+  },
+  "1920724172670221": {
+   "t": "Research Scientist Intern, Monetization Ranking & AI Foundations (PhD)  ",
+   "l": "Sunnyvale, CA; Menlo Park, CA"
+  },
+  "3112302295640810": {
+   "t": "Agency Solutions Manager",
+   "l": "New York, NY; Chicago, IL"
+  },
+  "1671011604365053": {
+   "t": "Net Zero Manager, Supplier Clean Energy",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1139996808441103": {
+   "t": "Research Scientist Intern, Generative AI (PhD) (multiple locations)",
+   "l": "Zurich, Switzerland; London, UK"
+  },
+  "1218542847568705": {
+   "t": "Research Scientist Intern, Spatial Reasoning & Localization (PhD)",
+   "l": "Redmond, WA; Boston, MA"
+  },
+  "1296272445973940": {
+   "t": "Hardware Systems Architecture Intern, Performance & Workload Analysis",
+   "l": "Redmond, WA"
+  },
+  "1876410956875760": {
+   "t": "Infrastructure Security Monitoring Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1443535437197189": {
+   "t": "Marketing Strategy, Planning, and Operations Manager, Reality Labs",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1883872846321140": {
+   "t": "ASIC EDA Infrastructure Engineer Intern",
+   "l": "Sunnyvale, CA"
+  },
+  "1125933666493700": {
+   "t": "Network Engineer, Data Center Field Operations",
+   "l": "Los Lunas, NM; El Paso, TX"
+  },
+  "1276843437932538": {
+   "t": "Silicon Package Engineer",
+   "l": "Hsinchu, Taiwan; Taipei, Taiwan"
+  },
+  "2439439363131036": {
+   "t": "Research Scientist Intern, AI Maps (PhD)",
+   "l": "Seattle, WA"
+  },
+  "1457417369832343": {
+   "t": "Research Scientist Intern, Muse Post-Training & Flywheel (PhD)",
+   "l": "Singapore"
+  },
+  "1604453944751764": {
+   "t": "AI Sound Design Lead",
+   "l": "Fremont, CA"
+  },
+  "3012938132389686": {
+   "t": "Incident Response Team Lead",
+   "l": "Austin, TX"
+  },
+  "2877522235965538": {
+   "t": "Community Engagement Manager",
+   "l": "Aiken, SC; Forest City, NC; Stanton Springs, GA"
+  },
+  "1406087328180524": {
+   "t": "Research Scientist Intern, Generative AI & 3D Generation (PhD)",
+   "l": "Burlingame, CA"
+  },
+  "1130353949391150": {
+   "t": "Interaction/UX Sound Designer - FoA",
+   "l": "Menlo Park, CA; Fremont, CA"
+  },
+  "893926973732328": {
+   "t": "Data Center Facility Operations Area Director",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "29110992718519555": {
+   "t": "Network Planner, Network Infrastructure",
+   "l": "Menlo Park, CA"
+  },
+  "1414987577372371": {
+   "t": "Research Scientist Intern, Robotics Foundation Models, Agentic RL (PhD) ",
+   "l": "Menlo Park, CA"
+  },
+  "1161973130109332": {
+   "t": "Battery Algorithms Engineering Intern",
+   "l": "Sunnyvale, CA; Redmond, WA"
+  },
+  "2130868564194467": {
+   "t": "Visiting Researcher, Release to Production",
+   "l": "Menlo Park, CA"
+  },
+  "1826604892017856": {
+   "t": "Research Scientist Intern, AI Agents and Machine Learning (PhD)",
+   "l": "Sunnyvale, CA; Menlo Park, CA"
+  },
+  "1382585507071398": {
+   "t": "Solutions Architect",
+   "l": "Seoul, South Korea"
+  },
+  "1895256495232542": {
+   "t": "Research Scientist Intern, Optical System Design (PhD)",
+   "l": "Sunnyvale, CA"
+  },
+  "1130109702899979": {
+   "t": "Associate General Counsel, Political Activities",
+   "l": "Austin, TX; Washington, DC; Chicago, IL"
+  },
+  "1477630144221735": {
+   "t": "Software Engineer - Traffic Efficiency",
+   "l": "Menlo Park, CA"
+  },
+  "964439272759912": {
+   "t": "Software Engineer - Android (Technical Leadership)",
+   "l": "London, UK"
+  },
+  "1019023187115447": {
+   "t": "Network Implementation Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1660129028990068": {
+   "t": "HR Director, Central Products",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1784709659480153": {
+   "t": "Integrated Marketing Manager, Public Affairs Marketing",
+   "l": "Menlo Park, CA; Washington, DC; New York, NY"
+  },
+  "1360872392639317": {
+   "t": "Partner Engineer, Payments & Financial Technologies",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "2153360122218717": {
+   "t": "Data Platform and Agentic Governance Lead, HR Technology ",
+   "l": "Austin, TX; Menlo Park, CA; New York, NY"
+  },
+  "1130559729904037": {
+   "t": "Producer, Sound & Voice",
+   "l": "San Francisco, CA"
+  },
+  "1656970702686685": {
+   "t": "Principal Portfolio Manager, Infrastructure Development",
+   "l": "Menlo Park, CA; Seattle, WA; Remote, US"
+  },
+  "1154573427521292": {
+   "t": "Software Engineer - Backend, Standalone Apps Team",
+   "l": "Menlo Park, CA"
+  },
+  "2162194194667254": {
+   "t": "Hardware Thermal Engineer, Infrastructure",
+   "l": "Taipei, Taiwan"
+  },
+  "870265539483095": {
+   "t": "Corporate Development Integration Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1461164175486256": {
+   "t": "SEC Reporting Manager",
+   "l": "Menlo Park, CA"
+  },
+  "3209970585860415": {
+   "t": "Tax Controversy Attorney",
+   "l": "Menlo Park, CA"
+  },
+  "1139887762235474": {
+   "t": "Labor Strategy and Delivery Lead, Data Center Construction",
+   "l": "Menlo Park, CA"
+  },
+  "1769429977466758": {
+   "t": "Software Engineer, Machine Learning - Ads Products",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "4456053234655827": {
+   "t": "Software Engineer, Product - Ads Products",
+   "l": "Menlo Park, CA"
+  },
+  "2082583159046883": {
+   "t": "Research Scientist - Monetization GenAI",
+   "l": "London, UK"
+  },
+  "2578515725953331": {
+   "t": "Network Development Manager, Network Investments",
+   "l": "Dublin, Ireland; Johannesburg, South Africa; London, UK"
+  },
+  "1176937274687383": {
+   "t": "Program Manager, Creative X",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1101124769420821": {
+   "t": "Supply Chain Analyst, Planning & Systems",
+   "l": "Menlo Park, CA"
+  },
+  "2432079507324778": {
+   "t": "Research Scientist Intern,  AI Core Machine Learning (PhD)",
+   "l": "Sunnyvale, CA; Menlo Park, CA"
+  },
+  "3557491641077012": {
+   "t": "Robotics Engineer, Logistics Automation",
+   "l": "Fremont, CA"
+  },
+  "2091557968116092": {
+   "t": "Supply Chain Enterprise Program Manager",
+   "l": "Sunnyvale, CA"
+  },
+  "1467640208651964": {
+   "t": "Director, Network Site Investments",
+   "l": "Menlo Park, CA"
+  },
+  "1863525258169409": {
+   "t": "Network Site Investments Manager",
+   "l": "Denver, CO; Menlo Park, CA; Seattle, WA; Boston, MA"
+  },
+  "1314884960730724": {
+   "t": "Public Affairs Marketing Manager",
+   "l": "Washington, DC; New York, NY"
+  },
+  "969739795749328": {
+   "t": "AI Research Scientist, Multi-Agent Memory - FAIR, MSL",
+   "l": "Menlo Park, CA"
+  },
+  "1078260851861948": {
+   "t": "Fleet Operations Manager, Data Center Infrastructure",
+   "l": "Hillsboro, OR; Gallatin, TN; Jeffersonville, IN; Prineville, OR; Lebanon, IN; Kuna, ID"
+  },
+  "1001507553013147": {
+   "t": "Software Engineer, Infrastructure - Ads Infra and Ranking",
+   "l": "Sunnyvale, CA"
+  },
+  "1805076500545259": {
+   "t": "Software Engineer, Infrastructure - Ads Infra and Ranking",
+   "l": "Bellevue, WA"
+  },
+  "1828281961786935": {
+   "t": "Software Engineer, Machine Learning - Ads Infra and Ranking",
+   "l": "Menlo Park, CA"
+  },
+  "1670489511324528": {
+   "t": "Research Scientist Intern, Computational Photography & Computer Vision (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1027757380349917": {
+   "t": "Director & Associate General Counsel, International Regulatory Engagement ",
+   "l": "London, UK"
+  },
+  "1672589297827250": {
+   "t": "Design Project Lead, Data Center Design and Construction",
+   "l": "Denver, CO; Reston, VA; Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1378929740786168": {
+   "t": "Marketing Science Partner - Mid Market NA",
+   "l": "New York, NY"
+  },
+  "2110367506251350": {
+   "t": "LINCS Security Engineer",
+   "l": "Temple, TX; Papillion, NE; Aurora, IL; Garland, TX; DeKalb, IL; Huntsville, AL; Houston, TX"
+  },
+  "1875991733421297": {
+   "t": "Research Scientist Intern, MSL - Multimodal Interaction and Generation (PhD)",
+   "l": "Singapore"
+  },
+  "1123262887278541": {
+   "t": "HR Business Partner ",
+   "l": "Menlo Park, CA"
+  },
+  "3047161778949393": {
+   "t": "HR Business Partner",
+   "l": "Burlingame, CA; San Francisco, CA"
+  },
+  "1095695516417829": {
+   "t": "Designer",
+   "l": "New York, NY"
+  },
+  "2647717112305510": {
+   "t": "Program Manager, Controls Management",
+   "l": "Menlo Park, CA; Washington, DC; New York, NY; San Francisco, CA"
+  },
+  "1140029915668368": {
+   "t": "Analytics Business Partner",
+   "l": "Menlo Park, CA; Washington, DC; New York, NY; San Francisco, CA"
+  },
+  "1100150399514897": {
+   "t": "Research Scientist Intern, Audio Systems (PhD)",
+   "l": "Sunnyvale, CA"
+  },
+  "1159789876480295": {
+   "t": "Director - Data Scientist",
+   "l": "Menlo Park, CA"
+  },
+  "1560905132724186": {
+   "t": "Research Intern \u2014 Neural Network Training and Hardware\u2013Software Co-Design",
+   "l": "Redmond, WA"
+  },
+  "1426787916328283": {
+   "t": "Software Engineer, Systems",
+   "l": "London, UK"
+  },
+  "28510310425331245": {
+   "t": "Manager, Network Deployment & Support",
+   "l": "Denver, CO; Reston, VA; Menlo Park, CA; Seattle, WA; Boston, MA"
+  },
+  "1151356350748440": {
+   "t": "Talent Intelligence Researcher, APAC",
+   "l": "Singapore"
+  },
+  "3438561066312236": {
+   "t": "Critical Facility Engineer",
+   "l": "Singapore"
+  },
+  "1150634837877433": {
+   "t": "Producer - Creative X",
+   "l": "Los Angeles, CA; Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1618107042649941": {
+   "t": "Network Implementation Engineer - Fiber Delivery",
+   "l": "Menlo Park, CA"
+  },
+  "2567900767053390": {
+   "t": "Global Supply Chain Manager, ODM Network Switches Infrastructure Supply Chain",
+   "l": "Remote, US"
+  },
+  "2690374264750493": {
+   "t": "Research Scientist Intern, TPU(PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "997421852701968": {
+   "t": "Director, Compute Manufacturing & Strategic Sourcing",
+   "l": "Fremont, CA"
+  },
+  "2474739616386250": {
+   "t": "AI Specialist - VR",
+   "l": "Redmond, WA; Burlingame, CA; New York, NY; Seattle, WA"
+  },
+  "3455551204832865": {
+   "t": "HR Business Partner, Meta Superintelligence Labs (MSL) ",
+   "l": "Menlo Park, CA"
+  },
+  "1152480800601146": {
+   "t": "Research Scientist, Omnilingual (FAIR)",
+   "l": "Paris, France"
+  },
+  "1345122305360373": {
+   "t": "UX Research Scientist, User Safety",
+   "l": "Burlingame, CA"
+  },
+  "1847131683137830": {
+   "t": "Security & Compliance Operations Lead, Global Operations",
+   "l": "Austin, TX; New York, NY"
+  },
+  "1676116714093186": {
+   "t": "Research Scientist Intern, LLM Memory and Skills (PhD)",
+   "l": "Bellevue, WA; Seattle, WA; New York, NY"
+  },
+  "1001990358961953": {
+   "t": "Software Engineer, Infrastructure, Applied AI",
+   "l": "London, UK"
+  },
+  "1678750017179659": {
+   "t": "Applied AI Architect, Meta Enterprise Platform (Singapore)",
+   "l": "Singapore"
+  },
+  "1817149119485247": {
+   "t": "Payroll Analyst, Mobility Payroll Program and Operations",
+   "l": "Austin, TX"
+  },
+  "1110879381568123": {
+   "t": "Software Engineer, Product, Applied AI",
+   "l": "London, UK"
+  },
+  "1485225680155300": {
+   "t": "Mechanical Subject Matter Expert, Data Center Critical Facilities",
+   "l": "Singapore"
+  },
+  "1041312565573464": {
+   "t": "Technical Program Manager - AI Infrastructure ",
+   "l": "Taipei, Taiwan"
+  },
+  "3265249643659471": {
+   "t": "Lead, Content Business Development",
+   "l": "Los Angeles, CA"
+  },
+  "1172768971855228": {
+   "t": "AI Engineer, Specialist - VR - (Technical Leadership)",
+   "l": "Redmond, WA; Burlingame, CA; New York, NY; Seattle, WA"
+  },
+  "2194663121400231": {
+   "t": "Executive Recruiting Partner",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1851134056233013": {
+   "t": "Program Manager, Emerging Technical Talent Strategy",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1447131743482590": {
+   "t": "UX Research Scientist Intern, Contextual AI (PhD)",
+   "l": "Redmond, WA"
+  },
+  "2450572595421422": {
+   "t": "Production Engineer",
+   "l": "London, UK"
+  },
+  "1804119604135160": {
+   "t": "Software Engineer, Machine Learning, Applied AI ",
+   "l": "London, UK"
+  },
+  "991172566845301": {
+   "t": "Senior Software Specialist - AI/ML - Ads",
+   "l": "London, UK"
+  },
+  "1382697917119311": {
+   "t": "Research Scientist Intern, Audio, Machine Learning and Computer Vision (PhD)",
+   "l": "Cambridge, UK"
+  },
+  "1151602707382306": {
+   "t": "Director, Entertainment Partnerships, NORAM",
+   "l": "Los Angeles, CA"
+  },
+  "1432499278390948": {
+   "t": "Forward Deployed Engineer, Enterprise AI (Bangalore)",
+   "l": "Bangalore, India"
+  },
+  "29034450339514945": {
+   "t": "Research Scientist Intern, Video Recommendations (PhD)",
+   "l": "Singapore"
+  },
+  "1647111540287326": {
+   "t": "Principal Strategic Sourcing Manager- Muse Gadgets",
+   "l": "Singapore"
+  },
+  "2299049220936207": {
+   "t": "Security & Compliance Operations Lead, Global Operations",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "1725700665844666": {
+   "t": "Research Scientist, Neural Interfaces for Wearables",
+   "l": "Burlingame, CA; New York, NY"
+  },
+  "3272667389591898": {
+   "t": "AI Engineer, Specialist - VR",
+   "l": "Redmond, WA; Burlingame, CA; New York, NY; Seattle, WA"
+  },
+  "1158829233342350": {
+   "t": "Research Scientist Intern, Diffractive Optics (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1092979223754272": {
+   "t": "Research Scientist, AI Language Research",
+   "l": "Paris, France"
+  },
+  "1674297360998408": {
+   "t": "Research Scientist Intern, Materials Architecture & Device Integration (PhD)",
+   "l": "Redmond, WA"
+  },
+  "877502507478895": {
+   "t": "Production Engineer",
+   "l": "London, UK"
+  },
+  "1008233061608583": {
+   "t": "Market Specialist, Thailand",
+   "l": "Singapore"
+  },
+  "1457340473156962": {
+   "t": "Technical Solutions Consultant",
+   "l": "Singapore"
+  },
+  "1157475613903880": {
+   "t": "Research Scientist Intern, LLM-Native Recommendation Systems (PhD)",
+   "l": "Singapore"
+  },
+  "980148701387295": {
+   "t": "Public Policy Manager",
+   "l": "S\u00e3o Paulo, Brazil; Brasilia, Brazil"
+  },
+  "1434021812220377": {
+   "t": "US Indirect Tax Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1379969380674941": {
+   "t": "Retail Operations Field Manager",
+   "l": "Los Angeles, CA; New York, NY"
+  },
+  "1500136678656794": {
+   "t": "Research Scientist Intern, Perception, Displays and Graphics (PhD)",
+   "l": "Sunnyvale, CA"
+  },
+  "4645497549051802": {
+   "t": "Internal Communications Manager, Enterprise Platform",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1885691272599336": {
+   "t": "Construction Manager, Data Center",
+   "l": "Cheyenne, WY; Eagle Mountain, UT"
+  },
+  "1479650870757468": {
+   "t": "Construction Manager, Data Center",
+   "l": "El Paso, TX"
+  },
+  "1638158854473837": {
+   "t": "Visual Designer, Product Creative (Human Interface)",
+   "l": "Seattle, WA"
+  },
+  "1162184956309538": {
+   "t": "AI Risk Program Manager",
+   "l": "Menlo Park, CA"
+  },
+  "28977971385164064": {
+   "t": "Camera Perception Engineer ",
+   "l": "Sunnyvale, CA; Burlingame, CA"
+  },
+  "1662494832247659": {
+   "t": "Business Engineer",
+   "l": "Austin, TX; Seattle, WA; San Francisco, CA"
+  },
+  "2154385498500697": {
+   "t": "Crisis Management Lead, Americas",
+   "l": "Fremont, CA"
+  },
+  "4529244430625751": {
+   "t": "Visiting Researcher, AI Mentorship Program (PhD)",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA; New York, NY; San Francisco, CA"
+  },
+  "1454097660242651": {
+   "t": "Creator and Content Benchmarking Lead, Product Content Engineer ",
+   "l": "New York, NY"
+  },
+  "4738167219805618": {
+   "t": "Network Engineer, Foundation & Support",
+   "l": "El Paso, TX; New Albany, OH"
+  },
+  "1032486706154756": {
+   "t": "Product Manager, Content Integrity, Harm Prevention",
+   "l": "Menlo Park, CA"
+  },
+  "971210335715482": {
+   "t": "Research Scientist Intern, Intelligent Camera Systems (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1519471390201718": {
+   "t": "UX Researcher, Mixed Methods",
+   "l": "Bellevue, WA; Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1622433179922692": {
+   "t": "Software Engineer (Leadership), Systems",
+   "l": "Tel Aviv, Israel"
+  },
+  "1661314105605589": {
+   "t": "Full Stack Engineer (Technical Leadership), WhatsApp",
+   "l": "Bangalore, India"
+  },
+  "1132443246177105": {
+   "t": "Full Stack Engineer, WhatsApp",
+   "l": "Bangalore, India"
+  },
+  "1122419357210009": {
+   "t": "Network Engineer, Deployment & Support",
+   "l": "Singapore"
+  },
+  "2153692841909135": {
+   "t": "Agency Partner",
+   "l": "Gurgaon, India; Mumbai, India"
+  },
+  "1794418755199423": {
+   "t": "Data Operations Program Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1463640159052438": {
+   "t": "Global Payroll Technology and AI Analyst",
+   "l": "Dublin, Ireland"
+  },
+  "4094243844043267": {
+   "t": "ASIC Engineer, Emulation",
+   "l": "Bangalore, India"
+  },
+  "1652344616370702": {
+   "t": "Communications Manager, Thailand",
+   "l": "Bangkok, Thailand"
+  },
+  "2924710607902842": {
+   "t": "Market Specialist, Global Response Operations, India",
+   "l": "Austin, TX"
+  },
+  "1440039554993527": {
+   "t": "Area Project Controls Lead, Leased - Data Center Development",
+   "l": "Remote, US"
+  },
+  "949977044529772": {
+   "t": "Program Manager, Global Partners",
+   "l": "San Francisco, CA"
+  },
+  "2019143672089456": {
+   "t": "Capacity Delivery Lead, Data Center Infrastructure",
+   "l": "Remote, US"
+  },
+  "1110284504699535": {
+   "t": "Visiting Researcher, AI Mentorship Program (PhD) | Chercheur invit\u00e9, programme de mentorat en IA (PhD)",
+   "l": "Montreal, Canada"
+  },
+  "27611129535238799": {
+   "t": "Art Director, CX",
+   "l": "Los Angeles, CA; Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1674378051083141": {
+   "t": "Product Policy Manager, Messaging",
+   "l": "Menlo Park, CA"
+  },
+  "2329999280908239": {
+   "t": "Technical Program Manager - Growth Platforms",
+   "l": "Tel Aviv, Israel"
+  },
+  "2633768500380737": {
+   "t": "Product Marketing Manager",
+   "l": "Menlo Park, CA; Chicago, IL"
+  },
+  "994911809842621": {
+   "t": "Research Scientist Intern, Physics-Grounded Multimodal Robot Learning",
+   "l": "Redmond, WA"
+  },
+  "2148951462675796": {
+   "t": "Manager, Exam and Audit, AI",
+   "l": "Menlo Park, CA"
+  },
+  "1495805042421585": {
+   "t": "Technical Program Manager, Infrastructure Data Centers",
+   "l": "Menlo Park, CA"
+  },
+  "4577901059128121": {
+   "t": "Finance Associate, AI Enablement",
+   "l": "Menlo Park, CA; San Francisco, CA"
+  },
+  "1482830713947771": {
+   "t": "Finance Manager, AI Enablement",
+   "l": "Menlo Park, CA; San Francisco, CA"
+  },
+  "1515035570481226": {
+   "t": "Product Designer, Meta Superintelligence Labs",
+   "l": "Menlo Park, CA"
+  },
+  "1283598853967973": {
+   "t": "Research Scientist Intern, Computational Mechanics (PhD)",
+   "l": "Redmond, WA; Pasadena, CA"
+  },
+  "29649129734692300": {
+   "t": "Financial Accountant \u2014 International Statutory Controllership",
+   "l": "Dublin, Ireland"
+  },
+  "1150994334052061": {
+   "t": "Art Director / Associate Creative Director",
+   "l": "Menlo Park, CA"
+  },
+  "1434154382200527": {
+   "t": "Research Scientist, PAR Safety",
+   "l": "Menlo Park, CA"
+  },
+  "1845141720022019": {
+   "t": "Research Scientist, Applied AI - AI Specialist",
+   "l": "Bellevue, WA; Redmond, WA; Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1505309724221503": {
+   "t": "Client Partner",
+   "l": "Los Angeles, CA; Menlo Park, CA; New York, NY"
+  },
+  "2109983283288728": {
+   "t": "International Accountant",
+   "l": "Singapore"
+  },
+  "1556258143188105": {
+   "t": "AML Models Analytics Lead",
+   "l": "Menlo Park, CA"
+  },
+  "2078851143518368": {
+   "t": "Machine Learning Engineer (Technical Leadership), WhatsApp",
+   "l": "Menlo Park, CA"
+  },
+  "29030081546642214": {
+   "t": "iOS Engineer, WhatsApp ",
+   "l": "Menlo Park, CA"
+  },
+  "1129841556535656": {
+   "t": "Edge Strategy Manager",
+   "l": "Menlo Park, CA; Seattle, WA; Boston, MA"
+  },
+  "2116597172328583": {
+   "t": "Design Engineer, Facebook",
+   "l": "Menlo Park, CA; Seattle, WA; San Francisco, CA"
+  },
+  "1460916302909820": {
+   "t": "Director, Compensation Business Partner",
+   "l": "Menlo Park, CA"
+  },
+  "1105424948927978": {
+   "t": "Backend Engineer, Central Integrity",
+   "l": "Bellevue, WA; Menlo Park, CA; Washington, DC; New York, NY"
+  },
+  "2083447629043799": {
+   "t": "Manager, Global Infrastructure Site Services",
+   "l": "Reston, VA; Loudoun County, VA"
+  },
+  "1816359589697168": {
+   "t": "Policy Communications Manager, Brazil",
+   "l": "S\u00e3o Paulo, Brazil"
+  },
+  "1860326902051467": {
+   "t": "Software Engineer, Embedded Systems Security",
+   "l": "Menlo Park, CA"
+  },
+  "29481973694788756": {
+   "t": "Research Scientist Intern, AI Agents for Autonomous Laboratories (PhD)",
+   "l": "Redmond, WA"
+  },
+  "29109871588622645": {
+   "t": "UX Research Intern, Quantitative (Summer 2027)",
+   "l": "Menlo Park, CA"
+  },
+  "980479324710261": {
+   "t": "Android Engineer, WhatsApp",
+   "l": "Menlo Park, CA"
+  },
+  "1146662401089017": {
+   "t": "Director, Network Planning",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "2350629199088420": {
+   "t": "QA Engineering Lead (AI)",
+   "l": "Menlo Park, CA"
+  },
+  "1134731036124414": {
+   "t": "QA Engineering Lead (AI)",
+   "l": "Menlo Park, CA"
+  },
+  "1428978125312655": {
+   "t": "Research Scientist Intern, Multimodal Behavioral AI (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1766347491109788": {
+   "t": "Research Scientist Intern, Machine Learning for Robotics (PhD)",
+   "l": "Burlingame, CA"
+  },
+  "913369835101676": {
+   "t": "Full Stack Engineer, WhatsApp",
+   "l": "Menlo Park, CA"
+  },
+  "28905789572456874": {
+   "t": "Full Stack Engineer, Product Risk & Compliance",
+   "l": "London, UK"
+  },
+  "1734756811407923": {
+   "t": "Android Engineer (Technical Leadership), WhatsApp",
+   "l": "Menlo Park, CA"
+  },
+  "1875622243788616": {
+   "t": "Machine Learning Engineer, WhatsApp",
+   "l": "London, UK"
+  },
+  "1691589682565164": {
+   "t": "Backend Engineer, WhatsApp",
+   "l": "Menlo Park, CA"
+  },
+  "1159876130064120": {
+   "t": "Software Engineer (Technical Leadership), Central Integrity ",
+   "l": "Menlo Park, CA"
+  },
+  "2636071766835138": {
+   "t": "Product Data Operations Program Manager",
+   "l": "Menlo Park, CA"
+  },
+  "2216077149311950": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "1407489568097442": {
+   "t": "Software Engineer - Android",
+   "l": "Menlo Park, CA"
+  },
+  "1123527766795128": {
+   "t": " Software Engineer, Product",
+   "l": "Bellevue, WA"
+  },
+  "1622696969378908": {
+   "t": "Software Engineer",
+   "l": "New York, NY"
+  },
+  "1586596673213002": {
+   "t": "Product Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1733144181671279": {
+   "t": "Community Manager, Executive Social",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1007263232436217": {
+   "t": "Full Stack Engineer, Central Integrity",
+   "l": "Menlo Park, CA"
+  },
+  "1038087915705897": {
+   "t": "Software Engineering Manager",
+   "l": "Bellevue, WA"
+  },
+  "1402699157903809": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "28622085427440843": {
+   "t": "Compensation Business Partner",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "4218535248449640": {
+   "t": "Privacy Program Manager",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "2577495332696995": {
+   "t": "Data Engineering Manager, Analytics",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1613643980303295": {
+   "t": "Software Engineer, Product",
+   "l": "Menlo Park, CA"
+  },
+  "1110323608323248": {
+   "t": "Software Engineer (Product)",
+   "l": "New York, NY"
+  },
+  "1124937540046351": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1494676229143581": {
+   "t": "Product Security Engineer \u2013 Wearables (Meta Reality Labs)",
+   "l": "Redmond, WA; Burlingame, CA"
+  },
+  "1426828819426854": {
+   "t": "Software Engineer",
+   "l": "New York, NY"
+  },
+  "1635973211539119": {
+   "t": "Business Engineer, Industry Innovation",
+   "l": "Menlo Park, CA"
+  },
+  "1603159361184743": {
+   "t": "Public Affairs Manager, Youth and Well-being",
+   "l": "New York, NY"
+  },
+  "1399951558795733": {
+   "t": "Engineering Manager",
+   "l": "Menlo Park, CA"
+  },
+  "2588760948302289": {
+   "t": "Product Manager, Enterprise Solutions (Forward-Deployed)",
+   "l": "London, UK"
+  },
+  "1122232790428355": {
+   "t": "Research Scientist Intern, Photorealistic Telepresence (PhD)",
+   "l": "London, UK"
+  },
+  "1691523626011407": {
+   "t": "Technical Program Manager",
+   "l": "Redmond, WA"
+  },
+  "1815110263014680": {
+   "t": "Data Scientist, Analytics",
+   "l": "Menlo Park, CA"
+  },
+  "1451590453703172": {
+   "t": "Data Scientist",
+   "l": "Menlo Park, CA"
+  },
+  "1645351630326290": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "2075052396709617": {
+   "t": "Supply Planner",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "2230486607740953": {
+   "t": "Data Scientist",
+   "l": "Bellevue, WA"
+  },
+  "1087742840660039": {
+   "t": "Software Engineer, iOS",
+   "l": "San Francisco, CA"
+  },
+  "2136758413640094": {
+   "t": "Software Engineer Manager",
+   "l": "Bellevue, WA"
+  },
+  "4110138665949300": {
+   "t": "Research Scientist Intern, Security & Integrity (PhD)",
+   "l": "Redmond, WA; Burlingame, CA"
+  },
+  "1638723163769070": {
+   "t": "Policy Programs Manager, AI and Wearables",
+   "l": "Singapore"
+  },
+  "1168865888988864": {
+   "t": "Counsel, Security Legal",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "2317631902412034": {
+   "t": "Strategic Cost Management Lead, Infrastructure Data Centers",
+   "l": "Denver, CO; Bellevue, WA; Austin, TX; Reston, VA; Menlo Park, CA; Seattle, WA; New York, NY; San Francisco, CA; Chicago, IL"
+  },
+  "1748339936263356": {
+   "t": "Director of Benefits, EMEA & LATAM",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "1518652975863188": {
+   "t": "Supply Chain Operations Lead, Infrastructure Supply Chain",
+   "l": "Bellevue, WA; Austin, TX; Menlo Park, CA"
+  },
+  "1129435743389273": {
+   "t": "Mechanical Design Engineer: Robotics Hardware Engineering",
+   "l": "Redmond, WA; Menlo Park, CA; Burlingame, CA"
+  },
+  "2273427400106148": {
+   "t": "Software Engineer, MTIA-SW Foundation",
+   "l": "Menlo Park, CA"
+  },
+  "2357948038329505": {
+   "t": "Research Scientist Intern, Spatial-temporal Consistent 4D Generation (PhD)",
+   "l": "Redmond, WA"
+  },
+  "2065281677624998": {
+   "t": "AI Research Scientist (Technical Leadership), MSL FAIR Data",
+   "l": "Menlo Park, CA"
+  },
+  "1018123650708727": {
+   "t": "Product Cost Engineer, Meta Reality Labs Product Operations",
+   "l": "Sunnyvale, CA"
+  },
+  "1091166557305129": {
+   "t": "Construction Manager, Data Center Development",
+   "l": "Clonee, Ireland"
+  },
+  "1296888565955935": {
+   "t": "Research Scientist Intern, uLED Display Characterization (PhD)",
+   "l": "Cork, Ireland"
+  },
+  "1534802292037712": {
+   "t": "Business Marketing Manager, Japan",
+   "l": "Tokyo, Japan"
+  },
+  "4856812277885320": {
+   "t": "Market Specialist, Global Response Operations, India",
+   "l": "Singapore"
+  },
+  "2226129517969205": {
+   "t": "Backend Software Engineer, Applied AI Engineering",
+   "l": "Bellevue, WA"
+  },
+  "1277771494565971": {
+   "t": "Security Engineer, Applied AI",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA"
+  },
+  "4505238863028026": {
+   "t": "Software Engineer, Systems",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1489207229762040": {
+   "t": "Software Engineer, AI Builder - Devices and Embedded",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "39982369118077971": {
+   "t": "Software Developer, Scaled Ops AI Acceleration Team",
+   "l": "Austin, TX; Menlo Park, CA; Seattle, WA; New York, NY; San Francisco, CA"
+  },
+  "2420642692010378": {
+   "t": "Software Engineer, Systems and Infrastructure",
+   "l": "Bellevue, WA; Redmond, WA; Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1480142257395696": {
+   "t": "Software Engineer, Observability (Technical Leadership)",
+   "l": "Menlo Park, CA"
+  },
+  "1175149555168202": {
+   "t": "Software Engineer (Technical Leadership), Privacy",
+   "l": "Menlo Park, CA"
+  },
+  "1165674205921515": {
+   "t": "Battery Engineering Intern, Battery Systems Engineering",
+   "l": "Sunnyvale, CA"
+  },
+  "2004222000254303": {
+   "t": "Full Stack Engineer, Product Risk & Compliance",
+   "l": "Menlo Park, CA; Washington, DC; New York, NY"
+  },
+  "2402314173838623": {
+   "t": "ASIC Engineer, Design Verification",
+   "l": "Sunnyvale, CA"
+  },
+  "4276370712655722": {
+   "t": "Global Schedule & Technical Integration Manager, Data Centers",
+   "l": "Reston, VA; Menlo Park, CA"
+  },
+  "1465603252451425": {
+   "t": "Full Stack Engineer (Technical Leadership), Product Risk & Compliance",
+   "l": "Menlo Park, CA"
+  },
+  "1482835147112669": {
+   "t": "Research Scientist Intern, Machine Learning for Robust 3D Perception (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1616351779810443": {
+   "t": "Integrity Science Engineer",
+   "l": "New York, NY"
+  },
+  "1696494735515242": {
+   "t": "Data Scientist, Finance",
+   "l": "Menlo Park, CA"
+  },
+  "3108906696119886": {
+   "t": "Machine Learning Engineer, Central Growth",
+   "l": "Menlo Park, CA"
+  },
+  "1170257138809869": {
+   "t": "Market Specialist, Global Response Operations, Pakistan Urdu",
+   "l": "Singapore"
+  },
+  "4790299111256862": {
+   "t": "Enterprise Program Manager",
+   "l": "Menlo Park, CA"
+  },
+  "3165495873798489": {
+   "t": "Program Manager, Service Partnerships & NPI \u2013 Reality Labs Post-Sales Operations",
+   "l": "Burlingame, CA"
+  },
+  "1058833753698886": {
+   "t": "Consumer Product Marketing Manager, AI",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1677269310727708": {
+   "t": "Program Manager Software and 3P AI",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "2270908273486802": {
+   "t": "Technical Logistics Specialist",
+   "l": "Menlo Park, CA"
+  },
+  "28872009425748529": {
+   "t": "Software Engineer, Systems",
+   "l": "Sunnyvale, CA"
+  },
+  "1510642494269521": {
+   "t": "Data Engineer, Analytics",
+   "l": "Menlo Park, CA"
+  },
+  "1926983275422529": {
+   "t": "Data Engineer",
+   "l": "Chicago, IL"
+  },
+  "2026090611401041": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "2188713048675088": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1942816500435054": {
+   "t": "Product Designer",
+   "l": "Menlo Park, CA"
+  },
+  "30486888410901771": {
+   "t": "Technical Program Manager",
+   "l": "Bellevue, WA"
+  },
+  "1113149038368708": {
+   "t": "Data Scientist, Product Analytics",
+   "l": "Tel Aviv, Israel"
+  },
+  "1153878043863573": {
+   "t": "Software Engineer (Systems)",
+   "l": "Bellevue, WA"
+  },
+  "1875396434587866": {
+   "t": "Program Manager GenAI, Scaled Product Delivery",
+   "l": "Sunnyvale, CA"
+  },
+  "1639536837624576": {
+   "t": "Identity and Access Management, Integration Manager",
+   "l": "Fremont, CA"
+  },
+  "992384923485156": {
+   "t": "Software Engineer Intern, Machine Learning (PhD)",
+   "l": "Singapore"
+  },
+  "4081524855487459": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "3985098184960568": {
+   "t": "Software Engineer (Systems)",
+   "l": "Bellevue, WA"
+  },
+  "1571999844948555": {
+   "t": "Sr. Data Scientist",
+   "l": "Menlo Park, CA"
+  },
+  "1406724411062807": {
+   "t": "Director, Product Design",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1094336790239599": {
+   "t": "Partner Engineer, Gen AI",
+   "l": "Menlo Park, CA"
+  },
+  "2666686747134642": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "1472040221613218": {
+   "t": "Product Growth Analyst",
+   "l": "Menlo Park, CA"
+  },
+  "1378847401000567": {
+   "t": "Software Engineering Manager",
+   "l": "Menlo Park, CA"
+  },
+  "2073016820044190": {
+   "t": "Technical Program Manager",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "2542490782884946": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1397288538596491": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "2338811200195385": {
+   "t": "Enterprise Training & Enablement Lead, AI",
+   "l": "New York, NY"
+  },
+  "4604362149801918": {
+   "t": "Software Engineer, Machine Learning - Ranking, Home Feed, Standalone Apps Team",
+   "l": "Menlo Park, CA"
+  },
+  "1061344469849575": {
+   "t": "Software Engineer (Machine Learning)",
+   "l": "Bellevue, WA"
+  },
+  "1741989810350064": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "1846071379862169": {
+   "t": "System Assurance Lead",
+   "l": "Austin, TX; Menlo Park, CA"
+  },
+  "4624255451136138": {
+   "t": "Program Manager, Product Data Operations",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "968212909455533": {
+   "t": "Associate General Counsel, Environmental Health & Safety, Sustainability & Hardware Compliance",
+   "l": "Austin, TX; Menlo Park, CA; Washington, DC; New York, NY; San Francisco, CA; Chicago, IL"
+  },
+  "1612001497395375": {
+   "t": "Backend Engineer, Product Risk & Compliance",
+   "l": "London, UK"
+  },
+  "29554487220829722": {
+   "t": "Backend Engineer (Technical Leadership), Central Integrity",
+   "l": "Bellevue, WA; Menlo Park, CA; Washington, DC; New York, NY"
+  },
+  "1603944021501959": {
+   "t": "Software Engineer, Endpoint Networking (Technical Leadership)",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "4639779289682243": {
+   "t": "Recruiter",
+   "l": "Singapore"
+  },
+  "27690132143968956": {
+   "t": "Forward Deployed Engineer, Enterprise AI [LATAM]",
+   "l": "S\u00e3o Paulo, Brazil"
+  },
+  "942632712213062": {
+   "t": "Forward Deployed Engineer, Enterprise AI",
+   "l": "Menlo Park, CA; Seattle, WA; Boston, MA; New York, NY"
+  },
+  "1474508431373156": {
+   "t": "Sales Strategy Planning and Operations Lead - EMEA",
+   "l": "London, UK"
+  },
+  "1446699654285629": {
+   "t": "Research Scientist Intern, PyTorch On-Device (PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "4748097332169551": {
+   "t": "Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1459589055687879": {
+   "t": "HW Control Management/FW Engineer, AI Accelerator Module",
+   "l": "Menlo Park, CA"
+  },
+  "29399324083017473": {
+   "t": "Quality Systems Engineer, Health Devices",
+   "l": "Burlingame, CA"
+  },
+  "2725531314532977": {
+   "t": "Research Scientist Intern, AI Core Machine Learning (PhD) ",
+   "l": "New York, NY"
+  },
+  "1421237029757490": {
+   "t": "Technical Program Manager- Central Integrity ",
+   "l": "Menlo Park, CA; Washington, DC"
+  },
+  "972250002352214": {
+   "t": "Mechanical Engineer, Softgoods Engineering, Meta Robotics Studio",
+   "l": "Redmond, WA"
+  },
+  "1903224414369021": {
+   "t": "Electrical Engineer, Robotics Hardware",
+   "l": "Redmond, WA; Burlingame, CA"
+  },
+  "2180490782513668": {
+   "t": "Software Engineer Intern, Machine Learning (PhD)",
+   "l": "Sunnyvale, CA; Bellevue, WA; Menlo Park, CA; New York, NY"
+  },
+  "1750192882715619": {
+   "t": "Software Engineer, MTIA-SW Foundation",
+   "l": "Menlo Park, CA"
+  },
+  "1610270957450121": {
+   "t": "Forward Deployed Engineer, Enterprise AI",
+   "l": "Menlo Park, CA"
+  },
+  "2119299622056207": {
+   "t": "Hardware Quality Engineer, Health Devices Post-Market Surveillance",
+   "l": "Burlingame, CA"
+  },
+  "4726371274242127": {
+   "t": "Technical Program Manager, Infrastructure Security Engineering",
+   "l": "Menlo Park, CA"
+  },
+  "1131714552795071": {
+   "t": "Integrated Marketing Director, Public Affairs Marketing",
+   "l": "Los Angeles, CA; Menlo Park, CA; Washington, DC; New York, NY; San Francisco, CA; Chicago, IL"
+  },
+  "1602887798274791": {
+   "t": "Research Scientist, Applied AI \u2013 AI Specialist, Technical Leadership",
+   "l": "Bellevue, WA; Redmond, WA; Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1138733225410026": {
+   "t": "Full Stack Engineer (Technical Leadership), Central Integrity",
+   "l": "London, UK"
+  },
+  "1454731929468335": {
+   "t": "Research Scientist Intern, Optical Metrology (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1638042967801474": {
+   "t": "Engineering Manager, Enterprise Solutions - EMEA ",
+   "l": "London, UK"
+  },
+  "1927505347943256": {
+   "t": "Partner Marketing Manager",
+   "l": "Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1373447398335175": {
+   "t": "Software Engineer, Multimedia & Multimodal AI",
+   "l": "Menlo Park, CA"
+  },
+  "1182314127688102": {
+   "t": "Forward Deployed Engineer, Enterprise AI (EMEA)",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "1954534635924920": {
+   "t": "Forward Deployed Engineer, Enterprise AI (EMEA)",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "1768254047734742": {
+   "t": "Product Manager, WhatsApp",
+   "l": "London, UK"
+  },
+  "1649069223327170": {
+   "t": "Technical Program Manager Intern, Reality Labs \u2014 2027",
+   "l": "Sunnyvale, CA; Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1149889220754026": {
+   "t": "Strategic Sourcing Manager, Data Operations",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1178322127884246": {
+   "t": "Data Center Infrastructure Equipment Supply Chain Strategy and Transformation Lead",
+   "l": "Menlo Park, CA"
+  },
+  "1835802877704092": {
+   "t": "Account Manager",
+   "l": "Singapore"
+  },
+  "1975850793819657": {
+   "t": "Data Science Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1743217741138980": {
+   "t": "Data Scientist, Product",
+   "l": "Menlo Park, CA"
+  },
+  "1837367910864605": {
+   "t": "Data Center Central Planning Lead",
+   "l": "Menlo Park, CA"
+  },
+  "1137367475741454": {
+   "t": "Embedded Software Engineer",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1432867485580865": {
+   "t": "Program Manager, Integrity AI Systems",
+   "l": "Austin, TX; Menlo Park, CA; Seattle, WA; Washington, DC"
+  },
+  "1812981103146688": {
+   "t": "Data Analyst - Security, Integrity, and Investigations",
+   "l": "Austin, TX"
+  },
+  "1770756214025450": {
+   "t": "QA Engineering Lead",
+   "l": "Bellevue, WA"
+  },
+  "1169512242497565": {
+   "t": "Software Engineering Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1127956050235388": {
+   "t": "Sourcing Manager",
+   "l": "Fremont, CA"
+  },
+  "1455558566155624": {
+   "t": "Data Center Central Planning Manager",
+   "l": "Bellevue, WA; Menlo Park, CA; San Francisco, CA"
+  },
+  "1519237106842550": {
+   "t": "Front End Software Engineer, Applied AI",
+   "l": "New York, NY"
+  },
+  "1387509373596400": {
+   "t": "Software Engineer, Systems",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1666202004839210": {
+   "t": "Software Engineer, Systems",
+   "l": "Menlo Park, CA"
+  },
+  "4385739228344797": {
+   "t": "Production Systems Engineer, Fleet AI Systems",
+   "l": "Bellevue, WA; Menlo Park, CA; Fort Worth, TX"
+  },
+  "1119862297432304": {
+   "t": "Technical Program Manager, Infrastructure Data Governance",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA"
+  },
+  "975218902108371": {
+   "t": "Business Engineer",
+   "l": "Los Angeles, CA; Seattle, WA; New York, NY; San Francisco, CA"
+  },
+  "1605915334329942": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "29453201924346788": {
+   "t": "Data Center Development Manager, Leasing",
+   "l": "Menlo Park, CA"
+  },
+  "1677541750669119": {
+   "t": "Software Engineer",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "4230828043875586": {
+   "t": "Software Engineer, Android",
+   "l": "Seattle, WA"
+  },
+  "1635127297560789": {
+   "t": "Global Strategic Sourcing Manager, Media",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "2187695801858288": {
+   "t": "Application Engineer, Workday",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1827570578454236": {
+   "t": "Social Media Lead, Infrastructure",
+   "l": "Los Angeles, CA; Denver, CO; Austin, TX; Menlo Park, CA; Washington, DC; New York, NY; San Francisco, CA"
+  },
+  "1560850396070890": {
+   "t": "Product Manager",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1497457532464784": {
+   "t": "Associate General Counsel, Incident Response",
+   "l": "Los Angeles, CA; Austin, TX; Menlo Park, CA; Seattle, WA; Burlingame, CA; Washington, DC; New York, NY; San Francisco, CA; Chicago, IL"
+  },
+  "994500643654500": {
+   "t": "Quality Insights Program Manager",
+   "l": "Austin, TX"
+  },
+  "1529347738955869": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "1737156724682117": {
+   "t": "Partner Engineer",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1416472113892601": {
+   "t": "Research Scientist Intern, Applied Perception Science (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1731832351704749": {
+   "t": "Applied AI Research - Voice AI Team, Meta Superintelligence Lab",
+   "l": "Menlo Park, CA"
+  },
+  "1467618968078530": {
+   "t": "Marketing Operations Manager, AI & Automation Strategy",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1585606426933282": {
+   "t": "Applied Research Scientist",
+   "l": "Tel Aviv, Israel"
+  },
+  "2381366716034460": {
+   "t": "Research Scientist Intern, AI Core Machine Learning (MSc)",
+   "l": "Paris, France"
+  },
+  "1147445061365303": {
+   "t": "ASIC Engineer, Design",
+   "l": "Bangalore, India"
+  },
+  "2703881950027799": {
+   "t": "Compensation Business Partner, Tech",
+   "l": "Austin, TX"
+  },
+  "1363855972571235": {
+   "t": "Software Engineer, Product",
+   "l": "Bellevue, WA"
+  },
+  "1592115461828410": {
+   "t": "Software Engineer Manager",
+   "l": "Menlo Park, CA"
+  },
+  "2536089640240663": {
+   "t": "Software Engineer, Product",
+   "l": "Menlo Park, CA"
+  },
+  "1224473440536433": {
+   "t": "Full Stack Software Engineer, Applied AI",
+   "l": "Menlo Park, CA"
+  },
+  "1728377512539479": {
+   "t": "Technical Program Manager, Host Networking Products",
+   "l": "Denver, CO; Bellevue, WA; Menlo Park, CA; New York, NY"
+  },
+  "1190181430630344": {
+   "t": "Critical Response Operations Manager",
+   "l": "Austin, TX; San Francisco, CA"
+  },
+  "1123698427147599": {
+   "t": "Technical Program Manager",
+   "l": "New York, NY"
+  },
+  "1120829097246122": {
+   "t": "Product Manager",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1612644337209778": {
+   "t": "UX Research Scientist",
+   "l": "Burlingame, CA; Seattle, WA"
+  },
+  "967578636223373": {
+   "t": "QA Engineering Manager",
+   "l": "Menlo Park, CA"
+  },
+  "2008068076557032": {
+   "t": "Technical Program Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1598332891844375": {
+   "t": "Software Engineer (Android)",
+   "l": "Menlo Park, CA"
+  },
+  "1760115831936752": {
+   "t": "Engineering Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1883574986327151": {
+   "t": "Data Engineering Manager",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1481793627449467": {
+   "t": "Director, Network Engineering",
+   "l": "Menlo Park, CA"
+  },
+  "1809148017043209": {
+   "t": "Design Producer, Wearables Devices",
+   "l": "Burlingame, CA; New York, NY; San Francisco, CA"
+  },
+  "1516440623624097": {
+   "t": "Partner Engineer, Muse",
+   "l": "Menlo Park, CA"
+  },
+  "28247714948264084": {
+   "t": "Software Engineering Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1094421506334531": {
+   "t": "Engineering Manager",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "4483415528538315": {
+   "t": "QA Engineering Lead",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1781651163035196": {
+   "t": "Data Science Manager",
+   "l": "Bellevue, WA"
+  },
+  "1422641519995485": {
+   "t": "Research Scientist",
+   "l": "Menlo Park, CA"
+  },
+  "1005318412125962": {
+   "t": "Executive Administrative Partner",
+   "l": "Menlo Park, CA"
+  },
+  "1753127672585918": {
+   "t": "Product Manager",
+   "l": "Seattle, WA"
+  },
+  "2884019551956305": {
+   "t": "Technical Program Manager, AI Infrastructure",
+   "l": "Menlo Park, CA"
+  },
+  "1451659813754708": {
+   "t": "ASIC Engineer, Performance Architecture and Modeling (University Grad)",
+   "l": "Sunnyvale, CA; Austin, TX"
+  },
+  "1515325607094247": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "1763059401583227": {
+   "t": "Software Engineer, Product",
+   "l": "Bellevue, WA"
+  },
+  "1476374641074357": {
+   "t": "Software Engineer, Agent Transformation Accelerator XFN (Technical Leadership)",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1278473358193132": {
+   "t": "Associate General Counsel, Labor & Employment - Investigations",
+   "l": "Los Angeles, CA; Menlo Park, CA; New York, NY; San Francisco, CA; Chicago, IL"
+  },
+  "2310029999567999": {
+   "t": "Technical Program Manager, Network Hardware Products",
+   "l": "Menlo Park, CA"
+  },
+  "1727155202092903": {
+   "t": "Technical Program Manager, Network Infrastructure",
+   "l": "Denver, CO; Bellevue, WA; Menlo Park, CA; New York, NY"
+  },
+  "922440380285797": {
+   "t": "Manager, Production Engineering",
+   "l": "Menlo Park, CA"
+  },
+  "1499910615329016": {
+   "t": "Data Scientist, Infrastructure Finance",
+   "l": "Menlo Park, CA"
+  },
+  "1144150771353094": {
+   "t": "Network Engineer, Operations & Support",
+   "l": "Singapore"
+  },
+  "1418193360437179": {
+   "t": "Technical Program Manager - Ranking AI",
+   "l": "Sunnyvale, CA; Bellevue, WA; Menlo Park, CA"
+  },
+  "1483189480405544": {
+   "t": "Data Engineer, Analytics",
+   "l": "Menlo Park, CA"
+  },
+  "1037179879398665": {
+   "t": "Software Engineer, Systems",
+   "l": "Menlo Park, CA"
+  },
+  "1121116250792996": {
+   "t": "Machine Learning Engineer, Central Integrity",
+   "l": "Bellevue, WA"
+  },
+  "3096197750717918": {
+   "t": "Technical Program Manager",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1784443709546878": {
+   "t": "Data Scientist, Analytics",
+   "l": "Menlo Park, CA"
+  },
+  "2421488678622640": {
+   "t": "Litigation Counsel, LATAM Disputes",
+   "l": "S\u00e3o Paulo, Brazil"
+  },
+  "2534705430272869": {
+   "t": "Compensation Lead",
+   "l": "Menlo Park, CA; Seattle, WA"
+  },
+  "1584046418118241": {
+   "t": "AI Research Scientist, Robotics",
+   "l": "Redmond, WA; Burlingame, CA"
+  },
+  "1742298494281593": {
+   "t": "Community Engagement Manager",
+   "l": "New Albany, OH"
+  },
+  "2290343768487628": {
+   "t": "Production Systems Engineer, Edge",
+   "l": "Menlo Park, CA"
+  },
+  "1134774042605714": {
+   "t": "Research Scientist, Content Machine Learning",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "1518853573498645": {
+   "t": "Manager, Wearables Product Growth",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "4083461398622907": {
+   "t": "Director, Strategic Initiatives",
+   "l": "Los Angeles, CA; Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1685587459881453": {
+   "t": "Data Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1153987310666365": {
+   "t": "Product Growth Analyst",
+   "l": "San Francisco, CA"
+  },
+  "1431478165395972": {
+   "t": "Embedded Software Engineer",
+   "l": "Sunnyvale, CA"
+  },
+  "1409421377908491": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Bellevue, WA"
+  },
+  "1739283197382239": {
+   "t": "Product Manager, Central Products",
+   "l": "Tel Aviv, Israel"
+  },
+  "1156146153818012": {
+   "t": "Data Center Conceptual Cost Lead",
+   "l": "Menlo Park, CA"
+  },
+  "1469513825336753": {
+   "t": "Machine Learning Software Engineer, Agent Transformation Accelerator",
+   "l": "Menlo Park, CA"
+  },
+  "1158902783511274": {
+   "t": "Product Designer",
+   "l": "New York, NY"
+  },
+  "1646009773340430": {
+   "t": "Product Designer",
+   "l": "New York, NY"
+  },
+  "1106268175728099": {
+   "t": "Application Security Engineer",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "29735894042711656": {
+   "t": "Hardware Engineer, PCB Layout",
+   "l": "Menlo Park, CA"
+  },
+  "1173031435454273": {
+   "t": "Data Engineer",
+   "l": "New York, NY"
+  },
+  "1172427161942364": {
+   "t": "Program Manager, Risk & Compliance",
+   "l": "Burlingame, CA; New York, NY"
+  },
+  "1136075812163918": {
+   "t": "Software Development Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1505453715043868": {
+   "t": "Research Scientist, Central Applied Science",
+   "l": "Menlo Park, CA"
+  },
+  "2678302999302584": {
+   "t": "Audio Systems Engineer",
+   "l": "Redmond, WA"
+  },
+  "1562262598600346": {
+   "t": "Executive Administrative Partner",
+   "l": "Menlo Park, CA"
+  },
+  "1852411295782141": {
+   "t": "Backend Engineer, Central Integrity",
+   "l": "London, UK"
+  },
+  "27968373952839214": {
+   "t": "Offensive Security Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1619401159514453": {
+   "t": "Network Strategy Manager, Network Investments",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "1715502906802093": {
+   "t": "Strategic Sourcing Manager - Marketing",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1831974927732105": {
+   "t": "Connectivity Systems Engineer - Edge & Network Systems - Foundation Design",
+   "l": "New York, NY"
+  },
+  "1610690950707967": {
+   "t": "Regulatory Escalations Manager",
+   "l": "Singapore"
+  },
+  "1169766849345597": {
+   "t": "ASIC Engineer, Infrastructure Specialist",
+   "l": "Bangalore, India"
+  },
+  "1010403672130173": {
+   "t": "Electrical Engineer, Power",
+   "l": "Austin, TX; Menlo Park, CA"
+  },
+  "1020196697820339": {
+   "t": "Community Engagement Manager",
+   "l": "Gallatin, TN"
+  },
+  "2307769016456044": {
+   "t": "Community Engagement Manager",
+   "l": "Altoona, IA"
+  },
+  "1796086678097630": {
+   "t": "Director, Developer Marketing",
+   "l": "Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1135337332741322": {
+   "t": "Community Engagement Manager",
+   "l": "Los Lunas, NM"
+  },
+  "1165956655947586": {
+   "t": "Business Operations Partner, AI Platforms & Infrastructure ",
+   "l": "Menlo Park, CA"
+  },
+  "2415511932187448": {
+   "t": "Backend Engineer (Technical Leadership), Product Risk & Compliance",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA; Washington, DC"
+  },
+  "1672537357692432": {
+   "t": "eDiscovery & Information Governance Team - Forensic Technology Lead",
+   "l": "London, UK"
+  },
+  "1474151481567536": {
+   "t": "Consumer Communications Manager, WhatsApp",
+   "l": "Los Angeles, CA; New York, NY; San Francisco, CA"
+  },
+  "1675758154048526": {
+   "t": "Director Production Engineering, Monetization",
+   "l": "Bellevue, WA"
+  },
+  "975658808735541": {
+   "t": "Product Design Intern, Human Interface",
+   "l": "Seattle, WA; Burlingame, CA"
+  },
+  "1156941726888529": {
+   "t": "Law Enforcement Outreach Manager",
+   "l": "S\u00e3o Paulo, Brazil"
+  },
+  "1320983680173629": {
+   "t": "Head of Audio Strategy, Executive Communications",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1834406821005384": {
+   "t": "Director of Engineering, Machine Learning",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "1716715563447639": {
+   "t": "Software Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1680115287104102": {
+   "t": "Research Engineer, Monetization GenAI",
+   "l": "London, UK"
+  },
+  "1680738306922736": {
+   "t": "Partner Solutions Manager, ISV Ecosystem",
+   "l": "New York, NY"
+  },
+  "1760057165819699": {
+   "t": "Client Partner",
+   "l": "Singapore"
+  },
+  "1707292887583918": {
+   "t": "Product Quality Engineer",
+   "l": "Bellevue, WA; Austin, TX; Menlo Park, CA; Seattle, WA"
+  },
+  "28967275999641634": {
+   "t": "Director, Business Lead - Marketing",
+   "l": "Menlo Park, CA"
+  },
+  "1379798307122102": {
+   "t": "Electrical Engineer, Robotics Hardware Engineering",
+   "l": "Redmond, WA; Burlingame, CA"
+  },
+  "1323018429937708": {
+   "t": "Contracts Manager, Media",
+   "l": "Austin, TX; Menlo Park, CA; New York, NY"
+  },
+  "1499804578737693": {
+   "t": "Campus Construction Manager",
+   "l": "Montgomery, AL"
+  },
+  "1694208765584484": {
+   "t": "Infrastructure Data Center Security Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "3110395009313927": {
+   "t": "Machine Learning Engineer (Technical Leadership), Central Growth",
+   "l": "Menlo Park, CA"
+  },
+  "1050865923976384": {
+   "t": "Data Center Capacity Engineer",
+   "l": "Aiken, SC; Forest City, NC"
+  },
+  "1699320848212537": {
+   "t": "Strategic Sourcing Manager, Intern",
+   "l": "Menlo Park, CA"
+  },
+  "1477130880517987": {
+   "t": "Customer Engagement Lead, Enterprise Platform",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1074744035395074": {
+   "t": "Machine Learning Engineer, Technical Leadership",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "1955323192103510": {
+   "t": "Global Supply Manager - Mechanical and Modular Infrastructure",
+   "l": "Fremont, CA"
+  },
+  "2029673357682776": {
+   "t": "Treasury Manager, Banking Operating Model and Enablement",
+   "l": "Menlo Park, CA"
+  },
+  "1660626432208006": {
+   "t": "Backend Engineer (Technical Leadership), Product Risk & Compliance",
+   "l": "London, UK"
+  },
+  "1437968104989876": {
+   "t": "Product Manager, Enterprise Solutions",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "1365981562226640": {
+   "t": "Administrative Specialist",
+   "l": "Singapore"
+  },
+  "1700220538324513": {
+   "t": "Software Engineer, Machine Learning - Ads Infra and Ranking",
+   "l": "Sunnyvale, CA; Bellevue, WA; Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1143322661654500": {
+   "t": "Program Manager, Workforce Planning and Budget Management",
+   "l": "Austin, TX"
+  },
+  "1550711770416670": {
+   "t": "Software Engineer (Systems)",
+   "l": "Bellevue, WA"
+  },
+  "1196868116535228": {
+   "t": "Senior Production Systems Engineer",
+   "l": "Remote, US"
+  },
+  "1452913416210120": {
+   "t": "Software Engineering Manager, Wearables",
+   "l": "Burlingame, CA"
+  },
+  "1531091815594031": {
+   "t": "Business Operations Manager, Instagram ",
+   "l": "Menlo Park, CA"
+  },
+  "1619928619723577": {
+   "t": "Group Manager, Technical Program Manager - HW Systems",
+   "l": "Menlo Park, CA"
+  },
+  "1403577618658210": {
+   "t": "Brand Marketing Manager, Facebook",
+   "l": "Los Angeles, CA; Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1511464824381052": {
+   "t": "Fulfillment Operations Program Manager",
+   "l": "Sunnyvale, CA; Redmond, WA"
+  },
+  "29546903104918834": {
+   "t": "Software Engineer, AI Research Infrastructure, FAIR",
+   "l": "Menlo Park, CA"
+  },
+  "2755042234955129": {
+   "t": "Technical Supply Chain Specialist, Source-To-Pay",
+   "l": "Fremont, CA"
+  },
+  "1700962954937243": {
+   "t": "Research Scientist Intern, Exocentric-to-Egocentric Video Generation (PhD)",
+   "l": "Burlingame, CA"
+  },
+  "1881544286327829": {
+   "t": "Research Scientist Intern, Soft Materials for Robotic Skins and Wearables (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1057844897284785": {
+   "t": "Global Response Operations, Protect Analyst",
+   "l": "Austin, TX"
+  },
+  "1716372963526911": {
+   "t": "Research Scientist, Machine Learning for Wearables",
+   "l": "New York, NY"
+  },
+  "1099441729787962": {
+   "t": "Product Marketing Manager",
+   "l": "Los Angeles, CA; Menlo Park, CA; Washington, DC; New York, NY; San Francisco, CA"
+  },
+  "1116099024681849": {
+   "t": "Backend Engineer, Central Security",
+   "l": "Bellevue, WA; Menlo Park, CA; Washington, DC; New York, NY"
+  },
+  "1030797856047613": {
+   "t": "PLM- Engineering Product Configuration Manager",
+   "l": "Menlo Park, CA; Fremont, CA"
+  },
+  "2106799023331093": {
+   "t": "Deployment Strategy Lead",
+   "l": "Menlo Park, CA"
+  },
+  "1683780993156127": {
+   "t": "AI Research Scientist, Robotics - Loco-Manipulation",
+   "l": "Redmond, WA"
+  },
+  "2406739783423460": {
+   "t": "Research Scientist Intern, Eye Tracking and Health (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1766747367945068": {
+   "t": "MOFE Deployment",
+   "l": "Remote, US"
+  },
+  "1174484095113472": {
+   "t": "Account Executive, Model AI API (EMEA)",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "1946423456740549": {
+   "t": "Account Executive, Model AI API (EMEA)",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "1882399286275484": {
+   "t": "Infrastructure Engineer, Automation and Tooling, Fullstack",
+   "l": "Singapore"
+  },
+  "1178310748017840": {
+   "t": "Account Executive, Model AI API (India)",
+   "l": "Bangalore, India"
+  },
+  "2474851166589353": {
+   "t": "Account Executive, Model AI API (Singapore)",
+   "l": "Singapore"
+  },
+  "1922657572055462": {
+   "t": "Data Scientist",
+   "l": "Menlo Park, CA"
+  },
+  "1140741035136616": {
+   "t": "Optical Engineer",
+   "l": "Redmond, WA"
+  },
+  "2060837558185979": {
+   "t": "Software Engineer, Product",
+   "l": "Seattle, WA"
+  },
+  "1886061252565030": {
+   "t": "Account Manager, Nordics",
+   "l": "Dublin, Ireland"
+  },
+  "3649689908539558": {
+   "t": "QA Engineering Lead",
+   "l": "Redmond, WA"
+  },
+  "1060447956577073": {
+   "t": "Software Engineer, Product",
+   "l": "Bellevue, WA"
+  },
+  "1655894659644493": {
+   "t": "Software Engineer, HW/SW Co-Design",
+   "l": "Menlo Park, CA"
+  },
+  "2816231525443454": {
+   "t": "Research Scientist",
+   "l": "Menlo Park, CA"
+  },
+  "1226263417244539": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "2200522163875209": {
+   "t": "Associate General Counsel, Labor & Employment",
+   "l": "London, UK"
+  },
+  "1112322581632595": {
+   "t": "Associate General Counsel, Product",
+   "l": "New York, NY"
+  },
+  "1627961801942426": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1739692527281201": {
+   "t": "Software Engineer",
+   "l": "Seattle, WA"
+  },
+  "2075289099738198": {
+   "t": "Software Engineer",
+   "l": "Seattle, WA"
+  },
+  "1062146936728112": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1121061487198475": {
+   "t": "Technical Program Manager",
+   "l": "Bellevue, WA"
+  },
+  "2113722309536553": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "1411980221041400": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Seattle, WA"
+  },
+  "1632939188029240": {
+   "t": "Brand Marketing Manager, Company Marketing",
+   "l": "Los Angeles, CA; Menlo Park, CA; Washington, DC; New York, NY; San Francisco, CA"
+  },
+  "1039731265354191": {
+   "t": "Software Engineer",
+   "l": "Seattle, WA"
+  },
+  "1755220638866949": {
+   "t": "Data Engineering Manager, Analytics",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "1127086486994834": {
+   "t": "Technical Program Manager",
+   "l": "Bellevue, WA"
+  },
+  "4368390950043825": {
+   "t": "Applied Research Scientist",
+   "l": "Menlo Park, CA"
+  },
+  "1644604193544137": {
+   "t": "Software Engineer (Technical Leadership), Data Analytics Tooling & Agents ",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "1544580087688952": {
+   "t": "Business Operations Manager \u2013 Ads",
+   "l": "Menlo Park, CA"
+  },
+  "2206568484071710": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Sunnyvale, CA"
+  },
+  "1382090627422907": {
+   "t": "Data Engineer, GMS",
+   "l": "Menlo Park, CA"
+  },
+  "1109736028124254": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "2144356669514140": {
+   "t": "Hardware Systems Engineer, Silicon",
+   "l": "Sunnyvale, CA"
+  },
+  "1790162922007235": {
+   "t": "Facility Project Manager",
+   "l": "Menlo Park, CA; Montgomery, AL"
+  },
+  "1141885005435944": {
+   "t": "Production Engineer",
+   "l": "Bellevue, WA"
+  },
+  "2380332142707958": {
+   "t": "Data Scientist",
+   "l": "Bellevue, WA"
+  },
+  "1147556521353379": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "2153596448702781": {
+   "t": "Data Scientist, Product",
+   "l": "San Francisco, CA"
+  },
+  "1773988763858457": {
+   "t": "Software Engineer, Android",
+   "l": "Seattle, WA"
+  },
+  "29401746019436593": {
+   "t": "Software Engineer",
+   "l": "Redmond, WA"
+  },
+  "1829929074889968": {
+   "t": "Research Scientist",
+   "l": "Menlo Park, CA"
+  },
+  "1741278383653950": {
+   "t": "AI Research Scientist",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "2317716962106354": {
+   "t": "Research Scientist Intern, Image Sensor Design and Characterization (PhD)",
+   "l": "Redmond, WA"
+  },
+  "29781117681496882": {
+   "t": "Data Center Planning Lead",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA"
+  },
+  "1816476056131136": {
+   "t": "Research Scientist Intern, Display Optics & Photonics (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1873100127055315": {
+   "t": "Data Analyst, Global Partnerships & Content",
+   "l": "Menlo Park, CA"
+  },
+  "1593841782238738": {
+   "t": "Data Engineer, Product Analytics",
+   "l": "Menlo Park, CA"
+  },
+  "1482654180642143": {
+   "t": "Associate General Counsel, Product (WhatsApp)",
+   "l": "Menlo Park, CA; Seattle, WA; San Francisco, CA"
+  },
+  "841258682365503": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "989634800608919": {
+   "t": "Research Scientist Intern, Optical Design and Fabrication (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1414687763929828": {
+   "t": "Software Engineer, Systems",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "903397345927592": {
+   "t": "Software Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1144505648496677": {
+   "t": "Tools Program Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1477068794491983": {
+   "t": "ASIC Engineer, Design Verification",
+   "l": "Austin, TX"
+  },
+  "984888621045346": {
+   "t": "ASIC Engineer",
+   "l": "Sunnyvale, CA"
+  },
+  "1236105448979333": {
+   "t": "Production Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1671103111475721": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Burlingame, CA"
+  },
+  "1681135373559278": {
+   "t": "Program Manager, Enterprise Tools",
+   "l": "Redmond, WA"
+  },
+  "1481502887151386": {
+   "t": "Component Quality Engineer, NIC",
+   "l": "Fremont, CA"
+  },
+  "2096856094249635": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "1805030467202238": {
+   "t": "DSP Software Engineer",
+   "l": "Burlingame, CA"
+  },
+  "1609572737498554": {
+   "t": "Software Engineer, Systems",
+   "l": "Menlo Park, CA"
+  },
+  "1565671701971589": {
+   "t": "ASIC Engineer, Architecture",
+   "l": "Austin, TX"
+  },
+  "1837238490757659": {
+   "t": "Research Scientist Intern, Optical System Researcher (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1842784793609993": {
+   "t": "AI/HPC Systems Performance Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1542665797915073": {
+   "t": "Group Technical Program Manager, Core Ads Growth",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "945520495299801": {
+   "t": "Software Engineer Intern, Systems and Infrastructure (PhD)",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "1708782727302272": {
+   "t": "Product Designer",
+   "l": "Singapore"
+  },
+  "1473617350937591": {
+   "t": "Software Engineer, Systems ML Engineering",
+   "l": "Menlo Park, CA"
+  },
+  "2898413453864957": {
+   "t": "Strategic Partner Manager, Monetization Partnerships",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1721861509636804": {
+   "t": "Strategic Partnership Manager, Monetization Partnerships",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "906465129195189": {
+   "t": "Sanctions Financial Intelligence Unit Investigator",
+   "l": "Washington, DC"
+  },
+  "904464142723255": {
+   "t": "Associate General Counsel, Licensing & Open Source",
+   "l": "Los Angeles, CA; Austin, TX; Atlanta, GA; Menlo Park, CA; Seattle, WA; Burlingame, CA; Washington, DC; New York, NY; San Francisco, CA; Chicago, IL"
+  },
+  "1821640745640199": {
+   "t": "Strategy & Operations, Capacity Ecosystems",
+   "l": "Los Angeles, CA; Bellevue, WA; Menlo Park, CA; Seattle, WA; New York, NY; San Francisco, CA"
+  },
+  "1510227117690776": {
+   "t": "Research Scientist Intern, Actuation Materials & Devices (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1873922377063043": {
+   "t": "QA Engineering Lead, Product Quality Assurance",
+   "l": "Burlingame, CA"
+  },
+  "2946839512341143": {
+   "t": "Finance Manager, Infrastructure Finance Consolidation & Reporting",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA"
+  },
+  "1441954677358266": {
+   "t": "Connectivity Engineer - Edge & Network Services (ENS) | Ing\u00e9nieur en connectivit\u00e9, services de p\u00e9riph\u00e9rie et de r\u00e9seau",
+   "l": "Sturgeon County, Canada"
+  },
+  "1922221991934275": {
+   "t": "ASIC Engineer, Physical Design",
+   "l": "Bangalore, India"
+  },
+  "1987182942659790": {
+   "t": "FORCE Program Manager",
+   "l": "Rayville, LA; Montgomery, AL; New Albany, OH"
+  },
+  "2777534669351461": {
+   "t": "FORCE Program Manager",
+   "l": "Remote, US"
+  },
+  "1592438412650175": {
+   "t": "FORCE Program Manager",
+   "l": "Remote, US"
+  },
+  "1160926939987876": {
+   "t": "Applied Research Scientist, Applied AI",
+   "l": "London, UK"
+  },
+  "3199457596917134": {
+   "t": "Production Network Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1021010247004920": {
+   "t": "Strategic Planning and Operations Manager, Business Marketing",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1182422647651082": {
+   "t": "Product Cost Engineer",
+   "l": "Sunnyvale, CA; Burlingame, CA"
+  },
+  "29811710358446802": {
+   "t": "Technical Lead, Camera IQ Assessment and Design",
+   "l": "Sunnyvale, CA; Burlingame, CA"
+  },
+  "2775606732876692": {
+   "t": "Operations Program Manager, Consumer Electronics",
+   "l": "Sunnyvale, CA"
+  },
+  "1118179174549006": {
+   "t": "Finance Program Director",
+   "l": "Menlo Park, CA"
+  },
+  "1171685372119910": {
+   "t": "APAC Public Policy Manager, Integrity",
+   "l": "Singapore"
+  },
+  "1157789470284220": {
+   "t": "Enterprise Program Manager, Service Systems & Experience Strategy",
+   "l": "Singapore"
+  },
+  "1128180916721141": {
+   "t": "Generator Subject Matter Expert, Data Center Operations",
+   "l": "Newton County, GA; Fort Worth, TX"
+  },
+  "2079843306024512": {
+   "t": "Data Science Manager, Core Ads Growth",
+   "l": "London, UK"
+  },
+  "1129574636745960": {
+   "t": "Research Scientist Intern, Machine Perception for Input and Interaction (PhD)",
+   "l": "Redmond, WA; Menlo Park, CA; Burlingame, CA"
+  },
+  "1494988839238671": {
+   "t": "Integrated Marketing Manager, EMEA",
+   "l": "London, UK"
+  },
+  "1381944923918664": {
+   "t": "Media Planning Manager",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1706405131066667": {
+   "t": "Public Policy Director, External Affairs",
+   "l": "Washington, DC"
+  },
+  "2576057236250217": {
+   "t": "Public Policy Director, External Affairs",
+   "l": "Washington, DC"
+  },
+  "1726750962115920": {
+   "t": "HR Business Partner",
+   "l": "Tel Aviv, Israel"
+  },
+  "1796275791360038": {
+   "t": "ASIC Engineer, Design",
+   "l": "Bangalore, India"
+  },
+  "1676903474082602": {
+   "t": "Applied AI Architect, Meta Enterprise Platform",
+   "l": "London, UK"
+  },
+  "964072439510184": {
+   "t": "Software Engineer, Product",
+   "l": "Redmond, WA"
+  },
+  "1759122348532861": {
+   "t": "Research Scientist",
+   "l": "Sunnyvale, CA"
+  },
+  "1120246580831156": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1619310463194108": {
+   "t": "Software Engineer - Machine Learning",
+   "l": "Menlo Park, CA"
+  },
+  "2295101871223305": {
+   "t": "Business Support Engineer ",
+   "l": "London, UK"
+  },
+  "1133946719401422": {
+   "t": "Area Contract Manager, Atlantic",
+   "l": "Remote, US"
+  },
+  "1336334539566931": {
+   "t": "Software Engineer, Product",
+   "l": "Bellevue, WA"
+  },
+  "2955418764833759": {
+   "t": "Product Marketing Manager, Subscriptions",
+   "l": "San Francisco, CA"
+  },
+  "944627678134503": {
+   "t": "Software Engineer (Systems)",
+   "l": "Burlingame, CA"
+  },
+  "2154626415429881": {
+   "t": "Software Engineer (Systems)",
+   "l": "Seattle, WA"
+  },
+  "1592359289294367": {
+   "t": "Software Development Test Engineer",
+   "l": "Burlingame, CA"
+  },
+  "1726856978909197": {
+   "t": "Partnerships Director, Systems Integrators",
+   "l": "Los Angeles, CA; Austin, TX; Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "40169212642721848": {
+   "t": "Director, Cloud Partnerships Lead",
+   "l": "Los Angeles, CA; Austin, TX; Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1690437809449371": {
+   "t": "Global Director, Cloud & Inference Partnerships ",
+   "l": "Los Angeles, CA; Austin, TX; Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1454356906866762": {
+   "t": "Global Director, ISV & Developer Partnerships",
+   "l": "Los Angeles, CA; Austin, TX; Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1854498562466510": {
+   "t": "Director, Partner Success",
+   "l": "Los Angeles, CA; Austin, TX; Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1391579109078509": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Menlo Park, CA"
+  },
+  "1836406051056723": {
+   "t": "Software Engineer, Product",
+   "l": "Redmond, WA"
+  },
+  "2279831909459993": {
+   "t": "Software Engineer",
+   "l": "New York, NY"
+  },
+  "4306076489609814": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "1391737762386085": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "1726922768424430": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "1812755293205458": {
+   "t": "Software Engineer, Android",
+   "l": "San Francisco, CA"
+  },
+  "1078555431621233": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "1506071248013060": {
+   "t": "Design Verification Engineer",
+   "l": "Sunnyvale, CA"
+  },
+  "1074024352049491": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "1352601486947556": {
+   "t": "Client Solutions Manager",
+   "l": "New York, NY"
+  },
+  "1656310372643620": {
+   "t": "Program Manager, New Ads GTM",
+   "l": "Austin, TX; Menlo Park, CA; New York, NY"
+  },
+  "2263596557523352": {
+   "t": "Director Global Physical Security Operations",
+   "l": "Menlo Park, CA"
+  },
+  "1825938675214521": {
+   "t": "Software Engineer, iOS - Standalone Apps",
+   "l": "Menlo Park, CA"
+  },
+  "1894991838361417": {
+   "t": "Security Engineering Manager,  High Risk Harms",
+   "l": "Menlo Park, CA"
+  },
+  "2038889080121637": {
+   "t": "Program Manager, Compliance Assurance",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1149590921138924": {
+   "t": "Connectivity Engineer - Edge & Network Services (ENS)",
+   "l": "Montgomery, AL; New Albany, OH"
+  },
+  "1932997321470373": {
+   "t": "Director, Technical Accounting and Policy",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1694966582322720": {
+   "t": "Data Engineer, Analytics (Technical Leadership)",
+   "l": "Menlo Park, CA"
+  },
+  "2279496732593803": {
+   "t": "ASIC Engineer, Frontend Implementation RDC/CDC",
+   "l": "Bangalore, India"
+  },
+  "1155263317248978": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "931355703118349": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Menlo Park, CA"
+  },
+  "2233391874108263": {
+   "t": "Research Scientist",
+   "l": "Bellevue, WA"
+  },
+  "987021634424487": {
+   "t": "Production Engineer",
+   "l": "New York, NY"
+  },
+  "1798744768209840": {
+   "t": "Senior Software Engineer",
+   "l": "Burlingame, CA"
+  },
+  "2104757860111699": {
+   "t": "Sr. Software Engineer, Ads Measurement",
+   "l": "Menlo Park, CA"
+  },
+  "2590816078008008": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "1716085273021955": {
+   "t": "Software Engineer",
+   "l": "Burlingame, CA"
+  },
+  "1061832823523863": {
+   "t": "Executive Support Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1112603071314216": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "2657619158074216": {
+   "t": "Data Engineer, Analytics",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "2182266976043602": {
+   "t": "Software Engineer",
+   "l": "New York, NY"
+  },
+  "2681348678993026": {
+   "t": "Infrastructure Materials Manager",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "2639983996421681": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Bellevue, WA"
+  },
+  "4696318910587452": {
+   "t": "Software Engineer, Product",
+   "l": "Seattle, WA"
+  },
+  "1412629094407475": {
+   "t": "Software Engineer (Product)",
+   "l": "New York, NY"
+  },
+  "29886903544332852": {
+   "t": "Environmental, Health & Safety Lead",
+   "l": ""
+  },
+  "27114457308176161": {
+   "t": "Product Designer, Instagram",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1748238196304989": {
+   "t": "Client Solutions Manager ",
+   "l": "Los Angeles, CA; Menlo Park, CA; Seattle, WA; New York, NY; Detroit, MI; San Francisco, CA; Chicago, IL"
+  },
+  "1892788948394862": {
+   "t": "Software Engineer, Voice Synthesis",
+   "l": "Menlo Park, CA"
+  },
+  "1228846816759577": {
+   "t": "Lead Counsel, Cybersecurity Law",
+   "l": "Menlo Park, CA; Washington, DC; New York, NY; San Francisco, CA"
+  },
+  "1027001140424022": {
+   "t": "Business Engineer",
+   "l": "S\u00e3o Paulo, Brazil"
+  },
+  "2215187919424149": {
+   "t": "Public Policy Manager, External Affairs",
+   "l": "Washington, DC"
+  },
+  "1800562137670782": {
+   "t": "Area Contract Manager, Leased Data Center Portfolio",
+   "l": "Remote, US"
+  },
+  "1455976896722903": {
+   "t": "Research Scientist Intern, Flexible and Stretchable Electronics (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1468763265366666": {
+   "t": "Optical Engineering Intern \u2014 Display Systems Engineering, Reality Labs",
+   "l": "Redmond, WA"
+  },
+  "983457374379126": {
+   "t": "Revenue Accounting Manager",
+   "l": "Dublin, Ireland"
+  },
+  "1438513018018212": {
+   "t": "Enterprise and Business Support Engineering (BSE)",
+   "l": "Austin, TX; Menlo Park, CA; New York, NY"
+  },
+  "1209043004893414": {
+   "t": "Research Science Intern - Optimization and ML",
+   "l": "Redmond, WA"
+  },
+  "1477870834253907": {
+   "t": "Data Center Operations Global Program Manager",
+   "l": "Los Lunas, NM; Sarpy County, NE; Henrico, VA; Mesa, AZ; Kansas City, MO; Valencia, NM; Temple, TX; Newton County, GA; Gallatin, TN; Forest City, NC; Polk County, IA; Montgomery, AL; Jeffersonville, IN; Papillion, NE; Prineville, OR; Cheyenne, WY; Fort Worth, TX; Stanton Springs, GA; Newark, OH; DeKalb, IL; New Albany, OH; Altoona, IA; Huntsville, AL; Eagle Mountain, UT; Crook County, OR; Kuna, ID; Utah County, UT"
+  },
+  "2356838165115744": {
+   "t": "Data Engineer, Analytics",
+   "l": "London, UK"
+  },
+  "1909148776743090": {
+   "t": "ASIC Engineer, AMS High Speed PHYs",
+   "l": "Hsinchu, Taiwan"
+  },
+  "3752838624853950": {
+   "t": "Backend Software Engineer (Technical Leadership), Applied AI",
+   "l": "Menlo Park, CA"
+  },
+  "2675369806256575": {
+   "t": "Software Engineer, Multimedia & Multimodal AI",
+   "l": "Menlo Park, CA"
+  },
+  "3579602805553049": {
+   "t": "Optical Engineering Intern (PhD), AR Display Engines",
+   "l": "Redmond, WA"
+  },
+  "2220426085498247": {
+   "t": "Research Scientist Intern, Physical Foundational Model (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1198735375923955": {
+   "t": "Research Intern, Optical and Display Systems Research (PhD)",
+   "l": "Redmond, WA"
+  },
+  "1717713506367848": {
+   "t": "Enterprise Marketing Manager",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1753601116368347": {
+   "t": "Research Intern, On-Chip Laser Beam Scanning for Display and Sensing (PhD)",
+   "l": "Sunnyvale, CA"
+  },
+  "1441208201111348": {
+   "t": "HR Business Partner, Engineering & Product, EMEA (STE 14 months)",
+   "l": "London, UK"
+  },
+  "1157120480511542": {
+   "t": "Public Policy Manager, India",
+   "l": "Gurgaon, India"
+  },
+  "1201426332340927": {
+   "t": "Public Policy Manager, Strategic Response Policy",
+   "l": "Gurgaon, India"
+  },
+  "29302503642738038": {
+   "t": "NORAM Trade Operations Lead",
+   "l": "Los Angeles, CA; Menlo Park, CA; Seattle, WA; San Francisco, CA"
+  },
+  "1513917620622763": {
+   "t": "Software Engineer, Product",
+   "l": "Seattle, WA"
+  },
+  "1019587750697118": {
+   "t": "Product Designer, Design Systems",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1867832837892904": {
+   "t": "Product Design Manager, Reality Labs Trust",
+   "l": "Seattle, WA"
+  },
+  "1568520751782493": {
+   "t": "Security Engineer, Integrity investigations- Red Team",
+   "l": "Menlo Park, CA"
+  },
+  "1606503408178719": {
+   "t": "Security Engineer, Integrity, Intelligence and Events Investigations - Red Team",
+   "l": "Menlo Park, CA"
+  },
+  "1100647539653532": {
+   "t": "Counsel, Reality Labs",
+   "l": "Los Angeles, CA; Seattle, WA; Burlingame, CA"
+  },
+  "1884150872626182": {
+   "t": "Production Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1084587480946081": {
+   "t": "Software Engineer, Network Routing",
+   "l": "Menlo Park, CA"
+  },
+  "1019098644606906": {
+   "t": "Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)",
+   "l": "Menlo Park, CA"
+  },
+  "1859643131946338": {
+   "t": "Lead Counsel, Reality Labs (AI Games)",
+   "l": "Burlingame, CA"
+  },
+  "1156010767045524": {
+   "t": "Global Logistics and Fulfillment Program Manager",
+   "l": "Sunnyvale, CA; Redmond, WA"
+  },
+  "1105677638566510": {
+   "t": "Software Engineer - Systems",
+   "l": "Bellevue, WA"
+  },
+  "1381403427393368": {
+   "t": "Software Engineer",
+   "l": "Redmond, WA"
+  },
+  "1894922404836233": {
+   "t": "Network Engineer, Foundation & Support (Edge/Backbone Infrastructure Design)",
+   "l": "Denver, CO; Reston, VA; Menlo Park, CA"
+  },
+  "960296203804116": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "1160173373062983": {
+   "t": "Application Manager, Salesforce ",
+   "l": "Menlo Park, CA"
+  },
+  "2237395286830639": {
+   "t": "ASIC Engineer",
+   "l": "Sunnyvale, CA"
+  },
+  "1709646870834088": {
+   "t": "Software Engineering Manager, Model Space Optimization, Ads AI Infra",
+   "l": "Bellevue, WA"
+  },
+  "1505410424873243": {
+   "t": "Full Stack Engineer (Technical Leadership), Instagram",
+   "l": "New York, NY"
+  },
+  "1374944864644668": {
+   "t": "Data Center Campus Facility Manager",
+   "l": "Newton County, GA"
+  },
+  "1575742013956905": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "2708206756295104": {
+   "t": "Software Engineer (Systems)",
+   "l": "Seattle, WA"
+  },
+  "29794806430135909": {
+   "t": "Enterprise Systems Engineer",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "4300742433556946": {
+   "t": "Director, Technical Program Management \u2014 Meta Subscriptions & Paid Messaging",
+   "l": "Menlo Park, CA"
+  },
+  "1392405056173265": {
+   "t": "Research Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "2196911030886112": {
+   "t": "Software Engineer, Systems - Generalist",
+   "l": "Bellevue, WA"
+  },
+  "3075796242772521": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1849789769345973": {
+   "t": "Software Engineer",
+   "l": "Seattle, WA"
+  },
+  "1478668027795676": {
+   "t": "Service Strategy and Operations Lead ",
+   "l": "Sunnyvale, CA; Menlo Park, CA"
+  },
+  "1595642668679409": {
+   "t": "Software Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1518844336827534": {
+   "t": "Product Designer, Design Tools",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "2581011072359613": {
+   "t": "Production Systems Engineer, AI Network",
+   "l": "Bellevue, WA; Austin, TX; Menlo Park, CA"
+  },
+  "1380648274069496": {
+   "t": "Product Marketing Manager, Meta Subscriptions",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1697496568544506": {
+   "t": "Reality Labs Accountant",
+   "l": "Menlo Park, CA"
+  },
+  "1181642137575132": {
+   "t": "Commercial Sourcing Manager, Custom Silicon",
+   "l": "Menlo Park, CA"
+  },
+  "1728618411914287": {
+   "t": "Client Solutions Manager",
+   "l": "New York, NY; Chicago, IL"
+  },
+  "1568866285073773": {
+   "t": "Enablement Operations Lead, SBG Vendor Operations",
+   "l": "Austin, TX; Menlo Park, CA; Seattle, WA; New York, NY; San Francisco, CA"
+  },
+  "2699888846886727": {
+   "t": "UX Researcher, Quantitative",
+   "l": "Menlo Park, CA; Seattle, WA; New York, NY"
+  },
+  "1455343886118674": {
+   "t": "Research Scientist, Computer Vision (PhD)",
+   "l": "Zurich, Switzerland"
+  },
+  "1708516640623154": {
+   "t": "Software Engineer, Ads Capacity Management (Technical Leadership)",
+   "l": "Sunnyvale, CA; Bellevue, WA; New York, NY"
+  },
+  "2234213677445377": {
+   "t": "Research Scientist, Applied AI \u2013 AI Specialist",
+   "l": "London, UK"
+  },
+  "2587813805031375": {
+   "t": "Postdoctoral Researcher - FAIR",
+   "l": "Paris, France"
+  },
+  "1102480206144794": {
+   "t": "AI/HPC Systems Performance Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1913004339725913": {
+   "t": "AI/HPC Engineering Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1147386151339314": {
+   "t": "Lead Building Engineer",
+   "l": "Lule\u00e5, Sweden"
+  },
+  "1775960613501724": {
+   "t": "Policy Manager, Budget and Planning Management",
+   "l": "Washington, DC"
+  },
+  "1182031294274726": {
+   "t": "Treasury Manager, Capital & Performance",
+   "l": "Menlo Park, CA"
+  },
+  "967336483024875": {
+   "t": "Full Stack Engineer, Central Growth",
+   "l": "Menlo Park, CA; New York, NY; Remote, US"
+  },
+  "1559676779328422": {
+   "t": "Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)",
+   "l": "Burlingame, CA"
+  },
+  "2691921477935597": {
+   "t": "Executive Support Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "2618466118649421": {
+   "t": "Client Solutions Manager, Digital Native/DTC and Beauty",
+   "l": "London, UK"
+  },
+  "2196901684265008": {
+   "t": "Research Scientist",
+   "l": "Bellevue, WA"
+  },
+  "1625547319594475": {
+   "t": "Network Engineer, Operations & Support",
+   "l": "Cambridge, MA"
+  },
+  "1848021223006437": {
+   "t": "Project Manager, Product Data Operations - MSL",
+   "l": "San Francisco, CA"
+  },
+  "2115329859097811": {
+   "t": "AI Research Scientist - FAIR Multilingual Audio",
+   "l": "Menlo Park, CA"
+  },
+  "2703179156789065": {
+   "t": "Director, Data Center Facility Operations Business Strategy & Planning",
+   "l": "Remote, US"
+  },
+  "922800770859927": {
+   "t": "Network Production Engineer - Systems",
+   "l": "Menlo Park, CA"
+  },
+  "1223843270332620": {
+   "t": "Network Production Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1151950804119089": {
+   "t": "Network Production Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1537392101611010": {
+   "t": "Product Management Director",
+   "l": "Bangalore, India"
+  },
+  "1212783797947097": {
+   "t": "Project Manager, Political Integrity Operations ",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "1652003733344311": {
+   "t": "Network Production Engineer - Systems",
+   "l": "Menlo Park, CA"
+  },
+  "1711716557400510": {
+   "t": "Integrity Expert Enablement Specialist",
+   "l": "Dublin, Ireland; London, UK"
+  },
+  "1862410398245588": {
+   "t": "Escalations Manager, Global Response Operations",
+   "l": "Singapore"
+  },
+  "1141335791853416": {
+   "t": "Forward Deployed Engineer, Enterprise AI (Singapore)",
+   "l": "Singapore"
+  },
+  "2107392413997738": {
+   "t": "Tax Operations Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1168925102171753": {
+   "t": "Partner Manager, Government Politics and Advocacy",
+   "l": "Warsaw, Poland"
+  },
+  "1141624422205525": {
+   "t": "ASIC Engineer, Design for Test",
+   "l": "Hsinchu, Taiwan"
+  },
+  "2707337663040171": {
+   "t": "Network Production Engineer - Systems",
+   "l": "Menlo Park, CA"
+  },
+  "2370743383693146": {
+   "t": "Associate General Counsel, AI",
+   "l": "Los Angeles, CA; Austin, TX; Atlanta, GA; Menlo Park, CA; Seattle, WA; Burlingame, CA; Washington, DC; New York, NY; San Francisco, CA"
+  },
+  "1670868001495706": {
+   "t": "Hardware Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "1943285187038342": {
+   "t": "Public Policy Director, Security",
+   "l": "Menlo Park, CA; Washington, DC"
+  },
+  "1691384855945656": {
+   "t": "Quality Measurement Specialist",
+   "l": "Dublin, Ireland"
+  },
+  "2983607128688068": {
+   "t": "ASIC Engineer, Design Verification, Simulation Acceleration",
+   "l": "Sunnyvale, CA; Austin, TX"
+  },
+  "28124832457102718": {
+   "t": " Silicon Validation Engineer, Infra Silicon",
+   "l": "Sunnyvale, CA"
+  },
+  "1692282032594409": {
+   "t": "Product Designer - Muse Charm and Human Interface",
+   "l": "New York, NY; Seattle, WA; San Francisco, CA"
+  },
+  "2112263732733825": {
+   "t": "Software Engineer, Systems ML - AI Compilers",
+   "l": "Bellevue, WA; Menlo Park, CA; New York, NY"
+  },
+  "1518856123503740": {
+   "t": "Brand Designer - Instagram",
+   "l": "New York, NY; San Francisco, CA"
+  },
+  "1460936037111355": {
+   "t": "Software Engineer, AI Kernels & Performance Optimization \u2014 MTIA Software (Technical Leadership)",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1193291693145257": {
+   "t": "Associate General Counsel, Energy Regulation",
+   "l": "Los Angeles, CA; Denver, CO; Menlo Park, CA; Seattle, WA; Washington, DC; New York, NY; San Francisco, CA"
+  },
+  "1482829803819229": {
+   "t": "Revenue Governance Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1972071223955803": {
+   "t": "Revenue Data and Governance Manager",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1133607676345910": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Redmond, WA; Burlingame, CA"
+  },
+  "1174692835146874": {
+   "t": "Site Logistics Operations Specialist  (Weekend shift)",
+   "l": "New Albany, OH"
+  },
+  "1419329117926909": {
+   "t": "Data Science Manager, Product",
+   "l": "Remote, US; Menlo Park, CA"
+  },
+  "2457864701708968": {
+   "t": "Strategic Sourcing Manager - Production",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "3606207859545659": {
+   "t": "Director, GTM Strategy & Operations, Enterprise",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "1101189332938258": {
+   "t": "Systems Integration Engineer",
+   "l": "Austin, TX; Menlo Park, CA"
+  },
+  "1584010830440215": {
+   "t": "Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",
+   "l": "Zurich, Switzerland"
+  },
+  "2700681457060166": {
+   "t": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
+   "l": "London, UK"
+  },
+  "1030344333459517": {
+   "t": "Research Scientist - Provenance (FAIR, Paris)",
+   "l": "Paris, France"
+  },
+  "2581539778923658": {
+   "t": "Program Manager, AI Safety Operations",
+   "l": "Austin, TX; Menlo Park, CA; New York, NY"
+  },
+  "1553981462703398": {
+   "t": "Data Scientist, Product",
+   "l": "Singapore"
+  },
+  "2495000261308579": {
+   "t": "GS Physical Security Operations, Area Lead",
+   "l": "Singapore"
+  },
+  "1096443896755762": {
+   "t": "Commercial Sourcing Manager, ODM",
+   "l": "Taipei, Taiwan"
+  },
+  "2209189103138259": {
+   "t": "Commercial Sourcing Manager, ODM",
+   "l": "Taipei, Taiwan"
+  },
+  "1213381114967782": {
+   "t": "Software Engineering Manager",
+   "l": "Menlo Park, CA"
+  },
+  "2326680978102421": {
+   "t": "Software Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "2241203016462012": {
+   "t": "ASIC Engineer, Emulation",
+   "l": "Sunnyvale, CA"
+  },
+  "1729712192138253": {
+   "t": "Product Designer",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1712138067367693": {
+   "t": "Manager, Data & Analytics",
+   "l": "Sunnyvale, CA"
+  },
+  "1168799399028708": {
+   "t": "Escalations Manager, Global Response Operations ",
+   "l": "Austin, TX; Menlo Park, CA; Washington, DC; New York, NY"
+  },
+  "1889721088833773": {
+   "t": "Software Engineer - Spatial Computing",
+   "l": "Menlo Park, CA"
+  },
+  "2335486577027873": {
+   "t": "Software Engineer",
+   "l": "Burlingame, CA"
+  },
+  "2401738340560228": {
+   "t": "MSL Business Operations Lead ",
+   "l": "Menlo Park, CA"
+  },
+  "4613457905576736": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1028996116950025": {
+   "t": "Manager, Strategy & Operations",
+   "l": "Menlo Park, CA; New York, NY"
+  },
+  "974625728914769": {
+   "t": "Commercial Sourcing Manager, ODM Sourcing",
+   "l": "Fremont, CA"
+  },
+  "2433915370787674": {
+   "t": "Director, Enterprise Platform Legal (Sales & Partnerships)",
+   "l": "Los Angeles, CA; Menlo Park, CA; Seattle, WA; New York, NY; San Francisco, CA"
+  },
+  "1220089580446143": {
+   "t": "Associate General Counsel, Security Legal",
+   "l": "Menlo Park, CA; Washington, DC; New York, NY; San Francisco, CA"
+  },
+  "1631617535230983": {
+   "t": "Software Engineer, Systems",
+   "l": "Sunnyvale, CA"
+  },
+  "1633165088206590": {
+   "t": "Software Engineer, iOS",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "972158015944364": {
+   "t": "Software Engineer (Product)",
+   "l": "Bellevue, WA"
+  },
+  "1618444803369050": {
+   "t": "Integrity Expert Enablement Specialist",
+   "l": "Austin, TX"
+  },
+  "1729156851493432": {
+   "t": "Digital Design Engineer",
+   "l": "Sunnyvale, CA"
+  },
+  "1615792219955083": {
+   "t": "Application Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1485143910434470": {
+   "t": "Strategic Operations Lead, Infrastructure Supply Chain",
+   "l": "Bellevue, WA; Austin, TX; Menlo Park, CA"
+  },
+  "1086502401129423": {
+   "t": "Research Scientist Intern, Soft Materials",
+   "l": "Redmond, WA"
+  },
+  "2664058087376341": {
+   "t": "Business Development Manager, Telco Messaging & API Partnerships",
+   "l": "Gurgaon, India; Mumbai, India"
+  },
+  "1805871593942690": {
+   "t": "Software Engineer, Android",
+   "l": "Bellevue, WA"
+  },
+  "1385075853585083": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Menlo Park, CA"
+  },
+  "1641813793959909": {
+   "t": "Product Marketing Manager, Business Experiences",
+   "l": "San Francisco, CA"
+  },
+  "2150975465508798": {
+   "t": "ASIC Engineer, Design Verification",
+   "l": "Sunnyvale, CA"
+  },
+  "1679977606935278": {
+   "t": "ASIC Engineer, Design Verification",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "2150686428888451": {
+   "t": "Software Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "2022366255149228": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1435698018748066": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1603473437930348": {
+   "t": "Software Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "4099041130399756": {
+   "t": "Technical Program Manager",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "2180715022825228": {
+   "t": "Software Engineer, Infrastructure",
+   "l": "Redmond, WA"
+  },
+  "2113846392549888": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "1077183915190935": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Menlo Park, CA"
+  },
+  "2103834143641313": {
+   "t": "Software Engineer, Backend (Technical Leadership) - Ads Infra and Ranking",
+   "l": "Sunnyvale, CA"
+  },
+  "3421177881408026": {
+   "t": "Software Engineer, Full Stack - Ads Infra and Ranking",
+   "l": "Menlo Park, CA"
+  },
+  "3031316750552440": {
+   "t": "ASIC Design Engineer",
+   "l": "Sunnyvale, CA; Austin, TX"
+  },
+  "1191104166717755": {
+   "t": "Critical Operations Manager",
+   "l": "Singapore"
+  },
+  "3619470651584996": {
+   "t": "Supply Chain Capacity Engineer - Business Enablement  ",
+   "l": "Menlo Park, CA"
+  },
+  "3410384422679511": {
+   "t": "Client Solution Manager, eCommerce (Tokyo)",
+   "l": "Tokyo, Japan"
+  },
+  "1162454883371561": {
+   "t": "Treasury Manager",
+   "l": "Menlo Park, CA"
+  },
+  "4503480619943127": {
+   "t": "Software Engineer",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1530708702250234": {
+   "t": "Software Engineering Manager",
+   "l": "Menlo Park, CA"
+  },
+  "2086110022265579": {
+   "t": "Software Engineer (Systems)",
+   "l": "Sunnyvale, CA"
+  },
+  "1630079122041389": {
+   "t": "Software Engineer (Systems)",
+   "l": "Menlo Park, CA"
+  },
+  "1926054501729741": {
+   "t": "Software Engineer (Systems)",
+   "l": "Menlo Park, CA"
+  },
+  "1906777907122097": {
+   "t": "Product Designer",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1126386997113911": {
+   "t": "Technical Program Manager",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1018315140966528": {
+   "t": "Senior Data Scientist",
+   "l": "Menlo Park, CA"
+  },
+  "1431630225750624": {
+   "t": "Software Engineer, iOS",
+   "l": "Menlo Park, CA"
+  },
+  "1440766381530344": {
+   "t": "Software Engineer - Traffic Capacity & Performance",
+   "l": "Menlo Park, CA"
+  },
+  "1167939459178411": {
+   "t": "Data Engineering Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1701897034667033": {
+   "t": "Security Engineer",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1175501598509771": {
+   "t": "Software Engineer, Systems",
+   "l": "Bellevue, WA"
+  },
+  "1741263556937331": {
+   "t": "Technical Program Manager",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1816550559629267": {
+   "t": "Software Engineering Manager",
+   "l": "New York, NY"
+  },
+  "960109816485944": {
+   "t": "Software Engineer",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1696085495552320": {
+   "t": "ASIC Engineer, Design",
+   "l": "Sunnyvale, CA"
+  },
+  "1570526374374766": {
+   "t": "Software Engineer (Systems)",
+   "l": "Burlingame, CA"
+  },
+  "2371617566946574": {
+   "t": "Data Center Site Selection Manager - Leasing",
+   "l": "Remote, US"
+  },
+  "2355872251876510": {
+   "t": "Technical Program Manager",
+   "l": "Bellevue, WA"
+  },
+  "2284544722467595": {
+   "t": "Software Engineer",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "2278871193049971": {
+   "t": "SEC Reporting Manager",
+   "l": "Menlo Park, CA"
+  },
+  "954075164459022": {
+   "t": "Research Intern, Machine Perception for Input and Interaction (PhD)",
+   "l": "Sunnyvale, CA"
+  },
+  "1170241752590890": {
+   "t": "Software Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1179914281250695": {
+   "t": "Software Engineer, Multimedia & Multimodal AI",
+   "l": "Menlo Park, CA"
+  },
+  "1200055949124180": {
+   "t": "Production Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "29634607806177757": {
+   "t": "Monetization Incentives Lead",
+   "l": "San Francisco, CA"
+  },
+  "1688447586058996": {
+   "t": "Global Security Design & Engineering Manager",
+   "l": "Washington, DC; New York, NY; Fremont, CA"
+  },
+  "1713521230163666": {
+   "t": "MOFE Deployment",
+   "l": "Menlo Park, CA"
+  },
+  "1747033630209085": {
+   "t": "Network Engineer, Operations & Support",
+   "l": "Menlo Park, CA"
+  },
+  "1701743568294425": {
+   "t": "Manager, Procurement Operations & Source to Pay",
+   "l": "Bellevue, WA; Menlo Park, CA"
+  },
+  "1114515371646131": {
+   "t": "Capacity Engineer, Data Center Power",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA"
+  },
+  "1115457674878736": {
+   "t": "Capacity Engineer, Data Center Power",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA"
+  },
+  "2320793501830331": {
+   "t": "Product Manager, Forward-Deployed",
+   "l": "Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "2640447616470444": {
+   "t": "Software Engineer, Product ",
+   "l": "Burlingame, CA"
+  },
+  "1896618758027186": {
+   "t": "Production Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1170527559024641": {
+   "t": "Corporate Accounting Manager",
+   "l": "Austin, TX; Menlo Park, CA"
+  },
+  "1661606045269642": {
+   "t": "Director, Strategic Initiatives",
+   "l": "Los Angeles, CA; Menlo Park, CA; New York, NY; San Francisco, CA"
+  },
+  "1031603826679930": {
+   "t": "Director, Product Management - Central Product",
+   "l": "Bellevue, WA; Menlo Park, CA; Seattle, WA; San Francisco, CA; Fremont, CA"
+  },
+  "1475483788092881": {
+   "t": "Technical Solutions Consultant",
+   "l": "New York, NY; San Francisco, CA"
+  },
+  "2076926089596128": {
+   "t": "Performance & Capacity Engineer - Capacity Planning Optimization(Technical Leadership)",
+   "l": "Bellevue, WA; Menlo Park, CA; Boston, MA; New York, NY"
+  },
+  "1373697218136616": {
+   "t": "MOFE Manufacturing Readiness",
+   "l": "Remote, US"
+  },
+  "1497515718628019": {
+   "t": "MOFE Technical Development",
+   "l": "Remote, US"
+  },
+  "1169040629421002": {
+   "t": "Client Partner - Financial Services",
+   "l": "Mumbai, India"
+  },
+  "1157623203700639": {
+   "t": "Network Engineer, Foundation & Support",
+   "l": "Rayville, LA"
+  },
+  "1478745077202332": {
+   "t": "Technical Program Manager, eDiscovery Data Science & Engineering (DSE)",
+   "l": "San Francisco, CA; Chicago, IL"
+  }
+ },
+ "workday_cache": {},
+ "baselined": [
+  "Anthropic",
+  "Canva",
+  "Cognition",
+  "Cohere",
+  "ElevenLabs",
+  "Figma",
+  "Fireworks AI",
+  "Glean",
+  "Google DeepMind",
+  "Groq",
+  "Harvey",
+  "HeyGen",
+  "Higgsfield AI",
+  "Hugging Face",
+  "Legora",
+  "Lovable",
+  "Meta",
+  "Midjourney",
+  "Mistral",
+  "NVIDIA",
+  "Notion",
+  "Ode with Anthropic",
+  "OpenAI",
+  "OpenRouter",
+  "Perplexity",
+  "Reflection AI",
+  "Replit",
+  "Sarvam",
+  "Scale AI",
+  "Sierra",
+  "SpaceX (SpaceXSI)",
+  "Synthesia",
+  "TypeSafe AI",
+  "bolt.new (StackBlitz)",
+  "n8n"
+ ],
+ "new_today": {
+  "date": "2026-12-24",
+  "keys": [],
+  "relisted": []
+ },
+ "last_run": "2026-12-24"
+}
