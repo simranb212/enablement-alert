@@ -66,30 +66,6 @@
    "url": "https://jobs.ashbyhq.com/sarvam/6522625f-51c7-420d-91da-e894348db7d9",
    "first_seen": "2026-12-03"
   },
-  "Cognition::04026ff0-52bb-4ab2-a9e3-d3b24a599235": {
-   "key": "Cognition::04026ff0-52bb-4ab2-a9e3-d3b24a599235",
-   "company": "Cognition",
-   "title": "GTM Enablement Program Manager (EMEA)",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/cognition/04026ff0-52bb-4ab2-a9e3-d3b24a599235",
-   "first_seen": "2026-12-12"
-  },
-  "Cognition::566e435c-e4a5-4da5-a0a5-75cf4935489d": {
-   "key": "Cognition::566e435c-e4a5-4da5-a0a5-75cf4935489d",
-   "company": "Cognition",
-   "title": "GTM Enablement Program Manager (APAC)",
-   "location": "Singapore",
-   "url": "https://jobs.ashbyhq.com/cognition/566e435c-e4a5-4da5-a0a5-75cf4935489d",
-   "first_seen": "2026-12-12"
-  },
-  "Cognition::3733361a-50eb-4766-aa75-ed3ee7f46a21": {
-   "key": "Cognition::3733361a-50eb-4766-aa75-ed3ee7f46a21",
-   "company": "Cognition",
-   "title": "Technical Enablement Leader",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/cognition/3733361a-50eb-4766-aa75-ed3ee7f46a21",
-   "first_seen": "2026-12-12"
-  },
   "Cohere::653e8ebb-bed4-4dae-b4bf-e936d6422a72": {
    "key": "Cohere::653e8ebb-bed4-4dae-b4bf-e936d6422a72",
    "company": "Cohere",
@@ -97,14 +73,6 @@
    "location": "APAC",
    "url": "https://jobs.ashbyhq.com/cohere/653e8ebb-bed4-4dae-b4bf-e936d6422a72",
    "first_seen": "2026-11-07"
-  },
-  "Perplexity::27dd2e43-e2b0-48e8-a339-b2842b4c3298": {
-   "key": "Perplexity::27dd2e43-e2b0-48e8-a339-b2842b4c3298",
-   "company": "Perplexity",
-   "title": "Sales Enablement Operations Manager",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/Perplexity/27dd2e43-e2b0-48e8-a339-b2842b4c3298",
-   "first_seen": "2026-10-31"
   },
   "OpenAI::4cfc6b6b-dd8f-4101-897d-3217e45db1e4": {
    "key": "OpenAI::4cfc6b6b-dd8f-4101-897d-3217e45db1e4",
@@ -226,54 +194,6 @@
    "url": "https://jobs.ashbyhq.com/openai/86b35d0d-8475-4a51-8feb-f07c18251f12",
    "first_seen": "2026-12-24"
   },
-  "Harvey::963c030b-8f61-4fd9-bb4c-f3f45a4ed594": {
-   "key": "Harvey::963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
-   "company": "Harvey",
-   "title": "GTM Product Enablement Manager",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/harvey/963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
-   "first_seen": "2026-12-05"
-  },
-  "Harvey::ec3d3b54-226c-450f-ac0a-842126d91309": {
-   "key": "Harvey::ec3d3b54-226c-450f-ac0a-842126d91309",
-   "company": "Harvey",
-   "title": "GTM Product Enablement Manager",
-   "location": "New York",
-   "url": "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91309",
-   "first_seen": "2026-12-07"
-  },
-  "Mistral::af48996e-79a0-420a-9619-414a18b9113c": {
-   "key": "Mistral::af48996e-79a0-420a-9619-414a18b9113c",
-   "company": "Mistral",
-   "title": "Product Support & Enablement Lead",
-   "location": "Paris",
-   "url": "https://jobs.ashbyhq.com/mistral.ai/af48996e-79a0-420a-9619-414a18b9113c",
-   "first_seen": "2026-11-14"
-  },
-  "Mistral::321b7fea-9434-43e9-a88f-c5dc6297efa8": {
-   "key": "Mistral::321b7fea-9434-43e9-a88f-c5dc6297efa8",
-   "company": "Mistral",
-   "title": "Partner Technical Enablement",
-   "location": "Paris",
-   "url": "https://jobs.ashbyhq.com/mistral.ai/321b7fea-9434-43e9-a88f-c5dc6297efa8",
-   "first_seen": "2026-12-05"
-  },
-  "Mistral::4f611f09-fea5-485f-827f-1bb1f3ef3e24": {
-   "key": "Mistral::4f611f09-fea5-485f-827f-1bb1f3ef3e24",
-   "company": "Mistral",
-   "title": "Director, Global Sales Enablement Programs",
-   "location": "Paris",
-   "url": "https://jobs.ashbyhq.com/mistral.ai/4f611f09-fea5-485f-827f-1bb1f3ef3e24",
-   "first_seen": "2026-12-10"
-  },
-  "Fireworks AI::3dda23cb-2093-42d4-80ce-ece08ddd7fc8": {
-   "key": "Fireworks AI::3dda23cb-2093-42d4-80ce-ece08ddd7fc8",
-   "company": "Fireworks AI",
-   "title": "Product Enablement Lead",
-   "location": "San Mateo",
-   "url": "https://jobs.ashbyhq.com/fireworks/3dda23cb-2093-42d4-80ce-ece08ddd7fc8",
-   "first_seen": "2026-11-10"
-  },
   "Notion::414aea17-4326-4e95-84e6-09f87cb79468": {
    "key": "Notion::414aea17-4326-4e95-84e6-09f87cb79468",
    "company": "Notion",
@@ -306,21 +226,61 @@
    "url": "https://jobs.ashbyhq.com/notion/6652bc71-72fc-4ad0-80d2-b3391ea98072",
    "first_seen": "2026-12-01"
   },
-  "Legora::c82e03ef-1fc5-4616-b894-cca39c6ade93": {
-   "key": "Legora::c82e03ef-1fc5-4616-b894-cca39c6ade93",
-   "company": "Legora",
-   "title": "Field Enablement Manager - BDR & SMB",
-   "location": "Stockholm HQ",
-   "url": "https://jobs.ashbyhq.com/legora/c82e03ef-1fc5-4616-b894-cca39c6ade93",
-   "first_seen": "2026-10-20"
+  "Perplexity::27dd2e43-e2b0-48e8-a339-b2842b4c3298": {
+   "key": "Perplexity::27dd2e43-e2b0-48e8-a339-b2842b4c3298",
+   "company": "Perplexity",
+   "title": "Sales Enablement Operations Manager",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/Perplexity/27dd2e43-e2b0-48e8-a339-b2842b4c3298",
+   "first_seen": "2026-10-31"
   },
-  "Legora::23b5b5bd-b67d-4178-9270-27019eeac472": {
-   "key": "Legora::23b5b5bd-b67d-4178-9270-27019eeac472",
-   "company": "Legora",
-   "title": "Field Enablement Manager - Sales",
+  "Cognition::04026ff0-52bb-4ab2-a9e3-d3b24a599235": {
+   "key": "Cognition::04026ff0-52bb-4ab2-a9e3-d3b24a599235",
+   "company": "Cognition",
+   "title": "GTM Enablement Program Manager (EMEA)",
    "location": "London",
-   "url": "https://jobs.ashbyhq.com/legora/23b5b5bd-b67d-4178-9270-27019eeac472",
-   "first_seen": "2026-10-20"
+   "url": "https://jobs.ashbyhq.com/cognition/04026ff0-52bb-4ab2-a9e3-d3b24a599235",
+   "first_seen": "2026-12-12"
+  },
+  "Cognition::566e435c-e4a5-4da5-a0a5-75cf4935489d": {
+   "key": "Cognition::566e435c-e4a5-4da5-a0a5-75cf4935489d",
+   "company": "Cognition",
+   "title": "GTM Enablement Program Manager (APAC)",
+   "location": "Singapore",
+   "url": "https://jobs.ashbyhq.com/cognition/566e435c-e4a5-4da5-a0a5-75cf4935489d",
+   "first_seen": "2026-12-12"
+  },
+  "Cognition::3733361a-50eb-4766-aa75-ed3ee7f46a21": {
+   "key": "Cognition::3733361a-50eb-4766-aa75-ed3ee7f46a21",
+   "company": "Cognition",
+   "title": "Technical Enablement Leader",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/cognition/3733361a-50eb-4766-aa75-ed3ee7f46a21",
+   "first_seen": "2026-12-12"
+  },
+  "Harvey::963c030b-8f61-4fd9-bb4c-f3f45a4ed594": {
+   "key": "Harvey::963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
+   "company": "Harvey",
+   "title": "GTM Product Enablement Manager",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/harvey/963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
+   "first_seen": "2026-12-05"
+  },
+  "Harvey::ec3d3b54-226c-450f-ac0a-842126d91309": {
+   "key": "Harvey::ec3d3b54-226c-450f-ac0a-842126d91309",
+   "company": "Harvey",
+   "title": "GTM Product Enablement Manager",
+   "location": "New York",
+   "url": "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91309",
+   "first_seen": "2026-12-07"
+  },
+  "Fireworks AI::3dda23cb-2093-42d4-80ce-ece08ddd7fc8": {
+   "key": "Fireworks AI::3dda23cb-2093-42d4-80ce-ece08ddd7fc8",
+   "company": "Fireworks AI",
+   "title": "Product Enablement Lead",
+   "location": "San Mateo",
+   "url": "https://jobs.ashbyhq.com/fireworks/3dda23cb-2093-42d4-80ce-ece08ddd7fc8",
+   "first_seen": "2026-11-10"
   },
   "n8n::b220e418-7989-456b-a900-01bb9655992d": {
    "key": "n8n::b220e418-7989-456b-a900-01bb9655992d",
@@ -345,6 +305,30 @@
    "location": "United Kingdom",
    "url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
    "first_seen": "2026-12-18"
+  },
+  "Mistral::af48996e-79a0-420a-9619-414a18b9113c": {
+   "key": "Mistral::af48996e-79a0-420a-9619-414a18b9113c",
+   "company": "Mistral",
+   "title": "Product Support & Enablement Lead",
+   "location": "Paris",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/af48996e-79a0-420a-9619-414a18b9113c",
+   "first_seen": "2026-11-14"
+  },
+  "Mistral::321b7fea-9434-43e9-a88f-c5dc6297efa8": {
+   "key": "Mistral::321b7fea-9434-43e9-a88f-c5dc6297efa8",
+   "company": "Mistral",
+   "title": "Partner Technical Enablement",
+   "location": "Paris",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/321b7fea-9434-43e9-a88f-c5dc6297efa8",
+   "first_seen": "2026-12-05"
+  },
+  "Mistral::4f611f09-fea5-485f-827f-1bb1f3ef3e24": {
+   "key": "Mistral::4f611f09-fea5-485f-827f-1bb1f3ef3e24",
+   "company": "Mistral",
+   "title": "Director, Global Sales Enablement Programs",
+   "location": "Paris",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/4f611f09-fea5-485f-827f-1bb1f3ef3e24",
+   "first_seen": "2026-12-10"
   },
   "Anthropic::5426627008": {
    "key": "Anthropic::5426627008",
@@ -393,6 +377,22 @@
    "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008",
    "first_seen": "2026-12-16"
+  },
+  "Legora::c82e03ef-1fc5-4616-b894-cca39c6ade93": {
+   "key": "Legora::c82e03ef-1fc5-4616-b894-cca39c6ade93",
+   "company": "Legora",
+   "title": "Field Enablement Manager - BDR & SMB",
+   "location": "Stockholm HQ",
+   "url": "https://jobs.ashbyhq.com/legora/c82e03ef-1fc5-4616-b894-cca39c6ade93",
+   "first_seen": "2026-10-20"
+  },
+  "Legora::23b5b5bd-b67d-4178-9270-27019eeac472": {
+   "key": "Legora::23b5b5bd-b67d-4178-9270-27019eeac472",
+   "company": "Legora",
+   "title": "Field Enablement Manager - Sales",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/legora/23b5b5bd-b67d-4178-9270-27019eeac472",
+   "first_seen": "2026-10-20"
   },
   "SpaceX (SpaceXSI)::8946270002": {
    "key": "SpaceX (SpaceXSI)::8946270002",
@@ -1067,7 +1067,6 @@
   "1636221097847538": "Manager, Infrastructure Security and Compliance",
   "934454852653183": "Associate General Counsel, Infrastructure & Telecom",
   "1364785362399933": "Product Quality Engineer, Advanced Manufacturing",
-  "1393717199006353": "Privacy Engineer, Red Team",
   "2092291905494339": "Mechanical Engineer, Infrastructure",
   "1260164620521180": "Director, Executive Development",
   "1931026907586265": "Enterprise Technical Sales Specialist, LATAM",
@@ -1075,7 +1074,6 @@
   "1083634127930537": "Research Engineer, Privacy Evals - Meta Superintelligence Labs",
   "1746789856394159": "Software Engineer - Host Networking",
   "1557308069050870": "Technical Program Manager, Network Infrastructure: Backbone & Capacity Delivery",
-  "1423247596452637": "Executive Administrative Partner",
   "1283568050445825": "Product Quality Engineer, MTIA",
   "2153803492149585": "Product Designer, Human Interface",
   "1391461065951901": "Technical Program Manager, ASIC",
@@ -3195,10 +3193,6 @@
    "t": "Embedded Software Engineer",
    "l": "Menlo Park, CA; Remote, US"
   },
-  "1432867485580865": {
-   "t": "Program Manager, Integrity AI Systems",
-   "l": "Austin, TX; Menlo Park, CA; Seattle, WA; Washington, DC"
-  },
   "1812981103146688": {
    "t": "Data Analyst - Security, Integrity, and Investigations",
    "l": "Austin, TX"
@@ -3510,10 +3504,6 @@
   "1518853573498645": {
    "t": "Manager, Wearables Product Growth",
    "l": "Menlo Park, CA; Remote, US"
-  },
-  "4083461398622907": {
-   "t": "Director, Strategic Initiatives",
-   "l": "Los Angeles, CA; Menlo Park, CA; New York, NY; San Francisco, CA"
   },
   "1685587459881453": {
    "t": "Data Engineer",
@@ -3850,10 +3840,6 @@
   "1178310748017840": {
    "t": "Account Executive, Model AI API (India)",
    "l": "Bangalore, India"
-  },
-  "2474851166589353": {
-   "t": "Account Executive, Model AI API (Singapore)",
-   "l": "Singapore"
   },
   "1922657572055462": {
    "t": "Data Scientist",
@@ -4974,10 +4960,6 @@
   "2335486577027873": {
    "t": "Software Engineer",
    "l": "Burlingame, CA"
-  },
-  "2401738340560228": {
-   "t": "MSL Business Operations Lead ",
-   "l": "Menlo Park, CA"
   },
   "4613457905576736": {
    "t": "Software Engineer, Machine Learning",
