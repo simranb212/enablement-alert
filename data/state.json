@@ -58,6 +58,14 @@
   "OpenAI::86b35d0d-8475-4a51-8feb-f07c18251f12": "2026-12-24"
  },
  "open": {
+  "Cohere::653e8ebb-bed4-4dae-b4bf-e936d6422a72": {
+   "key": "Cohere::653e8ebb-bed4-4dae-b4bf-e936d6422a72",
+   "company": "Cohere",
+   "title": "Revenue Enablement Manager - APAC",
+   "location": "APAC",
+   "url": "https://jobs.ashbyhq.com/cohere/653e8ebb-bed4-4dae-b4bf-e936d6422a72",
+   "first_seen": "2026-11-07"
+  },
   "Sarvam::6522625f-51c7-420d-91da-e894348db7d9": {
    "key": "Sarvam::6522625f-51c7-420d-91da-e894348db7d9",
    "company": "Sarvam",
@@ -250,6 +258,14 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/27dd2e43-e2b0-48e8-a339-b2842b4c3298",
    "first_seen": "2026-10-31"
   },
+  "Fireworks AI::3dda23cb-2093-42d4-80ce-ece08ddd7fc8": {
+   "key": "Fireworks AI::3dda23cb-2093-42d4-80ce-ece08ddd7fc8",
+   "company": "Fireworks AI",
+   "title": "Product Enablement Lead",
+   "location": "San Mateo",
+   "url": "https://jobs.ashbyhq.com/fireworks/3dda23cb-2093-42d4-80ce-ece08ddd7fc8",
+   "first_seen": "2026-11-10"
+  },
   "Harvey::963c030b-8f61-4fd9-bb4c-f3f45a4ed594": {
    "key": "Harvey::963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
    "company": "Harvey",
@@ -265,38 +281,6 @@
    "location": "New York",
    "url": "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91309",
    "first_seen": "2026-12-07"
-  },
-  "Cohere::653e8ebb-bed4-4dae-b4bf-e936d6422a72": {
-   "key": "Cohere::653e8ebb-bed4-4dae-b4bf-e936d6422a72",
-   "company": "Cohere",
-   "title": "Revenue Enablement Manager - APAC",
-   "location": "APAC",
-   "url": "https://jobs.ashbyhq.com/cohere/653e8ebb-bed4-4dae-b4bf-e936d6422a72",
-   "first_seen": "2026-11-07"
-  },
-  "Fireworks AI::3dda23cb-2093-42d4-80ce-ece08ddd7fc8": {
-   "key": "Fireworks AI::3dda23cb-2093-42d4-80ce-ece08ddd7fc8",
-   "company": "Fireworks AI",
-   "title": "Product Enablement Lead",
-   "location": "San Mateo",
-   "url": "https://jobs.ashbyhq.com/fireworks/3dda23cb-2093-42d4-80ce-ece08ddd7fc8",
-   "first_seen": "2026-11-10"
-  },
-  "Legora::c82e03ef-1fc5-4616-b894-cca39c6ade93": {
-   "key": "Legora::c82e03ef-1fc5-4616-b894-cca39c6ade93",
-   "company": "Legora",
-   "title": "Field Enablement Manager - BDR & SMB",
-   "location": "Stockholm HQ",
-   "url": "https://jobs.ashbyhq.com/legora/c82e03ef-1fc5-4616-b894-cca39c6ade93",
-   "first_seen": "2026-10-20"
-  },
-  "Legora::23b5b5bd-b67d-4178-9270-27019eeac472": {
-   "key": "Legora::23b5b5bd-b67d-4178-9270-27019eeac472",
-   "company": "Legora",
-   "title": "Field Enablement Manager - Sales",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/legora/23b5b5bd-b67d-4178-9270-27019eeac472",
-   "first_seen": "2026-10-20"
   },
   "Mistral::af48996e-79a0-420a-9619-414a18b9113c": {
    "key": "Mistral::af48996e-79a0-420a-9619-414a18b9113c",
@@ -345,6 +329,22 @@
    "location": "United Kingdom",
    "url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
    "first_seen": "2026-12-18"
+  },
+  "Legora::c82e03ef-1fc5-4616-b894-cca39c6ade93": {
+   "key": "Legora::c82e03ef-1fc5-4616-b894-cca39c6ade93",
+   "company": "Legora",
+   "title": "Field Enablement Manager - BDR & SMB",
+   "location": "Stockholm HQ",
+   "url": "https://jobs.ashbyhq.com/legora/c82e03ef-1fc5-4616-b894-cca39c6ade93",
+   "first_seen": "2026-10-20"
+  },
+  "Legora::23b5b5bd-b67d-4178-9270-27019eeac472": {
+   "key": "Legora::23b5b5bd-b67d-4178-9270-27019eeac472",
+   "company": "Legora",
+   "title": "Field Enablement Manager - Sales",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/legora/23b5b5bd-b67d-4178-9270-27019eeac472",
+   "first_seen": "2026-10-20"
   },
   "Anthropic::5426627008": {
    "key": "Anthropic::5426627008",
@@ -508,15 +508,6 @@
   }
  },
  "closed": {
-  "n8n::fea09cae-58f1-4f3e-b4a0-daba6e7e5002": {
-   "key": "n8n::fea09cae-58f1-4f3e-b4a0-daba6e7e5002",
-   "company": "n8n",
-   "title": "Internal AI Enablement Lead",
-   "location": "Germany",
-   "url": "https://jobs.ashbyhq.com/n8n/fea09cae-58f1-4f3e-b4a0-daba6e7e5002",
-   "first_seen": "2026-10-24",
-   "closed": "2026-11-28"
-  },
   "OpenAI::e0536ab8-fec4-47e2-a9e6-89f43e6b377b": {
    "key": "OpenAI::e0536ab8-fec4-47e2-a9e6-89f43e6b377b",
    "company": "OpenAI",
@@ -951,7 +942,6 @@
   "3627905054044796": "Product Risk Program Manager",
   "2947322545617694": "AI Research Scientist, Physical AI",
   "1380052417665663": "Ads ML Developer Experience Tech Lead",
-  "1108081798559974": "Software Engineering Manager",
   "1633096478817942": "Data Scientist Intern, Product Analytics (Summer 2027)",
   "1380974339703907": "AI Research Scientist, CoreML - Monetization AI",
   "812085245170536": "Network Operations Engineer",
@@ -1046,7 +1036,6 @@
   "1099237849230868": "Monetization & Business Economics Manager",
   "1063946209792967": "Data Scientist, Product Analytics",
   "968590792368057": "Area Project Controls Lead, Mega Campus",
-  "1705253033983509": "Postdoctoral Researcher (PhD) - FAIR - Core Learning",
   "1023297133814750": "Network Production Engineer",
   "2034285740545591": "ASIC Engineer, Performance Architecture and Modeling",
   "1434849621914402": "Machine Learning Engineer, Experimentation",
@@ -1056,7 +1045,6 @@
   "1391589155890491": "HR Business Partner, People@",
   "1675040284335608": "Engineering Manager, ML Compilers (Triton / Kernel DSLs) ",
   "1738451364026306": "Partner Engineering GenAI - US",
-  "1562502325557783": "Strategic Planning and Operations Lead, APAC Sales",
   "950350708105091": "Technical Program Manager, Capacity Planning and Delivery",
   "1704822071642848": "Research Scientist, Multi-Modal Human Understanding",
   "25066716436359390": "Research Scientist, Demography and Survey Sciences",
@@ -4772,10 +4760,6 @@
    "t": "Software Engineer, Systems ML - AI Compilers",
    "l": "Bellevue, WA; Menlo Park, CA; New York, NY"
   },
-  "1518856123503740": {
-   "t": "Brand Designer - Instagram",
-   "l": "New York, NY; San Francisco, CA"
-  },
   "1460936037111355": {
    "t": "Software Engineer, AI Kernels & Performance Optimization \u2014 MTIA Software (Technical Leadership)",
    "l": "Menlo Park, CA; New York, NY"
@@ -5203,6 +5187,106 @@
   "1435584105043784": {
    "t": "Strategic Cost Manager, Infrastructure Data Centers",
    "l": "Denver, CO; Bellevue, WA; Austin, TX; Reston, VA; Menlo Park, CA; Seattle, WA; San Francisco, CA; Chicago, IL"
+  },
+  "1688435655553539": {
+   "t": "Software Engineer",
+   "l": "New York, NY"
+  },
+  "1820926619136280": {
+   "t": "DFX Manufacturing Engineer",
+   "l": "Sunnyvale, CA"
+  },
+  "1447201557503496": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "1864104884808218": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "1721502346224644": {
+   "t": "Data Engineer, Analytics",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "1206110849029302": {
+   "t": "Art Director",
+   "l": "Menlo Park, CA; Remote, US"
+  },
+  "2041601249825323": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "908559655650427": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "1545399120674825": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "New York, NY"
+  },
+  "1617201660104678": {
+   "t": "Content Designer",
+   "l": "New York, NY"
+  },
+  "1692800585841002": {
+   "t": "Production Engineer",
+   "l": "Bellevue, WA"
+  },
+  "1495307885284022": {
+   "t": "Sensor Characterization Test System Engineer",
+   "l": "Redmond, WA"
+  },
+  "4174376409533796": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Menlo Park, CA"
+  },
+  "1424516936229124": {
+   "t": "Production Engineer",
+   "l": "Menlo Park, CA"
+  },
+  "2393605391403407": {
+   "t": "Preconstruction Manager",
+   "l": "Menlo Park, CA"
+  },
+  "1179649934451406": {
+   "t": "Software Engineer, Machine Learning",
+   "l": "Bellevue, WA"
+  },
+  "1699326024937141": {
+   "t": "Software Engineer, iOS",
+   "l": "San Francisco, CA"
+  },
+  "1567974541826977": {
+   "t": "Principal, Regulatory Affairs, Medical Devices",
+   "l": "Burlingame, CA"
+  },
+  "30074803715536707": {
+   "t": "Account Manager, SMB, CEE Region",
+   "l": "Dublin, Ireland"
+  },
+  "2557535021423887": {
+   "t": "Software Engineer",
+   "l": "Redmond, WA"
+  },
+  "2268617957253836": {
+   "t": "Product Growth Analyst",
+   "l": "New York, NY"
+  },
+  "2023573541674193": {
+   "t": "Software Engineer",
+   "l": "New York, NY"
+  },
+  "969104649572753": {
+   "t": "Software Engineer, Systems",
+   "l": "New York, NY"
+  },
+  "1181252721301212": {
+   "t": "Business Operations, Infrastructure Technology",
+   "l": "Menlo Park, CA"
+  },
+  "2408326996652440": {
+   "t": "Regulatory Readiness Program Manager",
+   "l": "Menlo Park, CA; Seattle, WA; Washington, DC; New York, NY"
   }
  },
  "workday_cache": {},
@@ -5244,9 +5328,9 @@
   "n8n"
  ],
  "new_today": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "keys": [],
   "relisted": []
  },
- "last_run": "2026-12-28"
+ "last_run": "2026-12-29"
 }
